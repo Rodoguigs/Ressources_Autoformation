@@ -11,7 +11,7 @@
       "Je suis la démarche en 7 étapes",
       "Ressources et approfondissements",
       "Facteurs de risque identifiés",
-      "Je commence par le diagnostic",
+      "Je commence par le dépistage",
       "Mode HEP-VS activé ✓",
       "Un contexte préoccupant",
       "La réponse : renforcer les ressources professionnelles ET personnelles",
@@ -60,11 +60,11 @@
   },
   {
     "page": "diagnostic.html",
-    "label": "Diagnostic",
-    "desc": "Diagnostic PRÉSENCE et 11 dimensions",
+    "label": "Dépistage",
+    "desc": "Dépistage PRÉSENCE et 11 dimensions",
     "keywords": [
       "Mon profil actuel",
-      "Diagnostic — autoévaluation guidée",
+      "Dépistage — autoévaluation guidée",
       "Profil PRÉSENCE",
       "Version approfondie — pour un bilan fin",
       "Mode de parcours",
@@ -179,7 +179,7 @@
       "Mode HEP-VS activé ✓",
       "Activer le mode HEP-VS",
       "Progression par module",
-      "Historique des diagnostics"
+      "Historique des dépistages"
     ]
   },
   {

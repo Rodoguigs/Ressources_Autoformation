@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Diagnostic PRÉSENCE : identifiez vos priorités de développement professionnel et les modules adaptés à votre profil.">
-<title>Diagnostic PRÉSENCE · Autoformation</title>
+  <meta name="description" content="Dépistage PRÉSENCE : identifiez vos priorités de développement professionnel et les modules adaptés à votre profil.">
+<title>Dépistage PRÉSENCE · Autoformation</title>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Autoformation à la résilience professionnelle enseignante">
-  <meta property="og:title" content="Diagnostic PRÉSENCE · Autoformation">
-  <meta property="og:description" content="Diagnostic PRÉSENCE : identifiez vos priorités de développement professionnel et les modules adaptés à votre profil.">
+  <meta property="og:title" content="Dépistage PRÉSENCE · Autoformation">
+  <meta property="og:description" content="Dépistage PRÉSENCE : identifiez vos priorités de développement professionnel et les modules adaptés à votre profil.">
   <meta property="og:url" content="https://rodoguigs.github.io/Ressources_Autoformation/diagnostic.html">
   <meta property="og:locale" content="fr_CH">
   <meta name="twitter:card" content="summary">
@@ -663,7 +663,7 @@ footer .footer-meta{border-top:1px solid var(--border-soft);padding-top:16px;max
 </style>
 
 <style>
-/* ─── Retour réflexif (métacognition) sur les résultats du diagnostic ─── */
+/* ─── Retour réflexif (métacognition) sur les résultats du dépistage ─── */
 .diag-metacog{background:var(--surface-alt);border:1px solid var(--border-soft);border-left:3px solid var(--accent3);border-radius:14px;padding:22px 24px;margin:24px 0}
 .diag-metacog h3{margin:0 0 8px;font-size:1.02rem}
 .metacog-intro{font-size:.85rem;color:var(--text-muted);line-height:1.65;margin:0 0 16px}
@@ -735,7 +735,7 @@ footer .footer-meta{border-top:1px solid var(--border-soft);padding-top:16px;max
       <nav class="nav-links" aria-label="Navigation principale">
         <a href="index.html" class="nav-link">Accueil</a>
     <span class="nav-sep">→</span>
-    <a href="diagnostic.html" class="nav-link active" aria-current="page"><span class="nav-step"><span class="nav-step-num" data-n="1">1</span>Diagnostic</span></a>
+    <a href="diagnostic.html" class="nav-link active" aria-current="page"><span class="nav-step"><span class="nav-step-num" data-n="1">1</span>Dépistage</span></a>
     <span class="nav-sep">→</span>
     <a href="fondements.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="2">2</span>Cadres de référence</span></a>
     <span class="nav-sep">→</span>
@@ -777,9 +777,9 @@ footer .footer-meta{border-top:1px solid var(--border-soft);padding-top:16px;max
   <div class="breadcrumb">
     <a href="index.html">Accueil</a>
     <span class="sep">›</span>
-    <span class="current">Diagnostic — autoévaluation guidée</span>
+    <span class="current">Dépistage — autoévaluation guidée</span>
   </div>
-  <h1 class="page-title">Diagnostic — autoévaluation guidée</h1>
+  <h1 class="page-title">Dépistage — autoévaluation guidée</h1>
   <p class="page-sub">Identifier vos forces actuelles et les zones où vous gagneriez à progresser. Au choix : un format court pour un premier aperçu, ou un format approfondi pour un bilan complet de vos ressources personnelles et professionnelles.</p>
 </div>
 
@@ -900,7 +900,7 @@ footer .footer-meta{border-top:1px solid var(--border-soft);padding-top:16px;max
 <footer>
   <div class="footer-links">
       <a href="index.html">Accueil</a>
-      <a href="diagnostic.html">Diagnostic</a>
+      <a href="diagnostic.html">Dépistage</a>
       <a href="modules.html">Modules</a>
       <a href="fondements.html">Cadres de référence</a>
       <a href="bibliotheque.html">Bibliothèque</a>
@@ -1900,10 +1900,10 @@ function buildRecosHtml(modList){
 }
 
 // ─── Ressources ciblées : source unique = bibliothèque filtrée par dimension ───
-// Chaque dimension faible du diagnostic génère un lien profond vers
+// Chaque dimension faible du dépistage génère un lien profond vers
 // bibliotheque.html?dimension=<clé>, qui y active le filtre correspondant.
 // Le vocabulaire de dimension est PARTAGÉ entre les deux pages ; seule
-// exception : gest_mat + gest_spat (diagnostic) → gest_ressources (bibliothèque).
+// exception : gest_mat + gest_spat (dépistage) → gest_ressources (bibliothèque).
 var DIAG_TO_BIBLIO_DIM = {
   // Personnelles (correspondance directe)
   posture: 'posture', sep: 'sep', bienetre: 'bienetre', cse: 'cse',
@@ -2069,7 +2069,7 @@ function applyHepLock(){
   var sub = document.querySelector('.page-sub');
   if (sub) {
     sub.innerHTML = 'Une lecture honnête de votre point de départ dans le cadre de la formation HEP-VS. '
-      + 'Vous compléterez le diagnostic <strong>approfondi</strong> sur 11 dimensions validées : '
+      + 'Vous compléterez le dépistage <strong>approfondi</strong> sur 11 dimensions validées : '
       + '4 sur les <strong>ressources personnelles</strong> (Ben Alya — posture, SEP, bien-être, CSÉ) '
       + 'et 7 sur les <strong>ressources professionnelles</strong> (Gaudreau — gestion de classe efficace).';
   }

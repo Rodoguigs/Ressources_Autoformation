@@ -60,10 +60,10 @@
       p.modules[num].lastVisit = p.lastVisit;
     }
     
-    // Si c'est le diagnostic
-    if (path.includes('diagnostic')) {
+    // Si c'est le dépistage
+    if (path.includes('dépistage')) {
       p.diagnosticDone = p.diagnosticDone || false;
-      // Vérifier dans diagnostic v3
+      // Vérifier dans dépistage v3
       try {
         const diag = localStorage.getItem('aut_diagnostic_v3');
         if (diag) {

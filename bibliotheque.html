@@ -349,7 +349,7 @@ function scanAllModules(){
   return {completed: completed, inProgress: inProgress, total: nums.length};
 }
 
-/* Récupérer le diagnostic enregistré */
+/* Récupérer le dépistage enregistré */
 function getDiagnostic(){
   try{
     var raw = localStorage.getItem('aut_diagnostic_v1');
@@ -1334,7 +1334,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
       <nav class="nav-links" aria-label="Navigation principale">
         <a href="index.html" class="nav-link">Accueil</a>
     <span class="nav-sep">→</span>
-    <a href="diagnostic.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="1">1</span>Diagnostic</span></a>
+    <a href="diagnostic.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="1">1</span>Dépistage</span></a>
     <span class="nav-sep">→</span>
     <a href="fondements.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="2">2</span>Cadres de référence</span></a>
     <span class="nav-sep">→</span>
@@ -1426,10 +1426,10 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 
 <!-- ═══════════ Vue filtrée : Ressources ciblées par dimension ═══════════ -->
 <div class="dim-filter-panel" id="dim-filter-panel">
-  <div class="dim-filter-eyebrow">Selon votre diagnostic</div>
+  <div class="dim-filter-eyebrow">Selon votre dépistage</div>
   <div class="dim-filter-title">Ressources ciblées par dimension</div>
   <div class="dim-filter-desc">
-    Sélectionnez une dimension pour faire remonter, depuis <strong>toute la bibliothèque</strong>, les ressources qui la renforcent — quel que soit le dossier où elles sont rangées. Depuis la page diagnostic, ce filtre s'active automatiquement sur votre dimension la plus faible.
+    Sélectionnez une dimension pour faire remonter, depuis <strong>toute la bibliothèque</strong>, les ressources qui la renforcent — quel que soit le dossier où elles sont rangées. Depuis la page dépistage, ce filtre s'active automatiquement sur votre dimension la plus faible.
   </div>
   <div class="dim-filter-family">
     <div class="dim-filter-family-label">Ressources personnelles</div>
@@ -1722,7 +1722,7 @@ Pour l'enseignant·e, elle offre une grille de lecture de son propre bien-être 
 <div class="res-folder-header">
 <div class="rf-meta">
 <div class="rf-title">Gestion de classe</div>
-<div class="rf-sub">Ressources personnelles (4 dimensions Ben Alya) · Ressources professionnelles (6 composantes de la gestion de classe, Gaudreau) — mêmes dimensions que le diagnostic</div>
+<div class="rf-sub">Ressources personnelles (4 dimensions Ben Alya) · Ressources professionnelles (6 composantes de la gestion de classe, Gaudreau) — mêmes dimensions que le dépistage</div>
 </div>
 <span class="rf-count">4 ressources</span>
 <span class="rf-arrow"><svg><use href="#i-chevron-down"/></svg></span>
@@ -1730,7 +1730,7 @@ Pour l'enseignant·e, elle offre une grille de lecture de son propre bien-être 
 <div class="res-folder-body">
 
 <p style="font-size:.85rem;color:rgba(255,255,255,.85);line-height:1.7;max-width:820px;margin-bottom:24px;">
-  Ce dossier est structuré exactement comme le <a href="diagnostic.html" style="color:var(--gold);font-weight:600;">diagnostic</a> : quatre <strong>dimensions personnelles</strong> (Ben Alya) et six <strong>composantes professionnelles</strong> de la gestion de classe (Gaudreau). Chaque ressource est rangée dans la dimension qu'elle renforce et remonte automatiquement dans le filtre <em>« Ressources ciblées »</em> en haut de page selon vos scores — en priorité (score &lt; 50 %) ou en suggestion (50–70 %).
+  Ce dossier est structuré exactement comme le <a href="diagnostic.html" style="color:var(--gold);font-weight:600;">dépistage</a> : quatre <strong>dimensions personnelles</strong> (Ben Alya) et six <strong>composantes professionnelles</strong> de la gestion de classe (Gaudreau). Chaque ressource est rangée dans la dimension qu'elle renforce et remonte automatiquement dans le filtre <em>« Ressources ciblées »</em> en haut de page selon vos scores — en priorité (score &lt; 50 %) ou en suggestion (50–70 %).
 </p>
 
 <!-- ═══ Ressources personnelles ═══ -->
@@ -2551,7 +2551,7 @@ Pour l'enseignant·e, elle offre une grille de lecture de son propre bien-être 
 <footer>
   <div class="footer-links">
       <a href="index.html">Accueil</a>
-      <a href="diagnostic.html">Diagnostic</a>
+      <a href="diagnostic.html">Dépistage</a>
       <a href="modules.html">Modules</a>
       <a href="fondements.html">Cadres de référence</a>
       <a href="bibliotheque.html">Bibliothèque</a>
@@ -3199,7 +3199,7 @@ document.addEventListener('click',function(e){
     var clearBtn = document.getElementById('dim-filter-clear');
     if(clearBtn) clearBtn.addEventListener('click', function(){ applyDim(null); });
 
-    // Activation automatique depuis la page diagnostic : ?dimension=bien-etre
+    // Activation automatique depuis la page dépistage : ?dimension=bien-etre
     var params = new URLSearchParams(window.location.search);
     var d = params.get('dimension');
     if(d && DIM_LABELS[d]){

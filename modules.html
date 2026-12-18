@@ -349,7 +349,7 @@ function scanAllModules(){
   return {completed: completed, inProgress: inProgress, total: nums.length};
 }
 
-/* Récupérer le diagnostic enregistré */
+/* Récupérer le dépistage enregistré */
 function getDiagnostic(){
   try{
     var raw = localStorage.getItem('aut_diagnostic_v1');
@@ -1030,7 +1030,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
       <nav class="nav-links" aria-label="Navigation principale">
         <a href="index.html" class="nav-link">Accueil</a>
     <span class="nav-sep">→</span>
-    <a href="diagnostic.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="1">1</span>Diagnostic</span></a>
+    <a href="diagnostic.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="1">1</span>Dépistage</span></a>
     <span class="nav-sep">→</span>
     <a href="fondements.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="2">2</span>Cadres de référence</span></a>
     <span class="nav-sep">→</span>
@@ -1086,7 +1086,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
   <h3 class="reading-mode-title">Avant de commencer — comment utiliser cette plateforme</h3>
   <p class="reading-mode-desc">Ce parcours est conçu pour être suivi en autonomie, à votre rythme. Quatre conseils pour démarrer :</p>
   <ol style="margin:14px 0 18px 22px;padding:0;line-height:1.7;font-size:.9rem;color:var(--text-body);">
-    <li style="margin-bottom:6px;"><strong>Évaluez votre point de départ</strong> — avant de démarrer les modules, complétez le <a href="diagnostic.html">diagnostic d'autoévaluation</a> (rapide ~5 min ou complet ~20 min). Il identifie vos besoins prioritaires et personnalise les recommandations de modules.</li>
+    <li style="margin-bottom:6px;"><strong>Évaluez votre point de départ</strong> — avant de démarrer les modules, complétez le <a href="diagnostic.html">dépistage d'autoévaluation</a> (rapide ~5 min ou complet ~20 min). Il identifie vos besoins prioritaires et personnalise les recommandations de modules.</li>
     <li style="margin-bottom:6px;"><strong>Parcourez les modules</strong> — dans l'ordre suggéré ou en sélectif (voir ci-dessous). Chaque module se conclut par un quiz de validation (seuil de 80%) à atteindre pour le marquer comme complété.</li>
     <li style="margin-bottom:6px;"><strong>Générez votre attestation</strong> — une fois les 9 modules validés, votre certificat de complétion se génère automatiquement depuis la <a href="index.html">page d'accueil</a>.</li>
     <li><strong>Évaluez la formation</strong> — un court <a href="mon-suivi.html#satisfaction">questionnaire de satisfaction</a> (~5 min) permet de documenter votre expérience et d'améliorer la plateforme.</li>
@@ -1095,7 +1095,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
   <details id="temps-a-prevoir" style="background:var(--surface);border:1px solid var(--border-soft);border-radius:10px;padding:14px 18px;margin-top:6px;">
     <summary style="font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text-subtle);margin-bottom:10px;cursor:pointer;">⏱ Temps à prévoir — parcours essentiel (≈ 6h25, détail par module)</summary>
 
-    <div style="display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:.85rem;border-bottom:1px solid var(--border-soft);"><span>Diagnostic (bilan complet)</span><span style="white-space:nowrap;color:var(--text-subtle);">~20 min</span></div>
+    <div style="display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:.85rem;border-bottom:1px solid var(--border-soft);"><span>Dépistage (bilan complet)</span><span style="white-space:nowrap;color:var(--text-subtle);">~20 min</span></div>
     <div style="display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:.85rem;border-bottom:1px solid var(--border-soft);"><span>Module 1 — Bien-être professionnel enseignant</span><span style="white-space:nowrap;color:var(--text-subtle);">~35 min</span></div>
     <div style="display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:.85rem;border-bottom:1px solid var(--border-soft);"><span>Module 2 — Prévention de l'épuisement professionnel</span><span style="white-space:nowrap;color:var(--text-subtle);">~35 min</span></div>
     <div style="display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:.85rem;border-bottom:1px solid var(--border-soft);"><span>Module 3 — Profil des besoins de formation</span><span style="white-space:nowrap;color:var(--text-subtle);">~40 min</span></div>
@@ -1290,7 +1290,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 <footer>
   <div class="footer-links">
       <a href="index.html">Accueil</a>
-      <a href="diagnostic.html">Diagnostic</a>
+      <a href="diagnostic.html">Dépistage</a>
       <a href="modules.html">Modules</a>
       <a href="fondements.html">Cadres de référence</a>
       <a href="bibliotheque.html">Bibliothèque</a>
@@ -1819,7 +1819,7 @@ function setReadingMode(mode){
       hint.innerHTML = '<strong>Mode parcours complet activé.</strong> Nous vous recommandons de suivre les modules dans l\'ordre : 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 → 9. Chaque module prépare le suivant.';
       /* hint toujours visible */
     } else {
-      hint.innerHTML = '<strong>Mode sélectif activé.</strong> Parcourez les modules ci-dessous et ouvrez ceux qui correspondent à vos besoins actuels. Faites le diagnostic si vous hésitez sur les modules prioritaires.';
+      hint.innerHTML = '<strong>Mode sélectif activé.</strong> Parcourez les modules ci-dessous et ouvrez ceux qui correspondent à vos besoins actuels. Faites le dépistage si vous hésitez sur les modules prioritaires.';
       /* hint toujours visible */
     }
   }

@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Suivez votre progression, consultez votre plan d'action et l'historique de vos diagnostics PRÉSENCE.">
+  <meta name="description" content="Suivez votre progression, consultez votre plan d'action et l'historique de vos dépistages PRÉSENCE.">
 <title>Mon suivi · Autoformation</title>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Autoformation à la résilience professionnelle enseignante">
   <meta property="og:title" content="Mon suivi · Autoformation">
-  <meta property="og:description" content="Suivez votre progression, consultez votre plan d'action et l'historique de vos diagnostics PRÉSENCE.">
+  <meta property="og:description" content="Suivez votre progression, consultez votre plan d'action et l'historique de vos dépistages PRÉSENCE.">
   <meta property="og:url" content="https://rodoguigs.github.io/Ressources_Autoformation/mon-suivi.html">
   <meta property="og:locale" content="fr_CH">
   <meta name="twitter:card" content="summary">
@@ -349,7 +349,7 @@ function scanAllModules(){
   return {completed: completed, inProgress: inProgress, total: nums.length};
 }
 
-/* Récupérer le diagnostic enregistré */
+/* Récupérer le dépistage enregistré */
 function getDiagnostic(){
   try{
     var raw = localStorage.getItem('aut_diagnostic_v1');
@@ -1046,7 +1046,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
       <nav class="nav-links" aria-label="Navigation principale">
         <a href="index.html" class="nav-link">Accueil</a>
     <span class="nav-sep">→</span>
-    <a href="diagnostic.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="1">1</span>Diagnostic</span></a>
+    <a href="diagnostic.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="1">1</span>Dépistage</span></a>
     <span class="nav-sep">→</span>
     <a href="fondements.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="2">2</span>Cadres de référence</span></a>
     <span class="nav-sep">→</span>
@@ -1091,7 +1091,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <span class="current">Mon suivi</span>
   </div>
   <h1 class="page-title">Mon suivi</h1>
-  <p class="page-sub">Vue d'ensemble de votre progression : modules complétés, temps passé, diagnostic enregistré. Toutes les données sont stockées localement dans votre navigateur (aucune transmission externe).</p>
+  <p class="page-sub">Vue d'ensemble de votre progression : modules complétés, temps passé, dépistage enregistré. Toutes les données sont stockées localement dans votre navigateur (aucune transmission externe).</p>
 </div>
 
 <main id="main">
@@ -1106,7 +1106,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     </div>
     <div class="suivi-card">
       <div class="suivi-stat-num" id="stat-diag">—</div>
-      <div class="suivi-stat-label">Dernier diagnostic PRÉSENCE</div>
+      <div class="suivi-stat-label">Dernier dépistage PRÉSENCE</div>
     </div>
     <div class="suivi-card">
       <div class="suivi-stat-num" id="stat-engagement">0</div>
@@ -1130,12 +1130,12 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     </div>
   </div>
 
-  <h2 class="section-title">Historique des diagnostics</h2>
+  <h2 class="section-title">Historique des dépistages</h2>
   <div class="suivi-card" id="diag-history">
     <div class="empty-state" id="diag-empty">
       <svg fill="none" stroke="currentColor" stroke-width="1.5"><use href="#i-target"/></svg>
-      <p>Vous n'avez pas encore effectué de diagnostic PRÉSENCE.</p>
-      <p><a href="diagnostic.html" style="color:var(--accent3);font-weight:700">Faire mon premier diagnostic →</a></p>
+      <p>Vous n'avez pas encore effectué de dépistage PRÉSENCE.</p>
+      <p><a href="diagnostic.html" style="color:var(--accent3);font-weight:700">Faire mon premier dépistage →</a></p>
     </div>
   </div>
 
@@ -1144,12 +1144,12 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <div class="empty-state" id="metacog-empty">
       <svg fill="none" stroke="currentColor" stroke-width="1.5"><use href="#i-leaf"/></svg>
       <p>Aucune entrée pour l'instant.</p>
-      <p style="font-size:.85rem">Les retours réflexifs complétés à l'issue du <a href="diagnostic.html" style="color:var(--accent3);font-weight:700">diagnostic</a> et à la lecture des <a href="fondements.html" style="color:var(--accent3);font-weight:700">cadres de référence</a> apparaîtront ici.</p>
+      <p style="font-size:.85rem">Les retours réflexifs complétés à l'issue du <a href="diagnostic.html" style="color:var(--accent3);font-weight:700">dépistage</a> et à la lecture des <a href="fondements.html" style="color:var(--accent3);font-weight:700">cadres de référence</a> apparaîtront ici.</p>
     </div>
   </div>
 
   <div class="info-block" style="margin-top:30px">
-    <strong>Évolutions à venir :</strong> historique longitudinal des diagnostics (comparer ses radars sur 3 mois, 6 mois), bilan post-parcours avec auto-évaluation finale, export PDF de l'ensemble du suivi, cas pratiques sauvegardés.
+    <strong>Évolutions à venir :</strong> historique longitudinal des dépistages (comparer ses radars sur 3 mois, 6 mois), bilan post-parcours avec auto-évaluation finale, export PDF de l'ensemble du suivi, cas pratiques sauvegardés.
   </div>
 
   <div class="suivi-card" id="satisfaction" style="margin-top:30px;">
@@ -1242,7 +1242,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
   <div class="aut-export-text">
     <div class="aut-export-eyebrow">Synthese</div>
     <div class="aut-export-title">Exporter mon parcours</div>
-    <div class="aut-export-desc">Generer un recapitulatif PDF de votre progression : diagnostic, modules completes, date de debut, temps passe. Utile pour archivage personnel ou validation de formation continue.</div>
+    <div class="aut-export-desc">Generer un recapitulatif PDF de votre progression : dépistage, modules completes, date de debut, temps passe. Utile pour archivage personnel ou validation de formation continue.</div>
   </div>
   <button class="aut-export-btn" onclick="autExportPDF()">
     Exporter en PDF
@@ -1255,7 +1255,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 <footer>
   <div class="footer-links">
       <a href="index.html">Accueil</a>
-      <a href="diagnostic.html">Diagnostic</a>
+      <a href="diagnostic.html">Dépistage</a>
       <a href="modules.html">Modules</a>
       <a href="fondements.html">Cadres de référence</a>
       <a href="bibliotheque.html">Bibliothèque</a>
@@ -1416,7 +1416,7 @@ window.addEventListener('DOMContentLoaded', function(){
   document.getElementById('stat-time').textContent = formatTime(totalTime);
   document.getElementById('stat-engagement').textContent = engagements;
 
-  // Diagnostic
+  // Dépistage
   var diag = getDiagnostic();
   if(diag){
     document.getElementById('stat-diag').textContent = formatDate(diag.completedAt || diag.savedAt);
@@ -1424,13 +1424,13 @@ window.addEventListener('DOMContentLoaded', function(){
     var recos = (diag.recommendedModules || []).slice(0,3).map(function(m){ return 'Module ' + m; }).join(', ');
     document.getElementById('diag-history').innerHTML +=
       '<div style="padding:12px 0;line-height:1.7">'
-      + '<strong>Dernier diagnostic :</strong> ' + formatDate(diag.completedAt) + '<br>'
+      + '<strong>Dernier dépistage :</strong> ' + formatDate(diag.completedAt) + '<br>'
       + '<strong>Modules recommandés :</strong> ' + recos + '<br>'
-      + '<a href="diagnostic.html" style="display:inline-block;margin-top:8px;color:var(--accent3);font-weight:700">Voir le détail / refaire mon diagnostic →</a>'
+      + '<a href="diagnostic.html" style="display:inline-block;margin-top:8px;color:var(--accent3);font-weight:700">Voir le détail / refaire mon dépistage →</a>'
       + '</div>';
   }
 
-  // Journal réflexif (diagnostic + cadres de référence)
+  // Journal réflexif (dépistage + cadres de référence)
   (function(){
     function escMc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\n/g,'<br>'); }
     function readEntry(key, fallbackKey){
@@ -1439,7 +1439,7 @@ window.addEventListener('DOMContentLoaded', function(){
       return null;
     }
     var entries = [
-      { label: 'À l\'issue du diagnostic PRÉSENCE',
+      { label: 'À l\'issue du dépistage PRÉSENCE',
         l1: 'Ce qui m\'interpelle dans mes résultats :',
         l2: 'Ce que je retiens pour ma pratique :',
         page: 'diagnostic.html',
@@ -1924,7 +1924,7 @@ function autExportPDF(){
   const progress = window.AutProgress ? AutProgress.getProgress() : {};
   const global = window.AutProgress ? AutProgress.getGlobalProgress() : {percent:0,completed:0,total:8};
   
-  // Diagnostic
+  // Dépistage
   let diagInfo = 'Non complété';
   try {
     const d = localStorage.getItem('aut_diagnostic_v3');
@@ -1944,7 +1944,7 @@ function autExportPDF(){
     return `<div class="aut-print-row"><span class="aut-print-label">Module ${m.num} — ${m.titre} :</span> ${status}</div>`;
   }).join('');
   
-  // Journal réflexif (diagnostic + cadres de référence)
+  // Journal réflexif (dépistage + cadres de référence)
   let metacogRows = '';
   try {
     const escMc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\n/g,'<br>');
@@ -1954,7 +1954,7 @@ function autExportPDF(){
       return null;
     };
     const mcEntries = [
-      { t: "À l'issue du diagnostic PRÉSENCE", l1: "Ce qui m'interpelle dans mes résultats :", l2: "Ce que je retiens pour ma pratique :", d: readMc('aut_metacog_diagnostic', 'aut_diag_metacog') },
+      { t: "À l'issue du dépistage PRÉSENCE", l1: "Ce qui m'interpelle dans mes résultats :", l2: "Ce que je retiens pour ma pratique :", d: readMc('aut_metacog_diagnostic', 'aut_diag_metacog') },
       { t: "À la lecture des cadres de référence", l1: "Ce qui a modifié mon raisonnement :", l2: "Ce que j'en fais dans ma pratique :", d: readMc('aut_metacog_fondements') }
     ];
     let rows = '';
@@ -1987,7 +1987,7 @@ function autExportPDF(){
     
     <h2 class="aut-print-h2">Vue d'ensemble</h2>
     <div class="aut-print-row"><span class="aut-print-label">Progression globale :</span> ${global.percent}% (${global.completed}/${global.total} modules complétés)</div>
-    <div class="aut-print-row"><span class="aut-print-label">Diagnostic :</span> ${diagInfo}</div>
+    <div class="aut-print-row"><span class="aut-print-label">Dépistage :</span> ${diagInfo}</div>
     <div class="aut-print-row"><span class="aut-print-label">Dernière activité :</span> ${startDate}</div>
     
 ${metacogRows}

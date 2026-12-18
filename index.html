@@ -364,7 +364,7 @@ function scanAllModules(){
   return {completed: completed, scores: scores, inProgress: inProgress, total: nums.length};
 }
 
-/* Récupérer le diagnostic enregistré */
+/* Récupérer le dépistage enregistré */
 function getDiagnostic(){
   try{
     var raw = localStorage.getItem('aut_diagnostic_v1');
@@ -1338,7 +1338,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
         <nav class="nav-links" aria-label="Navigation principale">
         <a href="index.html" class="nav-link active" aria-current="page">Accueil</a>
     <span class="nav-sep">→</span>
-    <a href="diagnostic.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="1">1</span>Diagnostic</span></a>
+    <a href="diagnostic.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="1">1</span>Dépistage</span></a>
     <span class="nav-sep">→</span>
     <a href="fondements.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="2">2</span>Cadres de référence</span></a>
     <span class="nav-sep">→</span>
@@ -1393,7 +1393,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <div class="aut-welcome-text">
       <div class="aut-welcome-eyebrow" id="aut-welcome-eyebrow">Bienvenue</div>
       <div class="aut-welcome-title" id="aut-welcome-title">Première fois ici ?</div>
-      <div class="aut-welcome-desc" id="aut-welcome-desc">Commencez par le diagnostic rapide (5 minutes) pour identifier vos priorités personnelles.</div>
+      <div class="aut-welcome-desc" id="aut-welcome-desc">Commencez par le dépistage rapide (5 minutes) pour identifier vos priorités personnelles.</div>
       <div class="aut-mini-progress" id="aut-mini-progress" style="display:none;">
         <span><strong id="aut-mini-pct">0%</strong> du parcours</span>
         <div class="aut-mini-progress-track"><div class="aut-mini-progress-fill" id="aut-mini-fill"></div></div>
@@ -1422,10 +1422,10 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
   <p class="hero-sub">Une démarche structurée pour cartographier vos ressources, identifier vos priorités, et travailler durablement votre bien-être professionnel.</p>
 
   <div class="hero-pitch">
-    <strong>9 modules · 1 démarche en 7 étapes · 1 diagnostic personnalisé.</strong> Adossée au modèle PRÉSENCE (Fahim, 2022) et aux travaux de référence en neuroéducation, cette plateforme permet à chaque enseignant·e de construire son propre parcours de développement professionnel, à son rythme.
+    <strong>9 modules · 1 démarche en 7 étapes · 1 dépistage personnalisé.</strong> Adossée au modèle PRÉSENCE (Fahim, 2022) et aux travaux de référence en neuroéducation, cette plateforme permet à chaque enseignant·e de construire son propre parcours de développement professionnel, à son rythme.
     <div style="margin-top:10px;font-size:.85rem;color:var(--text-subtle);display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
       <span style="flex-shrink:0;">⏱</span>
-      <span>Durée estimée du parcours essentiel : <strong>≈ 6h25</strong> (diagnostic complet inclus, hors ressources d'approfondissement, à votre rythme — <a href="modules.html#temps-a-prevoir" style="color:inherit;">détail par module</a>)</span>
+      <span>Durée estimée du parcours essentiel : <strong>≈ 6h25</strong> (dépistage complet inclus, hors ressources d'approfondissement, à votre rythme — <a href="modules.html#temps-a-prevoir" style="color:inherit;">détail par module</a>)</span>
     </div>
   </div>
 
@@ -1469,7 +1469,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 <div style="max-width:1400px;margin:0 auto 36px;padding:50px 28px 30px;text-align:center;">
   <div style="display:inline-block;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--accent3);padding:7px 18px;background:linear-gradient(135deg,rgba(83,52,131,.12),rgba(245,166,35,.10));border:1px solid rgba(83,52,131,.15);border-radius:16px;margin-bottom:20px;box-shadow:0 2px 8px rgba(83,52,131,.08);">Comment commencer ?</div>
   <h2 style="font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:700;color:var(--text-strong);margin:0 0 14px;letter-spacing:-.01em;">Trois portes d'entrée selon votre besoin</h2>
-  <p style="font-size:1.02rem;color:var(--text-muted);margin:0 auto;max-width:680px;line-height:1.6;">Choisissez celle qui correspond le mieux à votre situation actuelle. Vous pouvez ensuite naviguer librement entre les différentes ressources.<br><br><strong>Comment s'articulent ces trois entrées ?</strong> Le <em>diagnostic</em> vous situe et vous oriente. La <em>démarche en 7 étapes</em> est le fil conducteur du parcours. Les <em>modules</em> sont les contenus de formation approfondis, mobilisés à chaque étape de la démarche — ce ne sont pas des parcours séparés, mais les briques d'un même cheminement.</p>
+  <p style="font-size:1.02rem;color:var(--text-muted);margin:0 auto;max-width:680px;line-height:1.6;">Choisissez celle qui correspond le mieux à votre situation actuelle. Vous pouvez ensuite naviguer librement entre les différentes ressources.<br><br><strong>Comment s'articulent ces trois entrées ?</strong> Le <em>dépistage</em> vous situe et vous oriente. La <em>démarche en 7 étapes</em> est le fil conducteur du parcours. Les <em>modules</em> sont les contenus de formation approfondis, mobilisés à chaque étape de la démarche — ce ne sont pas des parcours séparés, mais les briques d'un même cheminement.</p>
 </div>
 
 <section class="portes" aria-label="Trois façons d'aborder la plateforme">
@@ -1626,7 +1626,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
         <svg class="icon icon-lg"><use href="#i-trend"/></svg>
       </div>
       <div class="menu-card-title">Mon suivi</div>
-      <div class="menu-card-desc">Historique de progression, suivi longitudinal de vos diagnostics, cas pratiques et bilan post-parcours.</div>
+      <div class="menu-card-desc">Historique de progression, suivi longitudinal de vos dépistages, cas pratiques et bilan post-parcours.</div>
     </a>
     <a href="bibliotheque.html" class="menu-card menu-biblio">
       <div class="menu-card-icon">
@@ -1648,7 +1648,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 <footer>
   <div class="footer-links">
       <a href="index.html">Accueil</a>
-      <a href="diagnostic.html">Diagnostic</a>
+      <a href="diagnostic.html">Dépistage</a>
       <a href="modules.html">Modules</a>
       <a href="fondements.html">Cadres de référence</a>
       <a href="bibliotheque.html">Bibliothèque</a>
@@ -2406,9 +2406,9 @@ function dismissResume(){
     
     block.style.display = 'block';
   } else if (progress.diagnosticDone) {
-    // Diagnostic fait mais pas de module commencé
+    // Dépistage fait mais pas de module commencé
     if (icon) icon.textContent = '';
-    eyebrow.textContent = 'Diagnostic terminé';
+    eyebrow.textContent = 'Dépistage terminé';
     title.textContent = 'Découvrez les modules recommandés';
     desc.textContent = 'Sur la base de votre profil, explorez le catalogue pour choisir vos premiers modules.';
     cta.href = 'modules.html';
@@ -2420,13 +2420,13 @@ function dismissResume(){
     updateRemainingTime();
     block.style.display = 'block';
   } else {
-    // Première visite : suggérer le diagnostic
+    // Première visite : suggérer le dépistage
     if (icon) icon.textContent = '';
     eyebrow.textContent = 'Première étape';
     title.textContent = 'Commencez par identifier vos priorités';
-    desc.textContent = 'Le diagnostic rapide (5 minutes) vous dira où concentrer votre énergie en premier. C\'est la meilleure porte d\'entrée pour ce parcours.';
+    desc.textContent = 'Le dépistage rapide (5 minutes) vous dira où concentrer votre énergie en premier. C\'est la meilleure porte d\'entrée pour ce parcours.';
     cta.href = 'diagnostic.html';
-    cta.textContent = 'Faire le diagnostic →';
+    cta.textContent = 'Faire le dépistage →';
     block.style.display = 'block';
   }
 })();
@@ -2555,11 +2555,11 @@ document.addEventListener('click',function(e){
     +'<h2 class="onboard-title">Par où commencer ?</h2>'
     +'<p class="onboard-intro">Cette formation se construit en 3 temps. Suivez le parcours recommandé pour une progression cohérente.</p>'
     +'<div class="onboard-steps">'
-    +'<a class="onboard-step" href="diagnostic.html"><div class="onboard-step-num" style="background:var(--accent1)">1</div><div class="onboard-step-body"><div class="onboard-step-label">Diagnostic PRÉSENCE</div><div class="onboard-step-desc">Identifiez vos forces et axes de développement (5 min).</div></div></a>'
+    +'<a class="onboard-step" href="diagnostic.html"><div class="onboard-step-num" style="background:var(--accent1)">1</div><div class="onboard-step-body"><div class="onboard-step-label">Dépistage PRÉSENCE</div><div class="onboard-step-desc">Identifiez vos forces et axes de développement (5 min).</div></div></a>'
     +'<a class="onboard-step" href="fondements.html"><div class="onboard-step-num" style="background:var(--accent3)">2</div><div class="onboard-step-body"><div class="onboard-step-label">Cadres de référence</div><div class="onboard-step-desc">La vue d\'ensemble des modèles théoriques et neuroscientifiques ; chaque module en reprend ensuite la part utile à sa pratique.</div></div></a>'
-    +'<a class="onboard-step" href="modules.html"><div class="onboard-step-num" style="background:var(--sage)">3</div><div class="onboard-step-body"><div class="onboard-step-label">Modules de formation</div><div class="onboard-step-desc">Explorez les 9 modules selon vos résultats au diagnostic.</div></div></a>'
+    +'<a class="onboard-step" href="modules.html"><div class="onboard-step-num" style="background:var(--sage)">3</div><div class="onboard-step-body"><div class="onboard-step-label">Modules de formation</div><div class="onboard-step-desc">Explorez les 9 modules selon vos résultats au dépistage.</div></div></a>'
     +'</div>'
-    +'<button class="onboard-cta" onclick="window.startOnboard()">Commencer par le diagnostic →</button>'
+    +'<button class="onboard-cta" onclick="window.startOnboard()">Commencer par le dépistage →</button>'
     +'<button class="onboard-skip" onclick="window.closeOnboard()">Explorer librement</button>'
     +'</div>';
   document.body.appendChild(ov);

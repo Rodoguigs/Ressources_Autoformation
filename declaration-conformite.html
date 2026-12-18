@@ -349,7 +349,7 @@ function scanAllModules(){
   return {completed: completed, inProgress: inProgress, total: nums.length};
 }
 
-/* Récupérer le diagnostic enregistré */
+/* Récupérer le dépistage enregistré */
 function getDiagnostic(){
   try{
     var raw = localStorage.getItem('aut_diagnostic_v1');
@@ -1030,7 +1030,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
       <nav class="nav-links" aria-label="Navigation principale">
         <a href="index.html" class="nav-link">Accueil</a>
     <span class="nav-sep">→</span>
-    <a href="diagnostic.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="1">1</span>Diagnostic</span></a>
+    <a href="diagnostic.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="1">1</span>Dépistage</span></a>
     <span class="nav-sep">→</span>
     <a href="fondements.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="2">2</span>Cadres de référence</span></a>
     <span class="nav-sep">→</span>
@@ -1116,7 +1116,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 
 <section class="reading-mode-section">
   <h2 style="margin-top:0;">Modalités pédagogiques</h2>
-  <p>La formation s'organise en neuf modules autonomes, précédés d'un diagnostic d'autoévaluation qui personnalise les recommandations de parcours. Chaque module combine apports théoriques (fondés sur la littérature scientifique citée), illustrations pratiques, et une section « Pour aller plus loin » optionnelle pour les apprenant·es souhaitant approfondir. Deux modes de progression sont proposés : un parcours complet séquentiel, ou un parcours sélectif limité aux modules pertinents pour la situation de l'apprenant·e. Une bibliothèque de ressources complémentaires (fiches, grilles, lectures) est accessible en tout temps.</p>
+  <p>La formation s'organise en neuf modules autonomes, précédés d'un dépistage d'autoévaluation qui personnalise les recommandations de parcours. Chaque module combine apports théoriques (fondés sur la littérature scientifique citée), illustrations pratiques, et une section « Pour aller plus loin » optionnelle pour les apprenant·es souhaitant approfondir. Deux modes de progression sont proposés : un parcours complet séquentiel, ou un parcours sélectif limité aux modules pertinents pour la situation de l'apprenant·e. Une bibliothèque de ressources complémentaires (fiches, grilles, lectures) est accessible en tout temps.</p>
 </section>
 
 <section class="reading-mode-section">
@@ -1127,7 +1127,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 <section class="reading-mode-section">
   <h2 style="margin-top:0;">Volume horaire</h2>
   <div style="background:var(--surface-alt);border:1px solid var(--border-soft);border-radius:10px;padding:14px 18px;margin-top:10px;">
-    <div style="display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:.85rem;border-bottom:1px solid var(--border-soft);"><span>Diagnostic (bilan complet)</span><span style="white-space:nowrap;color:var(--text-subtle);">~20 min</span></div>
+    <div style="display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:.85rem;border-bottom:1px solid var(--border-soft);"><span>Dépistage (bilan complet)</span><span style="white-space:nowrap;color:var(--text-subtle);">~20 min</span></div>
     <div style="display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:.85rem;border-bottom:1px solid var(--border-soft);"><span>9 modules (théorie, pratique, validation)</span><span style="white-space:nowrap;color:var(--text-subtle);">~5h50</span></div>
     <div style="display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:.85rem;border-bottom:1px solid var(--border-soft);"><span>Synthèse et attestation</span><span style="white-space:nowrap;color:var(--text-subtle);">~10 min</span></div>
     <div style="display:flex;justify-content:space-between;gap:10px;padding:4px 0 2px;font-size:.85rem;"><span>Questionnaire de satisfaction</span><span style="white-space:nowrap;color:var(--text-subtle);">~5 min</span></div>
@@ -1159,7 +1159,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 <footer>
   <div class="footer-links">
       <a href="index.html">Accueil</a>
-      <a href="diagnostic.html">Diagnostic</a>
+      <a href="diagnostic.html">Dépistage</a>
       <a href="modules.html">Modules</a>
       <a href="fondements.html">Cadres de référence</a>
       <a href="bibliotheque.html">Bibliothèque</a>
@@ -1687,7 +1687,7 @@ function setReadingMode(mode){
       hint.innerHTML = '<strong>Mode parcours complet activé.</strong> Nous vous recommandons de suivre les modules dans l\'ordre : 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 → 9. Chaque module prépare le suivant.';
       /* hint toujours visible */
     } else {
-      hint.innerHTML = '<strong>Mode sélectif activé.</strong> Parcourez les modules ci-dessous et ouvrez ceux qui correspondent à vos besoins actuels. Faites le diagnostic si vous hésitez sur les modules prioritaires.';
+      hint.innerHTML = '<strong>Mode sélectif activé.</strong> Parcourez les modules ci-dessous et ouvrez ceux qui correspondent à vos besoins actuels. Faites le dépistage si vous hésitez sur les modules prioritaires.';
       /* hint toujours visible */
     }
   }
