@@ -1006,7 +1006,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 /* Grille de livres */
 .res-book-grid{
   display:grid;
-  grid-template-columns:repeat(auto-fill, minmax(380px, 1fr));
+  grid-template-columns:repeat(auto-fill, minmax(min(380px, 100%), 1fr));
   gap:18px;
 }
 
@@ -1039,6 +1039,23 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
   background:rgba(255,255,255,.05);
   flex-shrink:0;
   align-self:flex-start;
+}
+
+.res-book-cover-link{
+  display:block;
+  flex-shrink:0;
+  align-self:flex-start;
+  line-height:0;
+  border-radius:8px;
+  transition:transform .15s, box-shadow .15s;
+}
+.res-book-cover-link:hover{
+  transform:scale(1.04);
+  box-shadow:0 4px 14px rgba(0,0,0,.3);
+}
+.res-book-cover-link:focus-visible{
+  outline:3px solid var(--gold);
+  outline-offset:3px;
 }
 
 .res-book-meta{
@@ -2467,12 +2484,14 @@ Pour l'enseignant·e, elle offre une grille de lecture de son propre bien-être 
 </div>
 </div>
 <div class="res-book-card" id="res-gaillard-sociotherapie">
-<img alt="Enfants et adolescents en grande difficulté : la révolution sociothérapeutique" class="res-book-cover" loading="lazy" src="https://raw.githubusercontent.com/Rodoguigs/Ressources_Autoformation/main/images/Gaillard-revolution-sociotherapeutique.jpg"/>
+<a class="res-book-cover-link" data-lien="gaillard_sociotherapie" href="pdf/enfants-adolescents-grande-difficulte.pdf" download aria-label="Télécharger la synthèse PDF : Enfants et adolescents en grande difficulté" title="Télécharger la synthèse (PDF)"><img alt="Enfants et adolescents en grande difficulté : la révolution sociothérapeutique" class="res-book-cover" loading="lazy" src="https://raw.githubusercontent.com/Rodoguigs/Ressources_Autoformation/main/images/Gaillard-revolution-sociotherapeutique.jpg"/></a>
 <div>
 <div class="res-book-meta">Grande difficulté · Stress et trauma · Accompagnement</div>
 <div class="res-book-title">Enfants et adolescents en grande difficulté : la révolution sociothérapeutique — Nouvelles stratégies psycho-éducatives et thérapeutiques</div>
 <div class="res-book-author">Jean-Paul Gaillard — 2018, ESF Sciences humaines</div>
 <p class="res-book-desc">Consacré aux jeunes suivis en éducation spécialisée, l'ouvrage relie leurs comportements à un stress polytraumatique et s'appuie sur des travaux en épigénétique touchant la régulation du stress. L'auteur y explique pourquoi certaines routines éducatives classiques aggravent les difficultés et présente son modèle d'accompagnement, la sociothérapie. Éclairage complémentaire pour les situations de comportement les plus résistantes.</p>
+<p class="res-book-desc"><strong>Synthèse thématique (PDF, 25 pages)</strong> : 12 thèmes, dont des outils concrets et des pistes pour la classe.<br/><em>Florence Griessen &amp; Guillaume Roduit (2026) · En collaboration avec Cherine Fahim · Endoxa Neuroscience</em></p>
+<a class="res-book-link" data-lien="gaillard_sociotherapie" href="pdf/enfants-adolescents-grande-difficulte.pdf" download>Télécharger la synthèse</a>
 </div>
 </div>
 <div class="res-book-card" id="res-borst-40seances">
