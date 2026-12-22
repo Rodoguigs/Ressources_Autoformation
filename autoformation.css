@@ -529,6 +529,12 @@ h1,h2,h3,h4,.mod-section-title,.mod-card-title{letter-spacing:-.01em}
 [data-theme="dark"] .mod-section-num{background:var(--violet-doux)!important;color:var(--accent3)!important}
 [data-theme="dark"] :is(.cefer-letter,.perma-letter){background:#fff!important}
 
+/* ─── Cadres : partie en cours dans le sommaire (même repère que dans les modules) ─── */
+.toc-link{border-left:0;border-radius:10px;margin-bottom:2px}
+.toc-link.active{background:var(--violet-doux)}
+.toc-link.active .toc-title,.toc-link.active .toc-sub{color:var(--accent3)}
+.toc-link.active .toc-num,[data-theme="dark"] .toc-link.active .toc-num{background:var(--action)!important;color:#fff!important}
+
 /* ─── Glossaire par thème ─── */
 [hidden]{display:none!important}
 .gloss-themes{max-width:980px;margin:18px auto 8px;display:flex;flex-wrap:wrap;gap:8px}
