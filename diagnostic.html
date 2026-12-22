@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="polices.css?v=20261222-3">
+<link rel="stylesheet" href="polices.css?v=20261222-5">
 <script>
 (function() {
   try {
@@ -698,9 +698,9 @@ a.diag-btn-secondary{color:var(--accent3)}
 [data-theme="dark"] .gloss-term.tip-below .gloss-tip::after{border-top-color:transparent;border-bottom-color:#2a2d36;}
 .gloss-tip.tip-below .gloss-tip-box::after{top:auto;bottom:100%;border-top-color:transparent;border-bottom-color:var(--text-strong);}
 </style>
-<link rel="stylesheet" href="autoformation.css?v=20261222-3">
+<link rel="stylesheet" href="autoformation.css?v=20261222-5">
 </head>
-<body>
+<body class="p-depistage">
 <a href="#main" class="skip-link">Aller au contenu principal</a>
 
 <!-- Barre de progression globale -->
@@ -970,15 +970,15 @@ var COMPOSANTES = [
 ];
 
 var MODULES_META = {
-  1: {titre:'Bien-être professionnel', color:'#e94560', fichier:'module1.html'},
-  2: {titre:'Prévention du burnout', color:'#4a68c8', fichier:'module2.html'},
-  3: {titre:'Besoins de formation', color:'#0f3460', fichier:'module3.html'},
-  4: {titre:'Vulnérabilité au stress', color:'#3f7d3b', fichier:'module4.html'},
-  5: {titre:'Posture professionnelle et modèle PRÉSENCE', color:'#b5307f', fichier:'module5.html'},
-  6: {titre:'Cartographie des ressources', color:'#138d75', fichier:'module6.html'},
-  7: {titre:'Mentorat entre pairs', color:'#2980b9', fichier:'module7.html'},
-  8: {titre:'TDAH, classes difficiles et autodétermination', color:'#8e44ad', fichier:'module8.html'},
-  9: {titre:'Prendre soin de soi', color:'#b83d72', fichier:'module9.html'}
+  1: {titre:'Bien-être professionnel', color:'#b23a2e', fichier:'module1.html'},
+  2: {titre:'Prévention du burnout', color:'#1b6a9f', fichier:'module2.html'},
+  3: {titre:'Besoins de formation', color:'#3c4bb3', fichier:'module3.html'},
+  4: {titre:'Vulnérabilité au stress', color:'#3d7427', fichier:'module4.html'},
+  5: {titre:'Posture professionnelle et modèle PRÉSENCE', color:'#95299a', fichier:'module5.html'},
+  6: {titre:'Cartographie des ressources', color:'#0c6c5f', fichier:'module6.html'},
+  7: {titre:'Mentorat entre pairs', color:'#1c5290', fichier:'module7.html'},
+  8: {titre:'TDAH, classes difficiles et autodétermination', color:'#5b37a2', fichier:'module8.html'},
+  9: {titre:'Prendre soin de soi', color:'#ad2360', fichier:'module9.html'}
 };
 
 /* ═══════════════════════════════════════════════════════════════
@@ -2103,7 +2103,7 @@ function ouvrirSelonAncre(){
    ═══════════════════════════════════════════════════════════════ */
 (function(){
   'use strict';
-  var HEP_CONFIG_URL = 'hep-config.json?v=20261222-3';
+  var HEP_CONFIG_URL = 'hep-config.json?v=20261222-5';
   var _hepConfig = null, _hepPassword = null;
 
   function getUserMode(){ try { var data = localStorage.getItem('aut_user_mode'); if (!data) return { mode: 'personal', name: '' }; return JSON.parse(data); } catch(e) { return { mode: 'personal', name: '' }; } }
@@ -2236,7 +2236,7 @@ function ouvrirSelonAncre(){
 })();
 </script>
 
-<script src="autoformation.js?v=20261222-3"></script>
+<script src="autoformation.js?v=20261222-5"></script>
 
 <script>
 // Mise à jour de la barre de progression
@@ -2263,7 +2263,7 @@ function openAutSearch(){
   document.getElementById('aut-search-modal').classList.add('open');
   setTimeout(() => document.getElementById('aut-search-input').focus(), 100);
   if (!autSearchIndex) {
-    fetch('aut-search-index.json?v=20261222-3')
+    fetch('aut-search-index.json?v=20261222-5')
       .then(r => r.json())
       .then(data => { autSearchIndex = data; })
       .catch(e => console.warn('Index recherche indisponible:', e));

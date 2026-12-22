@@ -13,7 +13,7 @@
   <meta property="og:locale" content="fr_CH">
   <meta name="twitter:card" content="summary">
 
-<link rel="stylesheet" href="polices.css?v=20261222-3">
+<link rel="stylesheet" href="polices.css?v=20261222-5">
 <script>
 (function() {
   try {
@@ -2350,9 +2350,9 @@ body{
 .guide-inline-link{color:var(--mod-color-deep,var(--accent3));font-weight:600;text-decoration:underline;text-underline-offset:2px}
 .guide-inline-link:hover{color:var(--mod-color,var(--accent3))}
 </style>
-<link rel="stylesheet" href="autoformation.css?v=20261222-3">
+<link rel="stylesheet" href="autoformation.css?v=20261222-5">
 </head>
-<body>
+<body class="p-m3">
 
 <!-- Barre de progression globale -->
 <div class="aut-progress-bar"><div class="aut-progress-fill" id="aut-global-fill"></div></div>
@@ -2411,13 +2411,34 @@ body{
     <svg class="icon"><use href="#i-leaf"/></svg>
     Autoformation
   </a>
-  <nav class="app-breadcrumb" aria-label="Fil d'Ariane">
-    <a href="index.html">Accueil</a>
-    <span class="sep">›</span>
-    <a href="modules.html">Modules</a>
-    <span class="sep">›</span>
-    <span class="current" aria-current="page">Module 3 · Profil des besoins de formation</span>
+  <nav class="nav-links" aria-label="Navigation principale">
+        <a href="index.html" class="nav-link">Accueil</a>
+    <span class="nav-sep">→</span>
+    <a href="diagnostic.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="1">1</span>Dépistage</span></a>
+    <span class="nav-sep">→</span>
+    <a href="fondements.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="2">2</span>Cadres de référence</span></a>
+    <span class="nav-sep">→</span>
+    <a href="modules.html" class="nav-link active" aria-current="page"><span class="nav-step"><span class="nav-step-num" data-n="3">3</span>Modules</span></a>
+    <span class="nav-sep">→</span>
+    <a href="mon-suivi.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="4">4</span>Suivi et bilan</span></a>
+    <div class="nav-plus-wrap" id="nav-plus-wrap">
+      <button class="nav-plus-btn" onclick="toggleNavPlus()" aria-haspopup="true" aria-expanded="false" aria-controls="nav-plus-dropdown" type="button"><span class="lib-plus">Plus</span><span class="lib-menu">Menu</span> <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="nav-plus-dropdown" id="nav-plus-dropdown">
+        <a href="diagnostic.html" class="menu-etroit">1. Dépistage</a>
+        <a href="fondements.html" class="menu-etroit">2. Cadres de référence</a>
+        <a href="modules.html" class="menu-etroit active" aria-current="page">3. Modules</a>
+        <a href="mon-suivi.html" class="menu-etroit">4. Suivi et bilan</a>
+        <a href="bibliotheque.html" class="menu-etroit">Bibliothèque</a>
+        <a href="demarche.html">Démarche</a>
+        <a href="glossaire.html">Glossaire</a>
+      </div>
+    </div>
   </nav>
+  <a href="bibliotheque.html" class="nav-biblio-btn" title="Bibliothèque">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+    Bibliothèque
+  </a>
   <button type="button" class="mode-badge mode-personal" id="mode-badge" onclick="window.openModeModal()" title="Cliquer pour gérer le mode"><svg class="icon icon-sm"><use href="#i-user"/></svg> <span>Mode personnel</span></button>
   <button class="aut-search-btn" onclick="openAutSearch()" title="Rechercher (Ctrl+K)" aria-label="Rechercher">
   <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px;"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -2462,7 +2483,6 @@ body{
 
 
 <!-- ═══ REPÈRE DU PARCOURS (rempli par autoformation.js) ═══ -->
-<nav class="parcours-repere" data-parcours="repere" data-volet="3" aria-label="Votre parcours"></nav>
 
 <!-- ═══ BANDEAU REPRISE / COMPLÉTÉ ═══ -->
 <div class="resume-banner hidden" id="resume-banner" role="status">
@@ -3953,7 +3973,7 @@ window.addEventListener('DOMContentLoaded', function(){
   'use strict';
 
   // ── Configuration ──────────────────────────────────────────────
-  var HEP_CONFIG_URL = 'hep-config.json?v=20261222-3'; // relatif au fichier HTML
+  var HEP_CONFIG_URL = 'hep-config.json?v=20261222-5'; // relatif au fichier HTML
   var _hepConfig = null;
   var _hepPassword = null;
 
@@ -4296,7 +4316,7 @@ window.addEventListener('DOMContentLoaded', function(){
 })();
 
 </script>
-<script src="autoformation.js?v=20261222-3"></script>
+<script src="autoformation.js?v=20261222-5"></script>
 
 <script>
 // Mise à jour de la barre de progression
@@ -4351,7 +4371,7 @@ function openAutSearch(){
   document.getElementById('aut-search-modal').classList.add('open');
   setTimeout(() => document.getElementById('aut-search-input').focus(), 100);
   if (!autSearchIndex) {
-    fetch('aut-search-index.json?v=20261222-3')
+    fetch('aut-search-index.json?v=20261222-5')
       .then(r => r.json())
       .then(data => { autSearchIndex = data; })
       .catch(e => console.warn('Index recherche indisponible:', e));
@@ -4491,6 +4511,22 @@ document.addEventListener('DOMContentLoaded', function(){
     document.addEventListener(ev,function(e){var el=find(e);if(el)place(el);},{capture:true,passive:true});
   });
 })();
+</script>
+<script>
+/* ── Nav Plus dropdown ── */
+function toggleNavPlus(){
+  var d=document.getElementById('nav-plus-dropdown');
+  if(!d) return;
+  var open = d.style.display==='flex';
+  d.style.display = open ? 'none' : 'flex';
+  d.style.flexDirection = 'column';
+  var b=document.querySelector('.nav-plus-btn'); if(b) b.setAttribute('aria-expanded', open ? 'false' : 'true');
+}
+document.addEventListener('click',function(e){
+  var w=document.getElementById('nav-plus-wrap');
+  var d=document.getElementById('nav-plus-dropdown');
+  if(w&&d&&!w.contains(e.target)) d.style.display='none';
+});
 </script>
 </body>
 </html>

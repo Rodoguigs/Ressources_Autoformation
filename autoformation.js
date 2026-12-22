@@ -309,7 +309,7 @@
 .ps-eyebrow{display:block;font-size:.8rem;font-weight:600;color:var(--text-muted,#555)}
 .ps-desc{display:block;font-size:.88rem;color:var(--text-muted,#555)}
 .ps-cta{background:var(--accent3,#533483);color:#fff;font-weight:700;font-size:.9rem;padding:10px 18px;border-radius:10px;white-space:nowrap}
-.mod-prio{display:inline-block;background:#533483;color:#fff;font-size:.72rem;font-weight:700;padding:2px 9px;border-radius:10px;margin-bottom:5px}
+.mod-prio{display:inline-block;background:var(--action,#533483);color:#fff;font-size:.72rem;font-weight:700;padding:2px 9px;border-radius:10px;margin-bottom:5px}
 .parcours-lecture{background:var(--surface,#fff);border:1px solid var(--border-soft,#ddd);border-radius:14px;padding:18px 22px;margin:0 0 18px;font-size:.95rem;line-height:1.65}
 .parcours-lecture a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .bilan-liste{margin:0;padding:0 0 0 22px;line-height:1.6}
@@ -373,6 +373,26 @@
     });
   }
   
+  /* ═══ Bandeau sur une seule ligne, quels que soient l'écran, le zoom et la taille du texte ═══ */
+  function ajusterBandeau() {
+    const h = document.querySelector('.app-header'), n = h && h.querySelector('.nav-links');
+    if (!n) return;
+    const paliers = ['b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7'];
+    h.classList.remove(...paliers);
+    const deborde = () => n.scrollWidth > n.clientWidth + 1 || h.scrollWidth > h.clientWidth + 1;
+    for (const p of paliers) { if (!deborde()) break; h.classList.add(p); }
+  }
+  function suivreBandeau() {
+    ajusterBandeau();
+    window.addEventListener('resize', ajusterBandeau);
+    window.addEventListener('load', ajusterBandeau);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(ajusterBandeau);
+    if (window.ResizeObserver) {
+      const o = new ResizeObserver(ajusterBandeau);
+      document.querySelectorAll('.app-header, .app-logo, .nav-links > *, .mode-badge, .aut-search-btn').forEach(e => o.observe(e));
+    }
+  }
+  
   function demarrer() {
     // Quitter les cadres vers la suite vaut lecture faite
     if (page() === 'fondements.html') {
@@ -382,6 +402,7 @@
     }
     afficher();
     accessibilite();
+    suivreBandeau();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', demarrer);
   else demarrer();
