@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="polices/polices.css">
+<link rel="stylesheet" href="polices.css">
 <script>
 (function() {
   try {
@@ -33,7 +33,7 @@
   --surface:#ffffff; --surface-alt:#fafbff;
   --text-strong:#1a1a2e; --text-body:#333; --text-muted:#555; --text-subtle:#5a5248;
   --border-soft:rgba(0,0,0,.08);
-  --mod-color: #b5307f;
+  --mod-color: #b5307f; --mod-pastel: #c23fae;
   --mod-color-soft: #fdeef6;
   --mod-color-deep: #84215c;
   --shadow-soft: 0 1px 3px rgba(0,0,0,.02);
@@ -85,7 +85,7 @@
   --border-soft:rgba(255,255,255,.1);
   --accent1:#ff5e7a; --accent2:#5582d4; --accent3:#7b54a0;
   --gold:#ffb74d; --sage:#7fb88a; --sky:#5ab8e8;
-  --mod-color: #e07ab4;
+  --mod-color: #e07ab4; --mod-pastel: #c23fae;
   --mod-color-soft: rgba(83,52,131,.2);
   --mod-color-deep: #f0b0d3;
   --shadow-floating: 0 4px 14px rgba(0,0,0,.5);
@@ -158,7 +158,7 @@ body{
   flex-wrap:wrap;
 }
 .app-logo{
-  font-family:'Playfair Display',serif;
+  font-family:'DM Sans',Arial,sans-serif;
   font-weight:900;font-size:1.05rem;
   color:var(--accent2);text-decoration:none;letter-spacing:-.01em;
   display:inline-flex;align-items:center;gap:8px;
@@ -270,7 +270,7 @@ body{
   width:64px;height:64px;border-radius:16px;
   background:rgba(255,255,255,.18);
   display:flex;align-items:center;justify-content:center;
-  font-family:'Playfair Display',serif;font-size:2rem;font-weight:900;
+  font-family:'DM Sans',Arial,sans-serif;font-size:2rem;font-weight:900;
   border:2px solid rgba(255,255,255,.25);
   flex-shrink:0;
   transition:width .3s, height .3s, font-size .3s, border-radius .3s;
@@ -285,7 +285,7 @@ body{
 }
 .mod-banner.compact .mod-banner-eyebrow{opacity:0;height:0;margin:0}
 .mod-banner-title{
-  font-family:'Playfair Display',serif;
+  font-family:'DM Sans',Arial,sans-serif;
   font-size:2rem;font-weight:700;
   margin:0;line-height:1.15;letter-spacing:-.01em;
   transition:font-size .3s;
@@ -507,13 +507,13 @@ body{
   background:var(--sec-num-bg, var(--mod-color-soft));
   color:var(--sec-num-fg, var(--mod-color-deep));
   display:flex;align-items:center;justify-content:center;
-  font-family:'Playfair Display',serif;font-weight:900;font-size:1.2rem;
+  font-family:'DM Sans',Arial,sans-serif;font-weight:900;font-size:1.2rem;
   flex-shrink:0;
   box-shadow:0 0 0 4px var(--sec-tint, var(--mod-color-soft));
 }
 [data-theme="dark"] .mod-section-num{color:var(--mod-color)}
 .mod-section-title{
-  font-family:'Playfair Display',serif;
+  font-family:'DM Sans',Arial,sans-serif;
   font-size:1.5rem;font-weight:700;
   color:var(--text-strong);margin:0;line-height:1.2;
 }
@@ -535,7 +535,7 @@ body{
 
 /* ─── Sous-titres uniformisés ─── */
 .mod-subtitle{
-  font-family:'Playfair Display',serif;
+  font-family:'DM Sans',Arial,sans-serif;
   font-size:1.15rem;font-weight:700;
   color:var(--text-strong);
   margin:28px 0 12px;
@@ -645,7 +645,7 @@ body{
   content:'\201C';
   position:absolute;
   left:14px;top:0;
-  font-family:'Playfair Display',serif;
+  font-family:'DM Sans',Arial,sans-serif;
   font-size:4.5rem;font-weight:900;
   color:var(--accent3);
   opacity:.35;
@@ -899,7 +899,7 @@ body{
   background:var(--dim-color-soft);color:var(--dim-color);
   display:flex;align-items:center;justify-content:center;
   font-weight:800;font-size:.82rem;flex-shrink:0;
-  font-family:'Playfair Display',serif;
+  font-family:'DM Sans',Arial,sans-serif;
 }
 .fond-grid p{margin:0;font-size:.86rem;max-width:none;color:var(--text-body)}
 
@@ -1027,7 +1027,7 @@ body{
   background:white;color:#92400e;
   display:flex;align-items:center;justify-content:center;
   flex-shrink:0;
-  font-family:'Playfair Display',serif;
+  font-family:'DM Sans',Arial,sans-serif;
   font-size:1.4rem;font-weight:900;
   border:3px solid #d4a854;
   box-shadow:0 2px 6px rgba(146,64,14,.15);
@@ -1042,7 +1042,7 @@ body{
 }
 [data-theme="dark"] .diag-result-eyebrow{color:#fbbf24}
 .diag-result-title{
-  font-family:'Playfair Display',serif;
+  font-family:'DM Sans',Arial,sans-serif;
   font-size:1.15rem;font-weight:700;
   color:var(--text-strong);margin:0 0 6px;
 }
@@ -1198,7 +1198,7 @@ body{
 }
 .thermo-score-num{
   font-weight:700;font-size:1.05rem;color:var(--text-strong);
-  font-family:'Playfair Display',serif;
+  font-family:'DM Sans',Arial,sans-serif;
 }
 .thermo-score-num span{
   color:var(--sec4-rule);
@@ -1220,7 +1220,7 @@ body{
 }
 .thermo-dim{margin-bottom:10px}
 .thermo-dim-head{display:flex;justify-content:space-between;font-size:.82rem;margin-bottom:4px}
-.thermo-dim-val{font-weight:700;color:var(--text-strong);font-family:'Playfair Display',serif}
+.thermo-dim-val{font-weight:700;color:var(--text-strong);font-family:'DM Sans',Arial,sans-serif}
 .thermo-dim-bar{
   height:8px;background:rgba(0,0,0,.06);border-radius:5px;overflow:hidden;
 }
@@ -1272,7 +1272,7 @@ body{
   fill:var(--text-strong);
 }
 .thermo-radar-num{
-  font-size:15px;font-weight:800;font-family:'Playfair Display',serif;
+  font-size:15px;font-weight:800;font-family:'DM Sans',Arial,sans-serif;
 }
 .thermo-bars-col{flex:1;min-width:220px}
 .thermo-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:8px}
@@ -1423,7 +1423,7 @@ body{
   width:46px;height:46px;border-radius:50%;
   background:var(--accent3);color:white;
   display:flex;align-items:center;justify-content:center;
-  font-family:'Playfair Display',serif;font-weight:900;font-size:1.2rem;
+  font-family:'DM Sans',Arial,sans-serif;font-weight:900;font-size:1.2rem;
   flex-shrink:0;
 }
 .next-mod-text{flex:1;min-width:200px}
@@ -1524,7 +1524,7 @@ body{
   flex-shrink:0;font-size:1.1rem;
 }
 .callout-title{
-  font-family:'Playfair Display',serif;
+  font-family:'DM Sans',Arial,sans-serif;
   font-size:1.1rem;font-weight:700;
   margin:0;line-height:1.2;
 }
@@ -1712,7 +1712,7 @@ body{
 }
 [data-theme="dark"] .case-transpose-head{color:#fbbf24}
 .case-transpose-head h4{
-  margin:0;font-family:'Playfair Display',serif;
+  margin:0;font-family:'DM Sans',Arial,sans-serif;
   font-size:1.05rem;font-weight:700;
 }
 .case-transpose p{margin:0 0 10px;font-size:.92rem;line-height:1.6}
@@ -1894,7 +1894,7 @@ body{
 .mode-modal-close:hover{background:var(--surface-alt)}
 
 .mode-modal-title{
-  font-family:'Playfair Display',serif;
+  font-family:'DM Sans',Arial,sans-serif;
   font-size:1.5rem;font-weight:700;
   margin:0 0 8px;color:var(--text-strong);
 }
@@ -2120,7 +2120,7 @@ body{
   margin-bottom:8px;
 }
 .aut-related-title{
-  font-family:'Playfair Display',serif;
+  font-family:'DM Sans',Arial,sans-serif;
   font-size:1.15rem;
   font-weight:700;
   color:var(--text-strong);
@@ -2680,7 +2680,7 @@ body{
       <h3 class="mod-subtitle" id="s3-1">Concepts-clés du module</h3>
       <p>Voici le développement des concepts-clés, repris intégralement du <a href="https://rodoguigs.github.io/Ressources_Autoformation/pdf/guide_formation.pdf#page=12" target="_blank" rel="noopener" class="guide-inline-link">Guide de formation</a> :</p>
       <div style="font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-subtle);font-weight:700;margin:18px 0 8px">Module 5 — Le modèle PRÉSENCE (Fahim, 2022)</div>
-      <h4 style="font-family:'Playfair Display',serif;color:var(--text-strong);font-size:1.05rem;margin:14px 0 8px;font-weight:700">Huit fondements neurobiologiques, huit implications pédagogiques</h4>
+      <h4 style="font-family:'DM Sans',Arial,sans-serif;color:var(--text-strong);font-size:1.05rem;margin:14px 0 8px;font-weight:700">Huit fondements neurobiologiques, huit implications pédagogiques</h4>
       <p>Chaque lettre du modèle PRÉSENCE relie un fondement issu des neurosciences à une implication directe pour la posture professionnelle :</p>
       <ul>
         <li><strong>P — Prédisposition</strong> (génétique et épigénétique) : chaque élève arrive avec une configuration unique ; l'environnement module l'expression des gènes.</li>
@@ -2690,10 +2690,10 @@ body{
         <li><strong>E — Élagage synaptique de l'adolescence</strong> : le cerveau adolescent est en reconstruction ; impulsivité et prise de risque sont neurobiologiques.</li>
         <li><strong>N — Neuroplasticité</strong> : le cerveau reste modifiable toute la vie ; les expériences enrichissantes renforcent les connexions.</li>
         <li><strong>C — Conscience</strong> : la métacognition permet de réguler ses propres processus cognitifs et émotionnels.</li>
-        <li><strong>E — Et libre arbitre</strong> : favoriser l'autonomie renforce la motivation intrinsèque et l'autodétermination.</li>
+        <li><strong>E — Et le libre arbitre</strong> : favoriser l'autonomie renforce la motivation intrinsèque et l'autodétermination.</li>
       </ul>
       <div style="font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-subtle);font-weight:700;margin:24px 0 8px">La posture professionnelle en 8 dimensions</div>
-      <h4 style="font-family:'Playfair Display',serif;color:var(--text-strong);font-size:1.05rem;margin:14px 0 8px;font-weight:700">Une posture qui se travaille, pas un trait inné</h4>
+      <h4 style="font-family:'DM Sans',Arial,sans-serif;color:var(--text-strong);font-size:1.05rem;margin:14px 0 8px;font-weight:700">Une posture qui se travaille, pas un trait inné</h4>
       <ul>
         <li><strong>Corps et présence physiologique</strong> — régulation du tonus, respiration, ancrage (cohérence cardiaque avant la classe).</li>
         <li><strong>Régulation émotionnelle</strong> — gérer ses propres réactions (pause avant de répondre, reformulation interne).</li>
@@ -2706,7 +2706,7 @@ body{
       </ul>
 
       <div style="font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-subtle);font-weight:700;margin:24px 0 8px">Les compétences socio-émotionnelles (CSE)</div>
-      <h4 style="font-family:'Playfair Display',serif;color:var(--text-strong);font-size:1.05rem;margin:14px 0 8px;font-weight:700">Cinq compétences au cœur de la posture</h4>
+      <h4 style="font-family:'DM Sans',Arial,sans-serif;color:var(--text-strong);font-size:1.05rem;margin:14px 0 8px;font-weight:700">Cinq compétences au cœur de la posture</h4>
       <ul>
         <li><strong>Conscience de soi</strong> — identifier ses émotions, ses valeurs et ses modes de fonctionnement.</li>
         <li><strong>Régulation émotionnelle</strong> — moduler l'intensité et la durée de ses réponses émotionnelles.</li>
@@ -2716,7 +2716,7 @@ body{
       </ul>
 
       <div style="font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-subtle);font-weight:700;margin:24px 0 8px">Correspondances PRÉSENCE ↔ Gaudreau</div>
-      <h4 style="font-family:'Playfair Display',serif;color:var(--text-strong);font-size:1.05rem;margin:14px 0 8px;font-weight:700">Deux modèles complémentaires</h4>
+      <h4 style="font-family:'DM Sans',Arial,sans-serif;color:var(--text-strong);font-size:1.05rem;margin:14px 0 8px;font-weight:700">Deux modèles complémentaires</h4>
       <p>Le modèle PRÉSENCE (neurobiologique) et les six ingrédients de Gaudreau (gestion de classe) s'éclairent mutuellement :</p>
       <div style="overflow-x:auto;margin:12px 0">
       <table style="width:100%;border-collapse:collapse;font-size:.88rem">
@@ -2725,10 +2725,10 @@ body{
           <th style="text-align:left;padding:8px 10px;border-bottom:2px solid var(--accent3)">Lettre(s) PRÉSENCE</th>
         </tr></thead>
         <tbody>
-          <tr><td style="padding:7px 10px;border-bottom:1px solid var(--border-soft)">La personne de l'enseignant·e</td><td style="padding:7px 10px;border-bottom:1px solid var(--border-soft)">P, C, E (libre arbitre) — fondements biologiques et conscience de soi</td></tr>
+          <tr><td style="padding:7px 10px;border-bottom:1px solid var(--border-soft)">La personne de l'enseignant·e</td><td style="padding:7px 10px;border-bottom:1px solid var(--border-soft)">P, C, E (Et le libre arbitre) — fondements biologiques et conscience de soi</td></tr>
           <tr><td style="padding:7px 10px;border-bottom:1px solid var(--border-soft)">Gestion des ressources</td><td style="padding:7px 10px;border-bottom:1px solid var(--border-soft)">N, C — développement continu des compétences</td></tr>
           <tr><td style="padding:7px 10px;border-bottom:1px solid var(--border-soft)">Attentes claires</td><td style="padding:7px 10px;border-bottom:1px solid var(--border-soft)">E (élagage ado), C — développement cérébral adolescent</td></tr>
-          <tr><td style="padding:7px 10px;border-bottom:1px solid var(--border-soft)">Relations positives</td><td style="padding:7px 10px;border-bottom:1px solid var(--border-soft)">S, E (libre arbitre) — contagion émotionnelle et motivation</td></tr>
+          <tr><td style="padding:7px 10px;border-bottom:1px solid var(--border-soft)">Relations positives</td><td style="padding:7px 10px;border-bottom:1px solid var(--border-soft)">S, E (Et le libre arbitre) — contagion émotionnelle et motivation</td></tr>
           <tr><td style="padding:7px 10px;border-bottom:1px solid var(--border-soft)">Engagement des élèves</td><td style="padding:7px 10px;border-bottom:1px solid var(--border-soft)">R, N — apprentissage et consolidation</td></tr>
           <tr><td style="padding:7px 10px">Gestion des comportements</td><td style="padding:7px 10px">S, C — régulation de la contagion émotionnelle</td></tr>
         </tbody>
@@ -3134,10 +3134,10 @@ body{
             <span>Dans la grille de correspondance PRÉSENCE ↔ Gaudreau, à quelles lettres PRÉSENCE l'ingrédient « Relations positives » est-il associé ?</span>
           </div>
           <div class="qcm-options" role="radiogroup">
-            <label class="qcm-option"><input type="radio" name="q4" value="opt-q4-a" onchange="checkQcm(this)"> P, C, E (libre arbitre)</label>
+            <label class="qcm-option"><input type="radio" name="q4" value="opt-q4-a" onchange="checkQcm(this)"> P, C, E (Et le libre arbitre)</label>
             <label class="qcm-option"><input type="radio" name="q4" value="opt-q4-b" onchange="checkQcm(this)"> N, C</label>
             <label class="qcm-option"><input type="radio" name="q4" value="opt-q4-c" onchange="checkQcm(this)"> R, N</label>
-            <label class="qcm-option"><input type="radio" name="q4" value="opt-q4-d" onchange="checkQcm(this)"> S, E (libre arbitre)</label>
+            <label class="qcm-option"><input type="radio" name="q4" value="opt-q4-d" onchange="checkQcm(this)"> S, E (Et le libre arbitre)</label>
           </div>
           <div class="qcm-feedback" id="fb-q4"></div>
         </div>
@@ -3771,8 +3771,8 @@ function getQcmExplanation(qName, isCorrect){
     return "La bonne r\u00e9ponse est <strong>Neutralit\u00e9 et non-escalade</strong> \u2014 les autres dimensions concernent la confiance, le cadre ou l'attitude, pas la r\u00e9action aux provocations.";
   }
   if(qName === 'q4'){
-    if(isCorrect) return "« Relations positives » est reli\u00e9 \u00e0 <strong>S (synchronisation)</strong> et <strong>E (libre arbitre)</strong> \u2014 la contagion \u00e9motionnelle positive et la motivation intrins\u00e8que.";
-    return "La bonne r\u00e9ponse est <strong>S, E (libre arbitre)</strong> \u2014 contagion \u00e9motionnelle et motivation, selon la grille de correspondance pr\u00e9sent\u00e9e en Section 3.";
+    if(isCorrect) return "« Relations positives » est reli\u00e9 \u00e0 <strong>S (synchronisation)</strong> et <strong>E (Et le libre arbitre)</strong> \u2014 la contagion \u00e9motionnelle positive et la motivation intrins\u00e8que.";
+    return "La bonne r\u00e9ponse est <strong>S, E (Et le libre arbitre)</strong> \u2014 contagion \u00e9motionnelle et motivation, selon la grille de correspondance pr\u00e9sent\u00e9e en Section 3.";
   }
   if(qName === 'q5'){
     if(isCorrect) return "La <strong>communication non violente (CNV)</strong> vise exactement \u00e0 exprimer ses besoins sans jugement ni accusation, \u00e0 la diff\u00e9rence de l'empathie ou de la gestion de conflits.";
