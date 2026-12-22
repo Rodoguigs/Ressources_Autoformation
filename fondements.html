@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="polices/polices.css">
 <script>
 (function() {
   try {
@@ -111,6 +111,7 @@ a:hover{text-decoration:underline}
 .nav-step-num[data-n="1"]{background:var(--accent1)}
 .nav-step-num[data-n="2"]{background:var(--accent3)}
 .nav-step-num[data-n="3"]{background:var(--sage)}
+.nav-step-num[data-n="4"]{background:#9a6700}
 .nav-link:hover .nav-step-num{transform:scale(1.15)}
 .nav-link.active .nav-step-num{transform:scale(1.15);box-shadow:0 0 0 2px rgba(255,255,255,.6)}
 .nav-biblio-btn{
@@ -1158,8 +1159,16 @@ footer .footer-meta{border-top:1px solid var(--border-soft);padding-top:16px;max
 .nav-links{flex-wrap:wrap;row-gap:4px}
 .nav-link,.nav-biblio-btn,.nav-plus-btn,.nav-step{white-space:nowrap}
 .app-header{row-gap:8px}
-@media (max-width:1100px){
+@media (max-width:1500px){
   .nav-sep{display:none}
+  .app-header{gap:12px;padding-left:20px;padding-right:20px}
+  .nav-links{gap:0}
+  .nav-link{padding:6px 9px}
+}
+@media (max-width:900px){
+  .nav-links{flex:1 1 100%;order:5}
+}
+@media (max-width:1100px){
   .nav-links{gap:2px;font-size:.8rem}
   .nav-link{padding:5px 9px}
 }
@@ -1213,6 +1222,7 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
 [data-theme="dark"] .next-step-card{background:var(--surface,#1a1d26);}
 @media(max-width:600px){.next-step-card{padding:16px 18px;}.next-step-desc{display:none;}}
 </style>
+<link rel="stylesheet" href="autoformation.css">
 </head>
 <body>
 <a href="#main" class="skip-link">Aller au contenu principal</a>
@@ -1221,7 +1231,7 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
 <div class="aut-progress-bar"><div class="aut-progress-fill" id="aut-global-fill"></div></div>
 <div class="aut-progress-info" id="aut-progress-info" style="display:none;">
   
-  <span><strong id="aut-pct">0%</strong> · <span id="aut-count">0/8</span> modules</span>
+  <span><strong id="aut-pct">0%</strong> · <span id="aut-count">0/9</span> modules</span>
 </div>
 
 
@@ -1248,6 +1258,8 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
     <a href="fondements.html" class="nav-link active" aria-current="page"><span class="nav-step"><span class="nav-step-num" data-n="2">2</span>Cadres de référence</span></a>
     <span class="nav-sep">→</span>
     <a href="modules.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="3">3</span>Modules</span></a>
+    <span class="nav-sep">→</span>
+    <a href="mon-suivi.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="4">4</span>Suivi et bilan</span></a>
     <div class="nav-plus-wrap" id="nav-plus-wrap">
       <button class="nav-plus-btn" onclick="toggleNavPlus()" aria-label="Plus" aria-haspopup="true" aria-expanded="false" aria-controls="nav-plus-dropdown" type="button">
         Plus <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="6 9 12 15 18 9"/></svg>
@@ -1255,7 +1267,6 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
       <div class="nav-plus-dropdown" id="nav-plus-dropdown">
         <a href="demarche.html">Démarche</a>
         <a href="glossaire.html">Glossaire</a>
-        <a href="mon-suivi.html">Mon suivi</a>
       </div>
     </div>
   </nav>
@@ -1321,7 +1332,7 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
       <span class="toc-num">4</span>
       <span class="toc-text">
         <span class="toc-title">Le neurodéveloppement de l'élève : deux fenêtres exceptionnelles</span>
-        <span class="toc-sub">Un regard neuroéducatif</span>
+        <span class="toc-sub">Un regard des neurosciences de l'éducation</span>
       </span>
     </a>
     <a href="#part-5" class="toc-link" data-part="5">
@@ -1356,6 +1367,10 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
 
   <!-- ─── Contenu principal ─── -->
   <main id="main" class="fond-content">
+<div class="parcours-lecture" data-parcours="lecture">
+  <strong>Par où commencer ?</strong> Lisez la <a href="#part-3">partie 3, le modèle PRÉSENCE</a> : c'est le fil conducteur du parcours. Les autres parties se consultent au besoin, et chaque module reprend celles qui lui sont utiles.
+  <span data-lecture-priorites></span>
+</div>
 <div class="fond-expand-bar"><button type="button" onclick="setAllParts(false)">Tout déplier</button><button type="button" onclick="setAllParts(true)">Tout replier</button></div>
 <section id="part-1" class="part-section" data-part="1">
 <div class="fondements-part-header part1">
@@ -1657,7 +1672,7 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
 
     <div style="background:white;border-radius:10px;padding:14px 18px;border-left:3px solid var(--accent3);">
       <p style="margin:0;font-size:.92rem;color:var(--text-body);line-height:1.6;">«&nbsp;La capacité de rebondir face à l'adversité et de surfer sur la vague des difficultés.&nbsp;»</p>
-      <div style="font-size:.78rem;color:var(--text-muted);margin-top:8px;font-style:italic;">— Goyette (2023). Approche dynamique et systémique. <em>Cette définition est celle retenue dans la démarche</em>.</div>
+      <div style="font-size:.78rem;color:var(--text-muted);margin-top:8px;font-style:italic;">— Fahim (2025). Approche dynamique et systémique. <em>Cette définition est celle retenue dans la démarche</em>.</div>
     </div>
   </div>
 
@@ -1834,26 +1849,26 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
 <div>
 <div class="fondements-part-sub">Un modèle neuroscientifique</div>
 <div class="fondements-part-title">Le modèle PRÉSENCE</div>
-<p style="font-size:.85rem;color:#555;margin-top:6px;line-height:1.65;">Cadre neuroéducatif développé par Fahim (2022), il articule huit concepts fondamentaux des neurosciences de l'éducation. Cliquer sur chaque lettre pour découvrir le mécanisme et ses implications pédagogiques.</p>
+<p style="font-size:.85rem;color:#555;margin-top:6px;line-height:1.65;">Cadre développé par Fahim (2022), il articule huit concepts fondamentaux des neurosciences de l'éducation. Cliquer sur chaque lettre pour découvrir le mécanisme et ses implications pédagogiques.</p>
 </div>
 </div>
 <!-- ═══════════════════════════════════════════════════════
        MODÈLE PRÉSENCE — intégré dans Fondements
   ════════════════════════════════════════════════════════ -->
 <div id="presence" style="margin-top:48px;">
-<div class="section-label" style="margin-bottom:8px;">Cadre neuroéducatif · Fahim (2022)</div>
+<div class="section-label" style="margin-bottom:8px;">Neurosciences de l'éducation · Fahim (2022)</div>
 <h3 style="font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--deep);margin-bottom:10px;">Le modèle PRÉSENCE — fil conducteur de la démarche</h3>
 <div class="presence-intro" style="margin-bottom:28px;">
 <p style="font-size:.92rem;color:#444;line-height:1.75;">Le modèle <strong>PRÉSENCE</strong> (Fahim, 2022) articule huit concepts fondamentaux des neurosciences de l'éducation. Il offre à l'enseignant·e une grille de lecture du fonctionnement cérébral de ses élèves — et de lui-même — pour ajuster ses pratiques en connaissance de cause. Chaque lettre éclaire un mécanisme neurobiologique réel, traduit ici en gestes pédagogiques concrets.</p>
 <div class="presence-acronym">
-<div class="p-letter-box" style="background:#e94560;">P</div>
-<div class="p-letter-box" style="background:#2d9cdb;">R</div>
-<div class="p-letter-box" style="background:#4a7c59;">É</div>
-<div class="p-letter-box" style="background:#f5a623;">S</div>
-<div class="p-letter-box" style="background:#533483;">E</div>
-<div class="p-letter-box" style="background:#eb5757;">N</div>
-<div class="p-letter-box" style="background:#27ae60;">C</div>
-<div class="p-letter-box" style="background:#0f3460;">E</div>
+<div class="p-letter-box" style="background:var(--lettre-P);">P</div>
+<div class="p-letter-box" style="background:var(--lettre-R);">R</div>
+<div class="p-letter-box" style="background:var(--lettre-E1);">É</div>
+<div class="p-letter-box" style="background:var(--lettre-S);">S</div>
+<div class="p-letter-box" style="background:var(--lettre-E2);">E</div>
+<div class="p-letter-box" style="background:var(--lettre-N);">N</div>
+<div class="p-letter-box" style="background:var(--lettre-C);">C</div>
+<div class="p-letter-box" style="background:var(--lettre-E3);">E</div>
 </div>
 <p style="font-size:.8rem;color:var(--muted);margin-top:10px;">Fahim, C. (2022). PRESENCE d'une Prédisposition : Premier épisode d'une série de huit épisodes sur le cerveau. <em>Cortica, 1</em>(2), 464–492. <a href="https://doi.org/10.26034/cortica.2022.3344" rel="noopener noreferrer" style="color:var(--sky);" target="_blank">https://doi.org/10.26034/cortica.2022.3344</a></p>
 </div>
@@ -1902,7 +1917,7 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
 <div style="grid-column:1/-1;background:linear-gradient(135deg,#fff5f5,#ffe8e8);border-radius:14px;padding:24px 28px;border-left:5px solid var(--accent1);margin-bottom:8px;">
 <div style="font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent1);margin-bottom:8px;">Implications pédagogiques · Contagion émotionnelle</div>
 <div style="font-weight:700;font-size:.97rem;color:var(--deep);margin-bottom:12px;">Effet du stress de l'enseignant sur le cerveau de l'élève</div>
-<p style="font-size:.85rem;color:#555;line-height:1.7;margin-bottom:18px;">Le stress de l'enseignant est perçu par l'élève par <strong>contagion émotionnelle</strong>, via des mécanismes de résonnance affective impliquant notamment les systèmes neuronaux de l'imitation et du partage émotionnel. Cela entraîne une activation de l'amygdale chez l'élève, qui interprète la situation comme potentiellement menaçante et déclenche un <strong>mode de survie</strong>.</p>
+<p style="font-size:.85rem;color:#555;line-height:1.7;margin-bottom:18px;">Le stress de l'enseignant est perçu par l'élève par <strong>contagion émotionnelle</strong>, via des mécanismes de résonance affective impliquant notamment les systèmes neuronaux de l'imitation et du partage émotionnel. Cela entraîne une activation de l'amygdale chez l'élève, qui interprète la situation comme potentiellement menaçante et déclenche un <strong>mode de survie</strong>.</p>
 <div style="font-weight:600;font-size:.85rem;color:var(--deep);margin-bottom:12px;">Dans cet état, quatre mécanismes se dégradent simultanément :</div>
 <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-bottom:16px;">
 <div style="background:white;border-radius:10px;padding:14px;border-left:4px solid var(--accent2);">
@@ -1984,9 +1999,9 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
 </div>
 </div><!-- /neuro-panel -->
 </div><!-- /neuro-toggle wrapper -->
-<div class="presence-acc-card animate" id="presence-P" style="border-top-color:#e94560;">
+<div class="presence-acc-card animate" id="presence-P" style="border-top-color:var(--lettre-P);">
 <div aria-expanded="false" class="presence-acc-header" data-action="togglepresencecard" onkeydown="if(event.key==='Enter'||event.key===' '){togglePresenceCard(this);event.preventDefault();}" role="button" tabindex="0">
-<div class="presence-acc-letter" style="color:#e94560;">P</div>
+<div class="presence-acc-letter" style="color:var(--lettre-txt-P);">P</div>
 <div class="presence-acc-title-wrap">
 <div class="presence-acc-title">Prédisposition génétique &amp; épigénétique</div>
 </div>
@@ -1994,16 +2009,16 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
 </div>
 <div class="presence-acc-body">
 <div style="padding-top:14px;font-size:.83rem;color:#555;line-height:1.6;">
-<strong style="display:block;font-size:.78rem;color:#e94560;margin-bottom:4px;">Ce que dit la science</strong>
+<strong style="display:block;font-size:.78rem;color:var(--lettre-txt-P);margin-bottom:4px;">Ce que dit la science</strong>
           Chaque élève arrive en classe avec un profil biologique unique. Mais les gènes ne sont pas un destin fixe : l'environnement classe — la qualité des interactions, le niveau de stress, la richesse des expériences — influence directement l'expression génétique via des mécanismes épigénétiques.
-          <strong style="display:block;font-size:.78rem;color:#e94560;margin-top:8px;margin-bottom:4px;">En classe, concrètement</strong>
+          <strong style="display:block;font-size:.78rem;color:var(--lettre-txt-P);margin-top:8px;margin-bottom:4px;">En classe, concrètement</strong>
           Proposer plusieurs entrées dans la tâche (visuelle, orale, manipulation). Observer les réponses différentielles plutôt que de les homogénéiser. Adopter une posture de curiosité face à la variabilité — elle n'est pas un obstacle, elle est le reflet de la biologie.
           </div>
 </div>
 </div>
-<div class="presence-acc-card animate delay-1" id="presence-R" style="border-top-color:#2d9cdb;">
+<div class="presence-acc-card animate delay-1" id="presence-R" style="border-top-color:var(--lettre-R);">
 <div aria-expanded="false" class="presence-acc-header" data-action="togglepresencecard" onkeydown="if(event.key==='Enter'||event.key===' '){togglePresenceCard(this);event.preventDefault();}" role="button" tabindex="0">
-<div class="presence-acc-letter" style="color:#2d9cdb;">R</div>
+<div class="presence-acc-letter" style="color:var(--lettre-txt-R);">R</div>
 <div class="presence-acc-title-wrap">
 <div class="presence-acc-title">Réseaux de neurones</div>
 </div>
@@ -2011,9 +2026,9 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
 </div>
 <div class="presence-acc-body">
 <div style="padding-top:14px;font-size:.83rem;color:#555;line-height:1.6;">
-<strong style="display:block;font-size:.78rem;color:#2d9cdb;margin-bottom:4px;">Ce que dit la science</strong>
+<strong style="display:block;font-size:.78rem;color:var(--lettre-txt-R);margin-bottom:4px;">Ce que dit la science</strong>
           Apprendre, c'est créer et consolider des connexions entre neurones. Ces réseaux se renforcent par la répétition active, la pratique variée et le retour d'information immédiat. Un contenu vu une seule fois ne laisse qu'une trace fragile.
-          <strong style="display:block;font-size:.78rem;color:#2d9cdb;margin-top:8px;margin-bottom:4px;">En classe, concrètement</strong>
+          <strong style="display:block;font-size:.78rem;color:var(--lettre-txt-R);margin-top:8px;margin-bottom:4px;">En classe, concrètement</strong>
           Réactiver les acquis en début de séance (rappel, quiz rapide, carte mentale). Alterner les formats — résoudre, expliquer, créer, évaluer. Valoriser l'erreur comme signal visible d'un réseau en cours de câblage, pas comme un échec.
           </div>
 <div class="encadrement-note" style="margin-top:10px;margin-bottom:2px;">
@@ -2025,9 +2040,9 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
 </div>
 </div>
 </div>
-<div class="presence-acc-card animate delay-1" id="presence-E1" style="border-top-color:#4a7c59;">
+<div class="presence-acc-card animate delay-1" id="presence-E1" style="border-top-color:var(--lettre-E1);">
 <div aria-expanded="false" class="presence-acc-header" data-action="togglepresencecard" onkeydown="if(event.key==='Enter'||event.key===' '){togglePresenceCard(this);event.preventDefault();}" role="button" tabindex="0">
-<div class="presence-acc-letter" style="color:#4a7c59;">É</div>
+<div class="presence-acc-letter" style="color:var(--lettre-txt-E1);">É</div>
 <div class="presence-acc-title-wrap">
 <div class="presence-acc-title">Élagage synaptique (enfance)</div>
 </div>
@@ -2035,9 +2050,9 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
 </div>
 <div class="presence-acc-body">
 <div style="padding-top:14px;font-size:.83rem;color:#555;line-height:1.6;">
-<strong style="display:block;font-size:.78rem;color:#4a7c59;margin-bottom:4px;">Ce que dit la science</strong>
+<strong style="display:block;font-size:.78rem;color:var(--lettre-txt-E1);margin-bottom:4px;">Ce que dit la science</strong>
           Après une explosion synaptique dans les premières années de vie, le cerveau procède à un <strong>premier élagage intense</strong> entre environ 2 et 6 ans : les connexions peu stimulées disparaissent, les réseaux actifs se renforcent. Ce processus — documenté dès les années 1980 <em>(Huttenlocher, 1979)</em> et précisé depuis <em>(Huttenlocher &amp; Dabholkar, 1997)</em> — détermine en grande partie l'architecture cérébrale de l'enfant. Les premières années scolaires sont donc une <strong>fenêtre de plasticité maximale</strong> pour le langage, les émotions et les fondations cognitives.
-          <strong style="display:block;font-size:.78rem;color:#4a7c59;margin-top:8px;margin-bottom:4px;">En classe, concrètement</strong>
+          <strong style="display:block;font-size:.78rem;color:var(--lettre-txt-E1);margin-top:8px;margin-bottom:4px;">En classe, concrètement</strong>
           Multiplier les expériences riches, sensorielles et cognitives. Créer un environnement sécurisant — le stress chronique perturbe l'élagage et fragilise les réseaux préfrontaux en développement. Proposer des rituels signifiants et des activités variées, car le cerveau consolide ce qui est activé répétitivement.
           <div style="margin-top:10px;padding:8px 12px;background:#f0f7f4;border-radius:8px;font-size:.73rem;color:#555;line-height:1.6;">
             Huttenlocher, P.R. (1979). Synaptic density in human frontal cortex. <em>Brain Research, 163</em>(2), 195–205. ·
@@ -2046,9 +2061,9 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
 </div>
 </div>
 </div>
-<div class="presence-acc-card animate delay-2" id="presence-S" style="border-top-color:#f5a623;">
+<div class="presence-acc-card animate delay-2" id="presence-S" style="border-top-color:var(--lettre-S);">
 <div aria-expanded="false" class="presence-acc-header" data-action="togglepresencecard" onkeydown="if(event.key==='Enter'||event.key===' '){togglePresenceCard(this);event.preventDefault();}" role="button" tabindex="0">
-<div class="presence-acc-letter" style="color:#f5a623;">S</div>
+<div class="presence-acc-letter" style="color:var(--lettre-txt-S);">S</div>
 <div class="presence-acc-title-wrap">
 <div class="presence-acc-title">Synchronisation cérébrale</div>
 </div>
@@ -2056,35 +2071,35 @@ section.fondements-part > .fondements-part-header:hover{filter:brightness(1.06);
 </div>
 <div class="presence-acc-body">
 <div style="padding-top:14px;font-size:.83rem;color:#555;line-height:1.6;">
-<strong style="display:block;font-size:.78rem;color:#f5a623;margin-bottom:4px;">Ce que dit la science</strong>
+<strong style="display:block;font-size:.78rem;color:var(--lettre-txt-S);margin-bottom:4px;">Ce que dit la science</strong>
 En interaction, les cerveaux se synchronisent : le calme de l'enseignant·e se propage neurobiologiquement dans la classe. Le contact visuel, la voix posée et l'écoute active favorisent cet alignement émotionnel — fondement neurobiologique de la relation pédagogique.
-<strong style="display:block;font-size:.78rem;color:#f5a623;margin-top:12px;margin-bottom:4px;">La relation maître-élève : ce que la recherche montre</strong>
+<strong style="display:block;font-size:.78rem;color:var(--lettre-txt-S);margin-top:12px;margin-bottom:4px;">La relation maître-élève : ce que la recherche montre</strong>
 <div style="background:#fffbf0;border-left:3px solid #f5a623;border-radius:0 8px 8px 0;padding:10px 14px;margin:6px 0 10px;">
 La qualité de la relation enseignant·e–élève a un impact direct sur la <strong>performance scolaire, la persévérance et le risque de décrochage</strong> <em>(Potvin et al., 2007)</em>. Les élèves qui rapportent des relations positives avec leurs enseignants présentent une meilleure adaptation à l'école en termes d'engagement scolaire et d'autorégulation <em>(Doré-Côté, 2006)</em>.
 </div>
 
-<strong style="display:block;font-size:.77rem;color:#b8860b;margin-bottom:6px;">Deux dimensions de la relation — Doré-Côté (2006)</strong>
+<strong style="display:block;font-size:.77rem;color:var(--lettre-txt-S);margin-bottom:6px;">Deux dimensions de la relation — Doré-Côté (2006)</strong>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;">
 <div style="background:white;border:1px solid #f5e6c8;border-radius:8px;padding:10px 12px;">
-<div style="font-size:.72rem;font-weight:700;color:#b8860b;text-transform:uppercase;letter-spacing:.05em;margin-bottom:5px;">① Relation de bienveillance</div>
+<div style="font-size:.72rem;font-weight:700;color:var(--lettre-txt-S);text-transform:uppercase;letter-spacing:.05em;margin-bottom:5px;">① Relation de bienveillance</div>
 <div style="font-size:.78rem;color:#555;line-height:1.6;">Chaleur humaine sans relation intime. L'élève perçoit un enseignant bienveillant comme quelqu'un qui l'aide, le valorise, le respecte, l'écoute, est tolérant et encourageant. Un <strong>facteur de protection</strong> pour l'élève à risque de décrochage. Les deux parties doivent contribuer à son maintien.</div>
 </div>
 <div style="background:white;border:1px solid #f5e6c8;border-radius:8px;padding:10px 12px;">
-<div style="font-size:.72rem;font-weight:700;color:#b8860b;text-transform:uppercase;letter-spacing:.05em;margin-bottom:5px;">② Style de communication</div>
+<div style="font-size:.72rem;font-weight:700;color:var(--lettre-txt-S);text-transform:uppercase;letter-spacing:.05em;margin-bottom:5px;">② Style de communication</div>
 <div style="font-size:.78rem;color:#555;line-height:1.6;">Comportements interpersonnels qui favorisent ou non la réussite. <span style="color:#4a7c59;font-weight:600;">Styles favorables :</span> leader, soutenant, compréhensif. <span style="color:#c0392b;font-weight:600;">Styles à risque :</span> punitif, insatisfait, sévère. Plus l'enseignant exprime du leadership, du soutien et de la compréhension, plus les réactions cognitives et émotives des élèves sont positives.</div>
 </div>
 </div>
 
-<strong style="display:block;font-size:.77rem;color:#b8860b;margin-bottom:5px;">L'engagement de l'élève — le lien central</strong>
+<strong style="display:block;font-size:.77rem;color:var(--lettre-txt-S);margin-bottom:5px;">L'engagement de l'élève — le lien central</strong>
 <div style="font-size:.78rem;color:#555;line-height:1.65;margin-bottom:10px;">
 Lorsque l'enseignant·e répond aux <strong>besoins psychologiques fondamentaux</strong> de l'élève — compétence, autonomie, relation — celui-ci s'investit dans les activités d'apprentissage. Plus l'élève perçoit son enseignant attentif à son bien-être et à ses besoins, plus il s'engage. À l'inverse, l'élève désengagé est passif, abandonne facilement et se retire des occasions d'apprentissage.
 </div>
 
-<strong style="display:block;font-size:.72rem;color:#f5a623;text-transform:uppercase;letter-spacing:.05em;margin-bottom:5px;">En classe, concrètement</strong>
+<strong style="display:block;font-size:.72rem;color:var(--lettre-txt-S);text-transform:uppercase;letter-spacing:.05em;margin-bottom:5px;">En classe, concrètement</strong>
 <ul style="font-size:.78rem;color:#555;line-height:1.7;margin:0;padding-left:18px;">
 <li>Instaurer des rituels d'entrée en classe qui favorisent la concentration collective (respiration, silence guidé, intention de séance).</li>
 <li>Réguler sa propre voix et son rythme en cas de tension — le groupe suit biologiquement ce que l'enseignant incarne.</li>
-<li>Croire en les capacités de chaque élève et le montrer : les jeunes qui perçoivent que leurs enseignants croient en eux ont deux fois plus de chances d'être diplômés <em>(Ensmunger &amp; Slusarcick, 1992, cité dans Potvin, 2007)</em>.</li>
+<li>Croire en les capacités de chaque élève et le montrer : les jeunes qui perçoivent que leurs enseignants croient en eux ont deux fois plus de chances d'être diplômés <em>(Ensminger &amp; Slusarcick, 1992, cité dans Potvin, 2007)</em>.</li>
 <li>Maintenir les tentatives de créer un lien de confiance, même face à la fermeture — ne pas abandonner.</li>
 <li>Préférer les styles leader, soutenant et compréhensif ; éviter les attitudes punitives.</li>
 </ul>
@@ -2094,9 +2109,9 @@ Lorsque l'enseignant·e répond aux <strong>besoins psychologiques fondamentaux<
 </div>
 </div>
 </div>
-<div class="presence-acc-card animate delay-2" id="presence-E2" style="border-top-color:#533483;">
+<div class="presence-acc-card animate delay-2" id="presence-E2" style="border-top-color:var(--lettre-E2);">
 <div aria-expanded="false" class="presence-acc-header" data-action="togglepresencecard" onkeydown="if(event.key==='Enter'||event.key===' '){togglePresenceCard(this);event.preventDefault();}" role="button" tabindex="0">
-<div class="presence-acc-letter" style="color:#533483;">E</div>
+<div class="presence-acc-letter" style="color:var(--lettre-txt-E2);">E</div>
 <div class="presence-acc-title-wrap">
 <div class="presence-acc-title">Élagage synaptique (adolescence)</div>
 </div>
@@ -2104,9 +2119,9 @@ Lorsque l'enseignant·e répond aux <strong>besoins psychologiques fondamentaux<
 </div>
 <div class="presence-acc-body">
 <div style="padding-top:14px;font-size:.83rem;color:#555;line-height:1.6;">
-<strong style="display:block;font-size:.78rem;color:#533483;margin-bottom:4px;">Ce que dit la science</strong>
+<strong style="display:block;font-size:.78rem;color:var(--lettre-txt-E2);margin-bottom:4px;">Ce que dit la science</strong>
           L'adolescence est une <strong>deuxième vague d'élagage synaptique</strong>, particulièrement intense dans le cortex préfrontal <em>(Giedd et al., 1999)</em>. Ce raffinement se poursuit jusqu'au milieu de la vingtaine <em>(Petanjek et al., 2011)</em>, créant un décalage caractéristique : les systèmes émotionnels et de récompense (amygdale, circuits dopaminergiques) sont pleinement actifs, tandis que le « frein » préfrontal est encore en construction <em>(Casey et al., 2008 ; Blakemore &amp; Choudhury, 2006)</em>. L'impulsivité, l'instabilité émotionnelle et la prise de risque ne sont pas de la mauvaise volonté — elles reflètent une architecture cérébrale en pleine refonte.
-          <strong style="display:block;font-size:.78rem;color:#533483;margin-top:8px;margin-bottom:4px;">En classe, concrètement</strong>
+          <strong style="display:block;font-size:.78rem;color:var(--lettre-txt-E2);margin-top:8px;margin-bottom:4px;">En classe, concrètement</strong>
           Proposer des défis mobilisant la pensée critique et les projets collaboratifs. Adapter ses attentes comportementales au stade neurologique réel. Éviter les confrontations publiques — elles activent l'amygdale et court-circuitent l'accès aux ressources cognitives. Maintenir des routines prévisibles qui offrent un cadre structurant.
           <div style="margin-top:10px;padding:8px 12px;background:#f3f0f8;border-radius:8px;font-size:.73rem;color:#555;line-height:1.6;">
             Giedd, J.N. et al. (1999). Brain development during childhood and adolescence. <em>Nature Neuroscience, 2</em>(10), 861–863. ·
@@ -2117,9 +2132,9 @@ Lorsque l'enseignant·e répond aux <strong>besoins psychologiques fondamentaux<
 </div>
 </div>
 </div>
-<div class="presence-acc-card animate delay-3" id="presence-N" style="border-top-color:#eb5757;">
+<div class="presence-acc-card animate delay-3" id="presence-N" style="border-top-color:var(--lettre-N);">
 <div aria-expanded="false" class="presence-acc-header" data-action="togglepresencecard" onkeydown="if(event.key==='Enter'||event.key===' '){togglePresenceCard(this);event.preventDefault();}" role="button" tabindex="0">
-<div class="presence-acc-letter" style="color:#eb5757;">N</div>
+<div class="presence-acc-letter" style="color:var(--lettre-txt-N);">N</div>
 <div class="presence-acc-title-wrap">
 <div class="presence-acc-title">Neuroplasticité</div>
 </div>
@@ -2127,23 +2142,23 @@ Lorsque l'enseignant·e répond aux <strong>besoins psychologiques fondamentaux<
 </div>
 <div class="presence-acc-body">
 <div style="padding-top:14px;font-size:.83rem;color:#555;line-height:1.6;">
-<strong style="display:block;font-size:.78rem;color:#eb5757;margin-bottom:4px;">Ce que dit la science</strong>
+<strong style="display:block;font-size:.78rem;color:var(--lettre-txt-N);margin-bottom:4px;">Ce que dit la science</strong>
           Le cerveau se remodèle tout au long de la vie : c'est la neuroplasticité. Sous l'effet de l'apprentissage, de l'effort et des expériences vécues, les connexions entre neurones se renforcent, s'affinent et se réorganisent — y compris à l'âge adulte. Aucun élève n'est « figé » dans ses capacités.
-          <strong style="display:block;font-size:.78rem;color:#eb5757;margin-top:8px;margin-bottom:4px;">En classe, concrètement</strong>
+          <strong style="display:block;font-size:.78rem;color:var(--lettre-txt-N);margin-top:8px;margin-bottom:4px;">En classe, concrètement</strong>
           Nommer explicitement la neuroplasticité aux élèves ("ton cerveau change quand tu t'entraînes"). Valoriser l'effort bien plus que le résultat. Présenter les obstacles comme des occasions de recâblage neuronal — et le croire soi-même pour le transmettre.
           </div>
 <div class="encadrement-note" style="margin-top:10px;margin-bottom:2px;">
 <div class="enc-header">Pour aller plus loin — <a href="bibliotheque.html#res-activer-neurones" target="_blank" rel="noopener" style="color:var(--accent3);font-weight:600;">Masson (2020)</a></div>
-            Le <strong>chapitre 7</strong> d'<em>Activer ses neurones</em> traite spécifiquement de l'<strong>état d'esprit dynamique</strong> (<em>growth mindset</em>) et de son ancrage neurobiologique : rôle de la dopamine et du striatum dans la motivation, effect du renforcement sur l'apprentissage, et — point crucial — comment formuler des rétroactions et des encouragements <em>compatibles</em> avec un état d'esprit dynamique. Des exemples de formulations à utiliser (et à éviter) y sont proposés.
+            Le <strong>chapitre 7</strong> d'<em>Activer ses neurones</em> traite spécifiquement de l'<strong>état d'esprit dynamique</strong> (<em>growth mindset</em>) et de son ancrage neurobiologique : rôle de la dopamine et du striatum dans la motivation, effet du renforcement sur l'apprentissage, et — point crucial — comment formuler des rétroactions et des encouragements <em>compatibles</em> avec un état d'esprit dynamique. Des exemples de formulations à utiliser (et à éviter) y sont proposés.
             <div class="enc-links">
 <a class="enc-link" href="bibliotheque.html#res-activer-neurones" onclick="showTab('ressources');setTimeout(()=&gt;{var el=document.getElementById('res-activer-neurones');if(el)el.scrollIntoView({behavior:'smooth'})},300);return false;">Extraits mis en forme · bibliothèque de ressources</a>
 </div>
 </div>
 </div>
 </div>
-<div class="presence-acc-card animate delay-3" id="presence-C" style="border-top-color:#27ae60;">
+<div class="presence-acc-card animate delay-3" id="presence-C" style="border-top-color:var(--lettre-C);">
 <div aria-expanded="false" class="presence-acc-header" data-action="togglepresencecard" onkeydown="if(event.key==='Enter'||event.key===' '){togglePresenceCard(this);event.preventDefault();}" role="button" tabindex="0">
-<div class="presence-acc-letter" style="color:#27ae60;">C</div>
+<div class="presence-acc-letter" style="color:var(--lettre-txt-C);">C</div>
 <div class="presence-acc-title-wrap">
 <div class="presence-acc-title">Conscience</div>
 </div>
@@ -2151,9 +2166,9 @@ Lorsque l'enseignant·e répond aux <strong>besoins psychologiques fondamentaux<
 </div>
 <div class="presence-acc-body">
 <div style="padding-top:14px;font-size:.83rem;color:#555;line-height:1.6;">
-<strong style="display:block;font-size:.78rem;color:#27ae60;margin-bottom:4px;">Ce que dit la science</strong>
+<strong style="display:block;font-size:.78rem;color:var(--lettre-txt-C);margin-bottom:4px;">Ce que dit la science</strong>
           La conscience de soi — de ses émotions, de ses automatismes, de son état interne — améliore la régulation et la prise de décision. Un élève (ou un enseignant) conscient de son fonctionnement dispose d'un levier de transformation puissant.
-          <strong style="display:block;font-size:.78rem;color:#27ae60;margin-top:8px;margin-bottom:4px;">En classe, concrètement</strong>
+          <strong style="display:block;font-size:.78rem;color:var(--lettre-txt-C);margin-top:8px;margin-bottom:4px;">En classe, concrètement</strong>
           Introduire des temps de réflexivité (journaux d'apprentissage, bilans émotionnels de fin de séance). Modéliser sa propre régulation devant les élèves : "Je sens que je dois m'arrêter pour réfléchir." Enseigner des mots pour nommer les émotions — nommer régule.
           </div>
 </div>
@@ -2171,9 +2186,9 @@ function downloadApprofondirPDF() {
   document.body.removeChild(a);
 }
 </script>
-<div class="presence-acc-card animate delay-4" id="presence-EL" style="border-top-color:#0f3460;">
+<div class="presence-acc-card animate delay-4" id="presence-EL" style="border-top-color:var(--lettre-E3);">
 <div aria-expanded="false" class="presence-acc-header" data-action="togglepresencecard" onkeydown="if(event.key==='Enter'||event.key===' '){togglePresenceCard(this);event.preventDefault();}" role="button" tabindex="0">
-<div class="presence-acc-letter" style="color:#0f3460;">E</div>
+<div class="presence-acc-letter" style="color:var(--lettre-txt-E3);">E</div>
 <div class="presence-acc-title-wrap">
 <div class="presence-acc-title">Et le libre arbitre</div>
 </div>
@@ -2181,9 +2196,9 @@ function downloadApprofondirPDF() {
 </div>
 <div class="presence-acc-body">
 <div style="padding-top:14px;font-size:.83rem;color:#555;line-height:1.6;">
-<strong style="display:block;font-size:.78rem;color:#0f3460;margin-bottom:4px;">Ce que dit la science</strong>
+<strong style="display:block;font-size:.78rem;color:var(--lettre-txt-E3);margin-bottom:4px;">Ce que dit la science</strong>
           Percevoir qu'on a du pouvoir sur ses choix active les circuits de récompense et renforce la motivation intrinsèque. L'autonomie perçue est un puissant levier d'engagement — le cerveau investit davantage ce qu'il a choisi.
-          <strong style="display:block;font-size:.78rem;color:#0f3460;margin-top:8px;margin-bottom:4px;">En classe, concrètement</strong>
+          <strong style="display:block;font-size:.78rem;color:var(--lettre-txt-E3);margin-top:8px;margin-bottom:4px;">En classe, concrètement</strong>
           Offrir des choix réels : format de rendu, ordre des activités, rythme de travail, angle d'un sujet. Impliquer les élèves dans la co-construction des règles de classe. Plus l'élève perçoit son pouvoir d'agir, plus son engagement est durable et authentique.
           </div>
 </div>
@@ -2193,11 +2208,11 @@ function downloadApprofondirPDF() {
 <div style="margin-top:24px;padding:20px 24px;background:linear-gradient(135deg,#fff8f0,#fce8d8);border-radius:14px;border-left:5px solid #b8860b;box-shadow:0 2px 12px rgba(0,0,0,.05);">
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
 <div style="display:flex;gap:6px;flex-shrink:0;">
-<span style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#b8860b;color:white;font-weight:900;font-size:.85rem;">P</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--lettre-P);color:white;font-weight:900;font-size:.85rem;">P</span>
 <span style="display:inline-flex;align-items:center;justify-content:center;font-size:1rem;color:#aaa;">·</span>
-<span style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#2d9cdb;color:white;font-weight:900;font-size:.85rem;">N</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--lettre-N);color:white;font-weight:900;font-size:.85rem;">N</span>
 <span style="display:inline-flex;align-items:center;justify-content:center;font-size:1rem;color:#aaa;">·</span>
-<span style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#27ae60;color:white;font-weight:900;font-size:.85rem;">C</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--lettre-C);color:white;font-weight:900;font-size:.85rem;">C</span>
 </div>
 <div style="font-weight:700;font-size:.95rem;color:#2a2a3d;">Stress chronique, marqueurs somatiques &amp; régulation — apports du programme Go/NoGo®</div>
 </div>
@@ -2231,29 +2246,29 @@ function downloadApprofondirPDF() {
 <div style="margin-top:24px;background:linear-gradient(135deg,#fff8e1,#fce4ec);border-radius:16px;padding:24px 28px;border-left:5px solid #f5a623;box-shadow:0 2px 16px rgba(0,0,0,.06);">
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
 <div style="display:flex;gap:6px;flex-shrink:0;">
-<span style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#eb5757;color:white;font-weight:900;font-size:.95rem;">N</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--lettre-N);color:white;font-weight:900;font-size:.95rem;">N</span>
 <span style="display:inline-flex;align-items:center;justify-content:center;font-size:1rem;color:#aaa;">×</span>
-<span style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#0f3460;color:white;font-weight:900;font-size:.95rem;">E</span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--lettre-E3);color:white;font-weight:900;font-size:.95rem;">E</span>
 </div>
 <div style="font-weight:700;font-size:.95rem;color:#2a2a3d;">Jonction clé — Neuroplasticité &amp; Libre arbitre : le levier de l'autodétermination</div>
 </div>
-<p style="font-size:.86rem;color:#444;line-height:1.75;margin-bottom:14px;">Ces deux dimensions du modèle PRÉSENCE convergent vers un même message pédagogique puissant : <strong>le cerveau change, et c'est l'élève qui pilote ce changement.</strong> Ce n'est pas une métaphore motivationnelle — c'est une réalité neurobiologique et psychologique validée empiriquement.</p>
+<p style="font-size:.86rem;color:#444;line-height:1.75;margin-bottom:14px;">Ces deux dimensions du modèle PRÉSENCE convergent vers un même message pédagogique puissant : <strong>le cerveau change, et c'est l'élève qui pilote ce changement.</strong> La plasticité du cerveau est bien établie ; le pouvoir d'agir de l'élève relève d'une posture éducative, cohérente avec la théorie de l'autodétermination.</p>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px;">
 <div style="background:white;border-radius:10px;padding:14px;border-top:3px solid #eb5757;">
-<div style="font-size:.72rem;font-weight:700;color:#eb5757;text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px;">N — Neuroplasticité</div>
+<div style="font-size:.72rem;font-weight:700;color:var(--lettre-txt-N);text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px;">N — Neuroplasticité</div>
 <div style="font-size:.82rem;color:#444;line-height:1.6;"><em>« Mon cerveau se recâble selon mes expériences et mes efforts. »</em><br/><span style="font-size:.75rem;color:#888;">Hebb, 1949 ; Draganski et al., 2004</span></div>
 </div>
 <div style="background:white;border-radius:10px;padding:14px;border-top:3px solid #0f3460;">
-<div style="font-size:.72rem;font-weight:700;color:#0f3460;text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px;">E — Libre arbitre / Agentivité</div>
-<div style="font-size:.82rem;color:#444;line-height:1.6;"><em>« C'est moi qui choisis de m'entraîner, de persister, de m'adapter. »</em><br/><span style="font-size:.75rem;color:#888;">Deci &amp; Ryan, 1985 ; Vohs &amp; Schooler, 2008</span></div>
+<div style="font-size:.72rem;font-weight:700;color:var(--lettre-txt-E3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px;">E — Libre arbitre / Agentivité</div>
+<div style="font-size:.82rem;color:#444;line-height:1.6;"><em>« C'est moi qui choisis de m'entraîner, de persister, de m'adapter. »</em><br/><span style="font-size:.75rem;color:#888;">Deci &amp; Ryan, 1985</span></div>
 </div>
 </div>
 <div style="background:rgba(245,166,35,.12);border-radius:10px;padding:14px 16px;font-size:.84rem;color:#2a2a3d;line-height:1.7;margin-bottom:14px;">
-<strong style="display:block;margin-bottom:6px;color:#b85c00;">Pourquoi cette jonction est décisive pour l'engagement des élèves</strong>
-        Croire que le cerveau est plastique sans se percevoir comme agent de ce changement produit une connaissance passive. Percevoir qu'on peut choisir sans comprendre que ce choix laisse une trace neurobiologique reste une conviction fragile. <strong>C'est la combinaison des deux</strong> qui génère un engagement durable : l'élève qui comprend que <em>ses efforts modifient concrètement son architecture cérébrale</em> dispose d'une raison neurobiologique — pas seulement motivationnelle — de persister.
+<strong style="display:block;margin-bottom:6px;color:#b85c00;">Pourquoi relier ces deux dimensions</strong>
+        Croire que le cerveau est plastique sans se percevoir comme agent de ce changement produit une connaissance passive. Percevoir qu'on peut choisir sans comprendre que ce choix laisse une trace neurobiologique reste une conviction fragile. <strong>La démarche propose donc de travailler les deux ensemble</strong> : l'élève qui comprend que <em>ses efforts modifient concrètement son architecture cérébrale</em> dispose d'une raison neurobiologique — pas seulement motivationnelle — de persister.
       </div>
 <div style="font-size:.82rem;color:#444;line-height:1.75;margin-bottom:10px;">
-<strong>Validation empirique :</strong> Vohs &amp; Schooler (2008) montrent qu'induire une croyance déterministe (<em>« tes choix sont illusoires »</em>) dégrade l'autorégulation et augmente les comportements contre-productifs — indépendamment de toute variable motivationnelle. À l'inverse, renforcer la croyance en l'agentivité améliore la persistance et la coopération <em>(Baumeister, Masicampo &amp; DeWall, 2009)</em>. Les interventions combinant <em>growth mindset</em> (plasticité) et sens du but (agentivité) produisent des gains académiques significatifs, y compris chez des élèves à risque de décrochage <em>(Paunesku et al., 2015, PNAS, N &gt; 1500)</em>.
+<strong>Ce que la recherche permet d'affirmer :</strong> soutenir l'autonomie de l'élève nourrit sa motivation intrinsèque <em>(Deci &amp; Ryan, 1985)</em>. En revanche, une étude très citée concluait que douter du libre arbitre dégrade la conduite <em>(Vohs &amp; Schooler, 2008)</em> : une méta-analyse de 145 expériences n'a pas retrouvé cet effet <em>(Genschow et al., 2023)</em>. Pour l'état d'esprit de croissance, des gains ont été observés chez des élèves à risque de décrochage <em>(Paunesku et al., 2015)</em>, mais les synthèses divergent : effet presque nul dans les études les plus solides <em>(Macnamara &amp; Burgoyne, 2023)</em>, effet positif pour certains groupes ciblés <em>(Burnette et al., 2023)</em>. Parler de plasticité aux élèves ne remplace donc pas l'enseignement de stratégies concrètes.
       </div>
 <div style="background:white;border-radius:10px;padding:12px 16px;font-size:.81rem;color:#444;line-height:1.65;">
 <strong style="color:#4a7c59;">En classe — ce que cela change concrètement</strong><br/>
@@ -2261,17 +2276,50 @@ function downloadApprofondirPDF() {
       </div>
 <div style="margin-top:10px;font-size:.74rem;color:#888;line-height:1.5;">
         Vohs, K.D. &amp; Schooler, J.W. (2008). The value of believing in free will. <em>Psychological Science, 19</em>(1), 49–54. ·
-        Baumeister, R.F. et al. (2009). Free will in consumer behavior. <em>Journal of Consumer Psychology, 19</em>(1), 14–21. ·
+        Genschow, O. et al. (2023). Manipulating belief in free will and its downstream consequences: A meta-analysis. <em>Personality and Social Psychology Review, 27</em>(1), 52–83. ·
+        Macnamara, B.N. &amp; Burgoyne, A.P. (2023). Do growth mindset interventions impact students' academic achievement? <em>Psychological Bulletin, 149</em>(3–4), 133–173. ·
+        Burnette, J.L. et al. (2023). A systematic review and meta-analysis of growth mindset interventions. <em>Psychological Bulletin, 149</em>(3–4). ·
         Paunesku, D. et al. (2015). Mind-set interventions are a scalable treatment for academic underachievement. <em>Psychological Science, 26</em>(6), 784–793. ·
         Deci, E.L. &amp; Ryan, R.M. (1985). <em>Intrinsic motivation and self-determination in human behavior.</em> Plenum.
       </div>
 </div>
 <!-- ── FIN JONCTION N × E ──────────────────────────────── -->
 <div class="highlight-box" style="margin-top:16px;">
-<strong>Du cerveau à la classe — le fil conducteur :</strong> Ces huit dimensions forment un système. Comprendre la biologie de l'élagage change le regard sur les comportements adolescents. Comprendre la synchronisation cérébrale transforme la façon de gérer sa voix et sa posture. Comprendre la neuroplasticité modifie les retours donnés aux élèves. <em>La neuroéducation n'est pas une théorie de plus — c'est une grille de lecture qui rend chaque décision pédagogique plus éclairée.</em>
+<strong>Du cerveau à la classe — le fil conducteur :</strong> Ces huit dimensions forment un système. Comprendre la biologie de l'élagage change le regard sur les comportements adolescents. Comprendre la synchronisation cérébrale transforme la façon de gérer sa voix et sa posture. Comprendre la neuroplasticité modifie les retours donnés aux élèves. <em>Les neurosciences de l'éducation ne sont pas une théorie de plus — elles offrent une grille de lecture qui rend chaque décision pédagogique plus éclairée.</em>
 </div>
 </div>
 </div>
+
+<!-- ─── Ajout : recherches récentes ─── -->
+<section class="recherches-recentes" id="recherches-recentes" aria-labelledby="recherches-titre">
+  <h3 id="recherches-titre">Ce que disent les recherches récentes</h3>
+  <p>Quatre résultats qui éclairent le modèle PRÉSENCE, avec leurs limites. Mise à jour : décembre 2026.</p>
+  <ul class="recherche-liste">
+    <li class="recherche"><span class="recherche-lettre" style="background:var(--lettre-S)" aria-hidden="true">S</span><div><h4>Les cerveaux s'accordent pendant l'échange</h4><p>Dans une classe reconstituée en laboratoire, plus l'activité cérébrale des élèves s'accordait avec celle de l'enseignant·e, meilleurs étaient leurs résultats au test (Davidesco et al., 2023).</p><p><strong>Limite :</strong> petit groupe de jeunes adultes ; une étude menée en vraie classe n'avait pas retrouvé ce lien avec la mémorisation (Bevilacqua et al., 2019).</p><p><strong>En classe :</strong> soigner le contact, le rythme et la clarté des explications.</p></div></li>
+    <li class="recherche"><span class="recherche-lettre" style="background:var(--lettre-S)" aria-hidden="true">S</span><div><h4>Le stress se partage</h4><p>Dans les classes où l'enseignant·e est plus épuisé·e, le cortisol matinal des élèves est plus élevé (Oberle &amp; Schonert-Reichl, 2016).</p><p><strong>Limite :</strong> on ignore lequel des deux précède l'autre.</p><p><strong>En classe :</strong> prendre soin de soi compte aussi pour la classe.</p></div></li>
+    <li class="recherche"><span class="recherche-lettre" style="background:var(--lettre-C)" aria-hidden="true">C</span><div><h4>L'épuisement touche la relation</h4><p>86 études réunies associent l'épuisement de l'enseignant·e à une gestion de classe plus difficile et à des élèves moins motivés (Wartenberg et al., 2026).</p><p><strong>Limite :</strong> les liens sont modestes, et presque nuls avec les résultats scolaires.</p><p><strong>En classe :</strong> agir tôt, sur soi et sur les conditions de travail.</p></div></li>
+    <li class="recherche"><span class="recherche-lettre" style="background:var(--lettre-R)" aria-hidden="true">R</span><div><h4>Se rappeler fait mieux apprendre</h4><p>Chercher une information en mémoire aide à la retenir : une revue de 50 expériences menées en classe le montre à différents niveaux scolaires (Agarwal et al., 2021).</p><p><strong>Limite :</strong> l'ampleur de l'effet varie d'une étude à l'autre.</p><p><strong>En classe :</strong> commencer le cours par deux ou trois questions sur la leçon précédente.</p></div></li>
+  </ul>
+  <h4>Trois idées répandues à nuancer</h4>
+  <ul class="recherche-nuances">
+    <li><strong>« Chaque élève a son style d'apprentissage. »</strong> Adapter l'enseignement à un style supposé n'a pas montré d'effet (Newton &amp; Salvi, 2020). Varier les supports reste utile, pour tous les élèves.</li>
+    <li><strong>« Les neurones miroirs transmettent les émotions. »</strong> Leur rôle établi concerne surtout l'imitation des gestes et le traitement de base des actions observées (Heyes &amp; Catmur, 2022). La contagion émotionnelle existe, mais ils ne suffisent pas à l'expliquer.</li>
+    <li><strong>« Croire en ses progrès suffit à progresser. »</strong> Les synthèses divergent sur l'effet de l'état d'esprit de croissance (Macnamara &amp; Burgoyne, 2023 ; Burnette et al., 2023). Il faut aussi enseigner des stratégies.</li>
+  </ul>
+  <details><summary>Références de cet encadré</summary>
+    <ul>
+      <li>Agarwal, P. K., Nunes, L. D., &amp; Blunt, J. R. (2021). Retrieval practice consistently benefits student learning. <em>Educational Psychology Review, 33</em>, 1409–1453. <a href="https://doi.org/10.1007/s10648-021-09595-9" target="_blank" rel="noopener noreferrer">doi:10.1007/s10648-021-09595-9</a></li>
+      <li>Bevilacqua, D., Davidesco, I. et al. (2019). Brain-to-brain synchrony and learning outcomes vary by student–teacher dynamics. <em>Journal of Cognitive Neuroscience, 31</em>(3), 401–411. <a href="https://doi.org/10.1162/jocn_a_01274" target="_blank" rel="noopener noreferrer">doi:10.1162/jocn_a_01274</a></li>
+      <li>Burnette, J. L. et al. (2023). A systematic review and meta-analysis of growth mindset interventions. <em>Psychological Bulletin, 149</em>(3–4). <a href="https://doi.org/10.1037/bul0000368" target="_blank" rel="noopener noreferrer">doi:10.1037/bul0000368</a></li>
+      <li>Davidesco, I. et al. (2023). The temporal dynamics of brain-to-brain synchrony between students and teachers predict learning outcomes. <em>Psychological Science, 34</em>(5), 633–643. <a href="https://doi.org/10.1177/09567976231163872" target="_blank" rel="noopener noreferrer">doi:10.1177/09567976231163872</a></li>
+      <li>Heyes, C., &amp; Catmur, C. (2022). What happened to mirror neurons? <em>Perspectives on Psychological Science, 17</em>(1), 153–168. <a href="https://doi.org/10.1177/1745691621990638" target="_blank" rel="noopener noreferrer">doi:10.1177/1745691621990638</a></li>
+      <li>Macnamara, B. N., &amp; Burgoyne, A. P. (2023). Do growth mindset interventions impact students' academic achievement? <em>Psychological Bulletin, 149</em>(3–4), 133–173. <a href="https://doi.org/10.1037/bul0000352" target="_blank" rel="noopener noreferrer">doi:10.1037/bul0000352</a></li>
+      <li>Newton, P. M., &amp; Salvi, A. (2020). How common is belief in the learning styles neuromyth, and does it matter? <em>Frontiers in Education, 5</em>, 602451. <a href="https://doi.org/10.3389/feduc.2020.602451" target="_blank" rel="noopener noreferrer">doi:10.3389/feduc.2020.602451</a></li>
+      <li>Oberle, E., &amp; Schonert-Reichl, K. A. (2016). Stress contagion in the classroom? <em>Social Science &amp; Medicine, 159</em>, 30–37.</li>
+      <li>Wartenberg, G. et al. (2026). How strongly is teachers' burnout related to teacher absenteeism, teacher–student interactions, and student motivation and achievement? <em>Review of Educational Research</em> (en ligne). <a href="https://doi.org/10.3102/00346543261455273" target="_blank" rel="noopener noreferrer">doi:10.3102/00346543261455273</a></li>
+    </ul>
+  </details>
+</section>
 
 <!-- ─── Ajout : Applications pédagogiques des 8 composantes PRÉSENCE ─── -->
 <section class="presence-applications" style="background:linear-gradient(135deg,#f0f4f8,#e8eff5);border-radius:14px;padding:30px 32px;margin:30px 0;border-left:5px solid var(--accent3);">
@@ -2282,74 +2330,74 @@ function downloadApprofondirPDF() {
 
     <div class="presence-app-card" style="background:white;border-radius:12px;padding:18px 20px;border-left:4px solid #e94560;">
       <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:8px;">
-        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:#e94560;line-height:1;">P</span>
+        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:var(--lettre-txt-P);line-height:1;">P</span>
         <strong style="font-size:1rem;color:var(--text-strong);">Prédisposition génétique &amp; épigénétique</strong>
       </div>
-      <p style="font-size:.88rem;color:var(--text-body);margin:0 0 8px;line-height:1.6;">Les facteurs génétiques et épigénétiques influencent les styles d'apprentissage individuels. Chaque élève a un profil unique façonné par l'interaction entre l'inné et l'acquis — les expériences de vie peuvent modifier l'expression des gènes via des mécanismes épigénétiques.</p>
-      <div style="background:rgba(233,69,96,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:#e94560;font-style:normal;">Application :</strong> personnaliser l'enseignement pour tenir compte de ces différences ; observer la variabilité plutôt que la réduire ; proposer plusieurs entrées dans une tâche (visuelle, orale, manipulation).</div>
+      <p style="font-size:.88rem;color:var(--text-body);margin:0 0 8px;line-height:1.6;">Les facteurs génétiques et épigénétiques contribuent aux différences entre élèves. Chaque élève a un profil unique façonné par l'interaction entre l'inné et l'acquis — les expériences de vie peuvent modifier l'expression des gènes via des mécanismes épigénétiques.</p>
+      <div style="background:rgba(233,69,96,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:var(--lettre-txt-P);font-style:normal;">Application :</strong> personnaliser l'enseignement pour tenir compte de ces différences ; observer la variabilité plutôt que la réduire ; proposer à tous les élèves plusieurs entrées dans une tâche (visuelle, orale, manipulation), sans les classer par « style d'apprentissage » : adapter l'enseignement à un style supposé n'a pas montré d'effet (Newton &amp; Salvi, 2020).</div>
     </div>
 
     <div class="presence-app-card" style="background:white;border-radius:12px;padding:18px 20px;border-left:4px solid #2d9cdb;">
       <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:8px;">
-        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:#2d9cdb;line-height:1;">R</span>
+        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:var(--lettre-txt-R);line-height:1;">R</span>
         <strong style="font-size:1rem;color:var(--text-strong);">Réseaux de neurones</strong>
       </div>
       <p style="font-size:.88rem;color:var(--text-body);margin:0 0 8px;line-height:1.6;">Les neurones s'interconnectent et communiquent pour faciliter l'apprentissage et la mémorisation. Ces réseaux se renforcent par la répétition et la pratique. Apprendre, c'est créer et consolider des connexions.</p>
-      <div style="background:rgba(45,156,219,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:#2d9cdb;font-style:normal;">Application :</strong> utiliser des techniques favorisant la formation de connexions neuronales solides — apprentissage actif, répétition espacée, enseignement par analogies, récupération en mémoire (retrieval practice).</div>
+      <div style="background:rgba(45,156,219,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:var(--lettre-txt-R);font-style:normal;">Application :</strong> utiliser des techniques favorisant la formation de connexions neuronales solides — apprentissage actif, répétition espacée, enseignement par analogies, récupération en mémoire (retrieval practice).</div>
     </div>
 
     <div class="presence-app-card" style="background:white;border-radius:12px;padding:18px 20px;border-left:4px solid #27ae60;">
       <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:8px;">
-        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:#27ae60;line-height:1;">É</span>
+        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:var(--lettre-txt-E1);line-height:1;">É</span>
         <strong style="font-size:1rem;color:var(--text-strong);">Élagage synaptique (enfance)</strong>
       </div>
       <p style="font-size:.88rem;color:var(--text-body);margin:0 0 8px;line-height:1.6;">Après l'explosion synaptique des premières années, le cerveau procède à un premier élagage intense entre 2 et 6 ans, éliminant les connexions peu stimulées pour renforcer les réseaux actifs. C'est une période de plasticité maximale pour le langage, les fondations émotionnelles et les apprentissages sensoriels <em style="color:var(--text-muted);">(Huttenlocher &amp; Dabholkar, 1997)</em>.</p>
-      <div style="background:rgba(39,174,96,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:#27ae60;font-style:normal;">Application :</strong> proposer des activités diversifiées, éviter les environnements appauvris en stimulations, soutenir un lien d'attachement sécure qui favorise le développement du cortex préfrontal.</div>
+      <div style="background:rgba(39,174,96,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:var(--lettre-txt-E1);font-style:normal;">Application :</strong> proposer des activités diversifiées, éviter les environnements appauvris en stimulations, soutenir un lien d'attachement sécure qui favorise le développement du cortex préfrontal.</div>
     </div>
 
     <div class="presence-app-card" style="background:white;border-radius:12px;padding:18px 20px;border-left:4px solid #f39c12;">
       <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:8px;">
-        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:#f39c12;line-height:1;">S</span>
+        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:var(--lettre-txt-S);line-height:1;">S</span>
         <strong style="font-size:1rem;color:var(--text-strong);">Synchronisation cérébrale</strong>
       </div>
       <p style="font-size:.88rem;color:var(--text-body);margin:0 0 8px;line-height:1.6;">L'alignement temporel des activités neuronales est essentiel pour l'attention, la mémoire et la perception. La synchronisation améliore la concentration et la coopération dans les interactions sociales. Entre l'enseignant·e et l'élève, elle conditionne l'accordage relationnel.</p>
-      <div style="background:rgba(243,156,18,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:#f39c12;font-style:normal;">Application :</strong> encourager la méditation, les pauses ciblées, les activités favorisant la pleine conscience ; cultiver sa propre régulation pour pouvoir co-réguler le groupe.</div>
+      <div style="background:rgba(243,156,18,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:var(--lettre-txt-S);font-style:normal;">Application :</strong> encourager la méditation, les pauses ciblées, les activités favorisant la pleine conscience ; cultiver sa propre régulation pour pouvoir co-réguler le groupe.</div>
     </div>
 
     <div class="presence-app-card" style="background:white;border-radius:12px;padding:18px 20px;border-left:4px solid #8e44ad;">
       <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:8px;">
-        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:#8e44ad;line-height:1;">E</span>
+        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:var(--lettre-txt-E2);line-height:1;">E</span>
         <strong style="font-size:1rem;color:var(--text-strong);">Élagage synaptique (adolescence)</strong>
       </div>
       <p style="font-size:.88rem;color:var(--text-body);margin:0 0 8px;line-height:1.6;">Un second élagage affine et spécialise le cerveau à l'adolescence, particulièrement dans le cortex préfrontal — siège des fonctions exécutives (planification, contrôle inhibiteur, prise de décision). Cette maturation reste incomplète jusqu'au milieu de la vingtaine <em style="color:var(--text-muted);">(Giedd et al., 1999 ; Petanjek et al., 2011)</em>, créant un décalage avec des systèmes émotionnels déjà pleinement actifs <em style="color:var(--text-muted);">(Casey et al., 2008 ; Blakemore &amp; Choudhury, 2006)</em>. Les comportements impulsifs et l'instabilité émotionnelle ne sont pas des signes de mauvaise volonté — ils reflètent une étape normale du développement.</p>
-      <div style="background:rgba(142,68,173,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:#8e44ad;font-style:normal;">Application :</strong> proposer des défis adaptés à l'âge, structurer les tâches complexes, encourager la réflexion critique, éviter les réactions punitives face aux débordements émotionnels.</div>
+      <div style="background:rgba(142,68,173,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:var(--lettre-txt-E2);font-style:normal;">Application :</strong> proposer des défis adaptés à l'âge, structurer les tâches complexes, encourager la réflexion critique, éviter les réactions punitives face aux débordements émotionnels.</div>
     </div>
 
     <div class="presence-app-card" style="background:white;border-radius:12px;padding:18px 20px;border-left:4px solid #16a085;">
       <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:8px;">
-        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:#16a085;line-height:1;">N</span>
+        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:var(--lettre-txt-N);line-height:1;">N</span>
         <strong style="font-size:1rem;color:var(--text-strong);">Neuroplasticité</strong>
       </div>
       <p style="font-size:.88rem;color:var(--text-body);margin:0 0 8px;line-height:1.6;">Le cerveau se modifie et s'adapte en réponse à de nouvelles expériences tout au long de la vie. Des environnements stimulants favorisent la consolidation des réseaux neuronaux. Cette capacité est la base biologique de tout apprentissage durable, y compris chez l'enseignant·e.</p>
-      <div style="background:rgba(22,160,133,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:#16a085;font-style:normal;">Application :</strong> souligner la capacité du cerveau à apprendre à tout âge — encourager la mentalité de croissance (<em>growth mindset</em>) chez les élèves et chez soi-même comme professionnel·le.</div>
+      <div style="background:rgba(22,160,133,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:var(--lettre-txt-N);font-style:normal;">Application :</strong> souligner la capacité du cerveau à apprendre à tout âge — encourager l'état d'esprit de croissance (<em>growth mindset</em>), chez les élèves comme chez soi, en l'accompagnant toujours de stratégies d'apprentissage précises.</div>
     </div>
 
     <div class="presence-app-card" style="background:white;border-radius:12px;padding:18px 20px;border-left:4px solid #2980b9;">
       <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:8px;">
-        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:#2980b9;line-height:1;">C</span>
+        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:var(--lettre-txt-C);line-height:1;">C</span>
         <strong style="font-size:1rem;color:var(--text-strong);">Conscience</strong>
       </div>
       <p style="font-size:.88rem;color:var(--text-body);margin:0 0 8px;line-height:1.6;">La conscience de soi et la conscience environnementale influencent le processus d'apprentissage. Développer la métacognition aide les élèves à comprendre leur propre fonctionnement et leurs interactions avec le monde. Pour l'enseignant·e, c'est le socle de la pratique réflexive.</p>
-      <div style="background:rgba(41,128,185,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:#2980b9;font-style:normal;">Application :</strong> intégrer des activités favorisant la conscience de soi, la compréhension des émotions et la régulation ; tenir un journal de pratique réflexive.</div>
+      <div style="background:rgba(41,128,185,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:var(--lettre-txt-C);font-style:normal;">Application :</strong> intégrer des activités favorisant la conscience de soi, la compréhension des émotions et la régulation ; tenir un journal de pratique réflexive.</div>
     </div>
 
     <div class="presence-app-card" style="background:white;border-radius:12px;padding:18px 20px;border-left:4px solid #0f3460;">
       <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:8px;">
-        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:#0f3460;line-height:1;">E</span>
+        <span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:var(--lettre-txt-E3);line-height:1;">E</span>
         <strong style="font-size:1rem;color:var(--text-strong);">Et le libre arbitre</strong>
       </div>
       <p style="font-size:.88rem;color:var(--text-body);margin:0 0 8px;line-height:1.6;">La capacité de faire des choix autonomes est essentielle à l'apprentissage et au développement personnel. Donner aux élèves des opportunités de choix renforce leur motivation intrinsèque et leur responsabilisation. Pour l'enseignant·e, c'est l'agentivité professionnelle qui soutient la résilience.</p>
-      <div style="background:rgba(15,52,96,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:#0f3460;font-style:normal;">Application :</strong> projets basés sur les intérêts, choix dans les méthodes d'apprentissage, occasions de réflexion personnelle ; cultiver son propre sentiment d'agir comme acteur de sa vie professionnelle.</div>
+      <div style="background:rgba(15,52,96,.08);border-radius:8px;padding:10px 14px;font-size:.85rem;color:var(--text-body);font-style:italic;"><strong style="color:var(--lettre-txt-E3);font-style:normal;">Application :</strong> projets basés sur les intérêts, choix dans les méthodes d'apprentissage, occasions de réflexion personnelle ; cultiver son propre sentiment d'agir comme acteur de sa vie professionnelle.</div>
     </div>
 
   </div>
@@ -2481,7 +2529,7 @@ function downloadApprofondirPDF() {
 <div class="fondements-part-header part-neuro">
 <div class="fondements-part-num n-neuro">4</div>
 <div>
-<div class="fondements-part-sub">Un regard neuroéducatif</div>
+<div class="fondements-part-sub">Un regard des neurosciences de l'éducation</div>
 <div class="fondements-part-title">Le neurodéveloppement de l'élève : deux fenêtres exceptionnelles</div>
 <p style="font-size:.85rem;color:rgba(255,255,255,.85);margin-top:6px;line-height:1.65;">
           Comprendre comment se structure le cerveau de l'enfant et de l'adolescent transforme la lecture des comportements en classe — et précise la manière dont la posture de l'enseignant·e laisse une empreinte durable.
@@ -2782,10 +2830,10 @@ function downloadApprofondirPDF() {
 </div>
 <div class="fondements-part-body">
 <p style="font-size:.92rem;color:var(--ink);line-height:1.75;margin-bottom:24px;font-style:italic;">
-        La résilience professionnelle (partie 1) et la posture C.E.F.E.R. (partie 5) reposent sur un socle commun : le bien-être. Deux modèles complémentaires en précisent les déterminants et les compétences mobilisables au quotidien par l'élève comme par l'enseignant.
+        La résilience professionnelle (partie 1) et la posture C.E.F.E.R. (partie 6) reposent sur un socle commun : le bien-être. Deux modèles complémentaires en précisent les déterminants et les compétences mobilisables au quotidien par l'élève comme par l'enseignant.
       </p>
 <!-- 6.1 — PERMA -->
-<h3 style="font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--deep);margin:28px 0 8px 0;">6.1 — Les cinq déterminants du bien-être : le modèle PERMA</h3>
+<h3 style="font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--deep);margin:28px 0 8px 0;">7.1 — Les cinq déterminants du bien-être : le modèle PERMA</h3>
 <p style="font-size:.87rem;color:#555;margin-bottom:16px;line-height:1.7;">
         Martin Seligman, fondateur de la psychologie positive, identifie cinq déterminants dont la présence conjointe caractérise un fonctionnement humain optimal (<em>flourishing</em>). L'acronyme PERMA les regroupe.
       </p>
@@ -2825,7 +2873,7 @@ function downloadApprofondirPDF() {
       </div>
 <p style="font-size:.74rem;color:var(--muted);margin-top:8px;">Source : Seligman, M. (2011). <em>Flourish: A visionary new understanding of happiness and well-being.</em> Free Press.</p>
 <!-- 6.2 — CSE -->
-<h3 style="font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--deep);margin:36px 0 8px 0;">6.2 — Le modèle écosystémique des compétences socio-émotionnelles</h3>
+<h3 style="font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--deep);margin:36px 0 8px 0;">7.2 — Le modèle écosystémique des compétences socio-émotionnelles</h3>
 <p style="font-size:.87rem;color:#555;margin-bottom:16px;line-height:1.7;">
         Dérivé du cadre de référence <strong>CASEL</strong> (Collaborative for Academic, Social, and Emotional Learning) et contextualisé à l'école québécoise, ce modèle organise <strong>six compétences socio-émotionnelles</strong> autour de trois sphères relationnelles. Il ajoute au modèle CASEL la <em>conscience de l'interdépendance</em>, pont explicite avec l'approche systémique (partie 2).
       </p>
@@ -2867,7 +2915,7 @@ function downloadApprofondirPDF() {
 </div>
 <p style="font-size:.74rem;color:var(--muted);margin-top:16px;">Source : Beaumont, C., Langri, S., Wilkie, T., Marquis, D. &amp; Garcia, N. (2021). <em>Le modèle écosystémique de l'apprentissage socioémotionnel pour le bien-être individuel et collectif à l'école.</em> Université Laval.</p>
 <!-- 6.3 — PYRAMIDE DE PRÉVENTION -->
-<h3 style="font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--deep);margin:36px 0 8px 0;">6.3 — La pyramide de prévention à quatre niveaux</h3>
+<h3 style="font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--deep);margin:36px 0 8px 0;">7.3 — La pyramide de prévention à quatre niveaux</h3>
 <p style="font-size:.87rem;color:#555;margin-bottom:16px;line-height:1.7;">
         Adaptée par <strong>Beaumont (2014)</strong> au contexte scolaire québécois à partir des travaux de <strong>Deklerck (2012)</strong> en prévention de la criminalité juvénile, cette pyramide propose un continuum d'interventions allant de la <strong>promotion universelle du bien-être</strong> (base) jusqu'aux <strong>mesures curatives</strong> (sommet). Elle permet à chaque enseignant de situer ses propres interventions dans une architecture cohérente : <em>plus la base est solide, moins les niveaux supérieurs sont sollicités</em>.
       </p>
@@ -3001,7 +3049,7 @@ function downloadApprofondirPDF() {
 
     <div style="background:rgba(83,52,131,.06);border-left:4px solid var(--accent3);border-radius:0 12px 12px 0;padding:16px 22px;margin-top:22px;">
       <p style="margin:0;font-size:.88rem;line-height:1.65;color:var(--text-body);">
-        <strong style="color:var(--accent3);">Pourquoi ce modèle dans notre démarche ?</strong> Là où PRÉSENCE offre un cadre conceptuel et neurodéveloppemental, Bourassa apporte la <strong>granularité opérationnelle</strong>. Les deux modèles se complètent : on diagnostique avec PRÉSENCE, on outille avec Bourassa. Toutes les ressources Bourassa sont accessibles depuis <a href="bibliotheque.html#res-bourassa-banque" style="color:var(--accent3);font-weight:600;">la bibliothèque</a>.
+        <strong style="color:var(--accent3);">Pourquoi ce modèle dans notre démarche ?</strong> Là où PRÉSENCE offre un cadre conceptuel et neurodéveloppemental, Bourassa apporte la <strong>granularité opérationnelle</strong>. Les deux modèles se complètent : on analyse avec PRÉSENCE, on outille avec Bourassa. Toutes les ressources Bourassa sont accessibles depuis <a href="bibliotheque.html#res-bourassa-banque" style="color:var(--accent3);font-weight:600;">la bibliothèque</a>.
       </p>
     </div>
   </div>
@@ -3029,9 +3077,9 @@ function downloadApprofondirPDF() {
 <div class="next-step-bar">
   <a class="next-step-card" href="modules.html">
     <div class="next-step-txt">
-      <span class="next-step-eyebrow">Étape 3 sur 3</span>
+      <span class="next-step-eyebrow">Volet 3 sur 4</span>
       <span class="next-step-title">Les modules</span>
-      <span class="next-step-desc">Les cadres sont posés. Place à la pratique : choisissez vos modules de formation.</span>
+      <span class="next-step-desc">Les cadres sont posés. Place à la pratique, en commençant par vos modules prioritaires.</span>
     </div>
     <span class="next-step-arrow" aria-hidden="true">→</span>
   </a>
@@ -3040,8 +3088,9 @@ function downloadApprofondirPDF() {
   <div class="footer-links">
       <a href="index.html">Accueil</a>
       <a href="diagnostic.html">Dépistage</a>
-      <a href="modules.html">Modules</a>
       <a href="fondements.html">Cadres de référence</a>
+      <a href="modules.html">Modules</a>
+      <a href="mon-suivi.html">Suivi et bilan</a>
       <a href="bibliotheque.html">Bibliothèque</a>
       <a href="glossaire.html">Glossaire</a>
       <a href="declaration-conformite.html">Déclaration de conformité</a>
@@ -3737,7 +3786,7 @@ document.addEventListener('click',function(e){
   function openEnclosingPart(el){
     if(!el) return;
     var part = el.closest('.part-section, section.fondements-part');
-    if(part){ part.classList.remove('part-collapsed'); var h=part.querySelector('.fondements-part-header'); if(h) h.setAttribute('aria-expanded','true'); part.scrollIntoView({behavior:'smooth'}); }
+    if(part){ part.classList.remove('part-collapsed'); var h=part.querySelector('.fondements-part-header'); if(h) h.setAttribute('aria-expanded','true'); el.scrollIntoView({behavior:'smooth'}); }
   }
   function handleHash(){ if(location.hash){ try{ openEnclosingPart(document.querySelector(location.hash)); }catch(e){} } }
   handleHash();

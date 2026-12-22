@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Suivez votre progression, consultez votre plan d'action et l'historique de vos dépistages PRÉSENCE.">
-<title>Mon suivi · Autoformation</title>
+<title>Suivi et bilan · Autoformation</title>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Autoformation à la résilience professionnelle enseignante">
   <meta property="og:title" content="Mon suivi · Autoformation">
@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="polices/polices.css">
 <style>
 .skip-link{position:absolute;left:-999px;top:0;z-index:1000;background:var(--accent3,#533483);color:#fff;padding:10px 18px;border-radius:0 0 8px 0;font-weight:600;text-decoration:none;}
 .skip-link:focus{left:0;}
@@ -101,6 +101,7 @@ a:hover{text-decoration:underline}
 .nav-step-num[data-n="1"]{background:var(--accent1)}
 .nav-step-num[data-n="2"]{background:var(--accent3)}
 .nav-step-num[data-n="3"]{background:var(--sage)}
+.nav-step-num[data-n="4"]{background:#9a6700}
 .nav-link:hover .nav-step-num{transform:scale(1.15)}
 .nav-link.active .nav-step-num{transform:scale(1.15);box-shadow:0 0 0 2px rgba(255,255,255,.6)}
 .nav-biblio-btn{
@@ -496,8 +497,8 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
   font-size:.74rem;color:var(--text-subtle);
   white-space:nowrap;
 }
-.mp-1{--mp-color:#e94560}.mp-2{--mp-color:#c0392b}.mp-3{--mp-color:#0f3460}
-.mp-4{--mp-color:#b8860b}.mp-5{--mp-color:#533483}.mp-6{--mp-color:#138d75}.mp-7{--mp-color:#2980b9}
+.mp-1{--mp-color:#e94560}.mp-2{--mp-color:#c2570c}.mp-3{--mp-color:#0f3460}
+.mp-4{--mp-color:#b8860b}.mp-5{--mp-color:#b5307f}.mp-6{--mp-color:#138d75}.mp-7{--mp-color:#2980b9}
 .mp-8{--mp-color:#8e44ad}.mp-9{--mp-color:#6b7a1f}
 
 .empty-state{
@@ -1001,8 +1002,16 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 .nav-links{flex-wrap:wrap;row-gap:4px}
 .nav-link,.nav-biblio-btn,.nav-plus-btn,.nav-step{white-space:nowrap}
 .app-header{row-gap:8px}
-@media (max-width:1100px){
+@media (max-width:1500px){
   .nav-sep{display:none}
+  .app-header{gap:12px;padding-left:20px;padding-right:20px}
+  .nav-links{gap:0}
+  .nav-link{padding:6px 9px}
+}
+@media (max-width:900px){
+  .nav-links{flex:1 1 100%;order:5}
+}
+@media (max-width:1100px){
   .nav-links{gap:2px;font-size:.8rem}
   .nav-link{padding:5px 9px}
 }
@@ -1014,6 +1023,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 </style>
 
 <style>@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style>
+<link rel="stylesheet" href="autoformation.css">
 </head>
 <body>
 <a href="#main" class="skip-link">Aller au contenu principal</a>
@@ -1051,6 +1061,8 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <a href="fondements.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="2">2</span>Cadres de référence</span></a>
     <span class="nav-sep">→</span>
     <a href="modules.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="3">3</span>Modules</span></a>
+    <span class="nav-sep">→</span>
+    <a href="mon-suivi.html" class="nav-link active" aria-current="page"><span class="nav-step"><span class="nav-step-num" data-n="4">4</span>Suivi et bilan</span></a>
     <div class="nav-plus-wrap" id="nav-plus-wrap">
       <button class="nav-plus-btn active" onclick="toggleNavPlus()" aria-label="Plus" aria-haspopup="true" aria-expanded="false" aria-controls="nav-plus-dropdown" type="button">
         Plus <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="6 9 12 15 18 9"/></svg>
@@ -1058,7 +1070,6 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
       <div class="nav-plus-dropdown" id="nav-plus-dropdown">
         <a href="demarche.html">Démarche</a>
         <a href="glossaire.html">Glossaire</a>
-        <a href="mon-suivi.html">Mon suivi</a>
       </div>
     </div>
   </nav>
@@ -1088,13 +1099,14 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
   <div class="breadcrumb">
     <a href="index.html">Accueil</a>
     <span class="sep">›</span>
-    <span class="current">Mon suivi</span>
+    <span class="current">Suivi et bilan</span>
   </div>
-  <h1 class="page-title">Mon suivi</h1>
-  <p class="page-sub">Vue d'ensemble de votre progression : modules complétés, temps passé, dépistage enregistré. Toutes les données sont stockées localement dans votre navigateur (aucune transmission externe).</p>
+  <h1 class="page-title">Suivi et bilan</h1>
+  <p class="page-sub">Volet 4 du parcours. Vue d'ensemble de votre progression : modules complétés, temps passé, dépistage enregistré. Toutes les données sont stockées localement dans votre navigateur (aucune transmission externe).</p>
 </div>
 
 <main id="main">
+  <div data-parcours="prochaine"></div>
   <div class="suivi-grid">
     <div class="suivi-card">
       <div class="suivi-stat-num" id="stat-completed">0</div>
@@ -1112,6 +1124,16 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
       <div class="suivi-stat-num" id="stat-engagement">0</div>
       <div class="suivi-stat-label">Engagement(s) personnel(s) enregistré(s)</div>
     </div>
+  </div>
+
+  <h2 class="section-title" id="bilan" style="scroll-margin-top:90px">Mon bilan de fin de parcours</h2>
+  <div class="suivi-card">
+    <ol class="bilan-liste" data-parcours="bilan">
+      <li><strong>Valider vos modules</strong> <a href="modules.html">Voir les modules</a></li>
+      <li><strong>Refaire le dépistage (Temps 2)</strong> <a href="diagnostic.html#temps2">Mesurer mon évolution</a></li>
+      <li><strong>Donner votre avis</strong> <a href="#satisfaction">Remplir le questionnaire</a></li>
+      <li><strong>Télécharger votre attestation</strong> <a href="index.html#certificate-cta">Obtenir mon attestation</a></li>
+    </ol>
   </div>
 
   <h2 class="section-title">Progression par module</h2>
@@ -1149,7 +1171,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
   </div>
 
   <div class="info-block" style="margin-top:30px">
-    <strong>Évolutions à venir :</strong> historique longitudinal des dépistages (comparer ses radars sur 3 mois, 6 mois), bilan post-parcours avec auto-évaluation finale, export PDF de l'ensemble du suivi, cas pratiques sauvegardés.
+    <strong>Évolutions à venir :</strong> historique longitudinal des dépistages (comparer ses radars sur 3 mois, 6 mois), export PDF de l'ensemble du suivi, cas pratiques sauvegardés.
   </div>
 
   <div class="suivi-card" id="satisfaction" style="margin-top:30px;">
@@ -1256,8 +1278,9 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
   <div class="footer-links">
       <a href="index.html">Accueil</a>
       <a href="diagnostic.html">Dépistage</a>
-      <a href="modules.html">Modules</a>
       <a href="fondements.html">Cadres de référence</a>
+      <a href="modules.html">Modules</a>
+      <a href="mon-suivi.html">Suivi et bilan</a>
       <a href="bibliotheque.html">Bibliothèque</a>
       <a href="glossaire.html">Glossaire</a>
       <a href="declaration-conformite.html">Déclaration de conformité</a>
@@ -1368,7 +1391,7 @@ function initSatisfaction(){
 window.addEventListener('DOMContentLoaded', initSatisfaction);
 
 window.addEventListener('DOMContentLoaded', function(){
-  var nums = [1,2,3,4,5,6,7,8,9];
+  var nums = [1,2,4,3,6,5,7,8,9]; // ordre du parcours
   var titles = {
     1:"Bien-être professionnel", 2:"Prévention du burnout",
     3:"Besoins de formation", 4:"Vulnérabilité au stress",
@@ -1396,7 +1419,7 @@ window.addEventListener('DOMContentLoaded', function(){
     var pct = 0, state = 'Non commencé';
     if(s){
       var lastSec = parseInt((s.lastSection || 's1').replace('s',''));
-      pct = (lastSec / 6) * 100;
+      pct = lastSec > 1 ? (lastSec / 6) * 100 : 0;
       if(s.completed){ pct = 100; state = 'Complété'; }
       else if(lastSec > 1) state = 'Section ' + lastSec + '/6';
     }
@@ -1404,7 +1427,7 @@ window.addEventListener('DOMContentLoaded', function(){
     listHtml += '<div class="mod-prog-row mp-' + n + '">'
       + '<div class="mod-prog-num">' + n + '</div>'
       + '<div class="mod-prog-info">'
-      + '<div class="mod-prog-title">Module ' + n + ' — ' + titles[n] + '</div>'
+      + '<div class="mod-prog-title"><a href="module' + n + '.html">Module ' + n + ' — ' + titles[n] + '</a></div>'
       + '<div class="mod-prog-bar"><div class="mod-prog-fill" style="width:' + pct + '%"></div></div>'
       + '</div>'
       + '<div class="mod-prog-state">' + state + (time ? ' · ' + formatTime(time) : '') + '</div>'
@@ -1425,8 +1448,8 @@ window.addEventListener('DOMContentLoaded', function(){
     document.getElementById('diag-history').innerHTML +=
       '<div style="padding:12px 0;line-height:1.7">'
       + '<strong>Dernier dépistage :</strong> ' + formatDate(diag.completedAt) + '<br>'
-      + '<strong>Modules recommandés :</strong> ' + recos + '<br>'
-      + '<a href="diagnostic.html" style="display:inline-block;margin-top:8px;color:var(--accent3);font-weight:700">Voir le détail / refaire mon dépistage →</a>'
+      + '<strong>Modules recommandés :</strong> ' + (recos || 'rouvrez votre résultat pour les afficher') + '<br>'
+      + '<a href="diagnostic.html#resultat" style="display:inline-block;margin-top:8px;color:var(--accent3);font-weight:700">Voir mon profil complet →</a>'
       + '</div>';
   }
 
@@ -2000,7 +2023,7 @@ ${metacogRows}
     
     <div style="margin-top:30pt; padding-top:15pt; border-top:1px solid #ccc; font-size:9pt; color:#888;">
       Plateforme d'autoformation — Cycle d'orientation Val de Bagnes (Valais)<br>
-      Conçue dans le cadre du CAS Neurosciences éducatives — HEP-VS / Université de Fribourg<br>
+      Conçue dans le cadre du CAS Neurosciences de l'éducation — HEP-VS / Université de Fribourg<br>
       Sous la supervision de Prof. Cherine Fahim
     </div>
   `;

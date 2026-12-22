@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="polices/polices.css">
 <style>
 .skip-link{position:absolute;left:-999px;top:0;z-index:1000;background:var(--accent3,#533483);color:#fff;padding:10px 18px;border-radius:0 0 8px 0;font-weight:600;text-decoration:none;}
 .skip-link:focus{left:0;}
@@ -101,6 +101,7 @@ a:hover{text-decoration:underline}
 .nav-step-num[data-n="1"]{background:var(--accent1)}
 .nav-step-num[data-n="2"]{background:var(--accent3)}
 .nav-step-num[data-n="3"]{background:var(--sage)}
+.nav-step-num[data-n="4"]{background:#9a6700}
 .nav-link:hover .nav-step-num{transform:scale(1.15)}
 .nav-link.active .nav-step-num{transform:scale(1.15);box-shadow:0 0 0 2px rgba(255,255,255,.6)}
 .nav-biblio-btn{
@@ -375,6 +376,11 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
   gap:20px;
   margin-top:24px;
 }
+.mod-groupe{margin-top:34px}
+.mod-groupe-titre{font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--text-strong);margin:0;padding-bottom:10px;border-bottom:1px solid var(--border-soft)}
+.mod-groupe-titre span{font-family:'DM Sans',sans-serif;font-size:.8rem;font-weight:700;color:var(--text-muted);margin-right:8px}
+.mod-groupe .modules-grid{margin-top:16px}
+#modules-grid{scroll-margin-top:90px}
 .mod-card{
   background:var(--surface);
   border:1px solid var(--border-soft);
@@ -433,10 +439,10 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 
 /* Couleurs par module — alignées sur les fichiers moduleN.html */
 .mod-1{--mod-color:#e94560}
-.mod-2{--mod-color:#c0392b}
+.mod-2{--mod-color:#c2570c}
 .mod-3{--mod-color:#0f3460}
 .mod-4{--mod-color:#b8860b}
-.mod-5{--mod-color:#533483}
+.mod-5{--mod-color:#b5307f}
 .mod-6{--mod-color:#138d75}
 .mod-7{--mod-color:#2980b9}
 .mod-8{--mod-color:#8e44ad}
@@ -984,8 +990,16 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 .nav-links{flex-wrap:wrap;row-gap:4px}
 .nav-link,.nav-biblio-btn,.nav-plus-btn,.nav-step{white-space:nowrap}
 .app-header{row-gap:8px}
-@media (max-width:1100px){
+@media (max-width:1500px){
   .nav-sep{display:none}
+  .app-header{gap:12px;padding-left:20px;padding-right:20px}
+  .nav-links{gap:0}
+  .nav-link{padding:6px 9px}
+}
+@media (max-width:900px){
+  .nav-links{flex:1 1 100%;order:5}
+}
+@media (max-width:1100px){
   .nav-links{gap:2px;font-size:.8rem}
   .nav-link{padding:5px 9px}
 }
@@ -997,6 +1011,23 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 </style>
 
 <style>@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style>
+<style id="next-step-css">
+.next-step-bar{max-width:900px;margin:10px auto 40px;padding:0 24px;}
+.next-step-card{display:flex;align-items:center;justify-content:space-between;gap:18px;
+  background:var(--surface-alt,#f5efe3);border:1px solid var(--border-soft,#e3d9c8);
+  border-radius:14px;padding:20px 26px;text-decoration:none;transition:all .15s;}
+.next-step-card:hover{border-color:var(--gold,#c8962a);transform:translateY(-1px);box-shadow:0 6px 20px rgba(22,33,62,.08);}
+.next-step-txt{display:flex;flex-direction:column;gap:3px;min-width:0;}
+.next-step-eyebrow{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-subtle,#5a5248);}
+.next-step-title{font-size:1.12rem;font-weight:700;color:var(--text-strong,#1a1a2e);}
+.next-step-desc{font-size:.86rem;color:var(--text-muted,#555);line-height:1.4;}
+.next-step-arrow{flex-shrink:0;width:44px;height:44px;border-radius:50%;background:var(--deep,#16213e);
+  color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.3rem;}
+.next-step-card:hover .next-step-arrow{background:var(--gold,#c8962a);}
+[data-theme="dark"] .next-step-card{background:var(--surface,#1a1d26);}
+@media(max-width:600px){.next-step-card{padding:16px 18px;}.next-step-desc{display:none;}}
+</style>
+<link rel="stylesheet" href="autoformation.css">
 </head>
 <body>
 <a href="#main" class="skip-link">Aller au contenu principal</a>
@@ -1035,6 +1066,8 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <a href="fondements.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="2">2</span>Cadres de référence</span></a>
     <span class="nav-sep">→</span>
     <a href="modules.html" class="nav-link active" aria-current="page"><span class="nav-step"><span class="nav-step-num" data-n="3">3</span>Modules</span></a>
+    <span class="nav-sep">→</span>
+    <a href="mon-suivi.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="4">4</span>Suivi et bilan</span></a>
     <div class="nav-plus-wrap" id="nav-plus-wrap">
       <button class="nav-plus-btn" onclick="toggleNavPlus()" aria-label="Plus" aria-haspopup="true" aria-expanded="false" aria-controls="nav-plus-dropdown" type="button">
         Plus <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="6 9 12 15 18 9"/></svg>
@@ -1042,7 +1075,6 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
       <div class="nav-plus-dropdown" id="nav-plus-dropdown">
         <a href="demarche.html">Démarche</a>
         <a href="glossaire.html">Glossaire</a>
-        <a href="mon-suivi.html">Mon suivi</a>
       </div>
     </div>
   </nav>
@@ -1077,18 +1109,207 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <span class="current">Catalogue des modules</span>
   </div>
   <h1 class="page-title">Les 9 modules de la plateforme</h1>
-  <p class="page-sub">Chaque module est autonome et peut être ouvert dans n'importe quel ordre, aucun n'est verrouillé. La progression est sauvegardée automatiquement. Les modules sont reliés au modèle PRÉSENCE (Fahim, 2022) et à la démarche structurée en 7 étapes. Chaque module contient ses propres fondements scientifiques, appliqués à sa thématique ; pour la vue d'ensemble, voir les <a href="fondements.html">Cadres de référence</a>.</p>
+  <p class="page-sub">Volet 3 du parcours. Les modules sont rangés dans l'ordre conseillé, celui de la <a href="demarche.html">démarche en 7 étapes</a>. Après votre dépistage, vos priorités sont signalées et passent en premier. Aucun module n'est verrouillé.</p>
 </div>
 
 <main id="main">
 
-<div class="reading-mode-section" id="onboarding-section" style="border-left:4px solid var(--accent2);">
-  <h3 class="reading-mode-title">Avant de commencer — comment utiliser cette plateforme</h3>
-  <p class="reading-mode-desc">Ce parcours est conçu pour être suivi en autonomie, à votre rythme. Quatre conseils pour démarrer :</p>
+<div data-parcours="prochaine"></div>
+
+<!-- Mode lecture toggle -->
+<div class="reading-mode-section">
+  <h3 class="reading-mode-title">Mode de parcours</h3>
+  <p class="reading-mode-desc">Choisissez selon votre besoin. Vous pouvez changer à tout moment.</p>
+  <div class="reading-mode-options">
+    <button class="reading-mode-btn" data-mode="sequential" onclick="setReadingMode('sequential')">
+      
+      <span class="reading-mode-btn-content">
+        <span class="reading-mode-btn-label">Parcours complet (recommandé)</span>
+        <span class="reading-mode-btn-sub">Vos priorités d'abord, puis les autres modules dans l'ordre conseillé. Mène à l'attestation.</span>
+      </span>
+    </button>
+    <button class="reading-mode-btn" data-mode="selective" onclick="setReadingMode('selective')">
+      
+      <span class="reading-mode-btn-content">
+        <span class="reading-mode-btn-label">Parcours sélectif</span>
+        <span class="reading-mode-btn-sub">Seulement les modules prioritaires de votre dépistage, puis le bilan.</span>
+      </span>
+    </button>
+  </div>
+  <div id="reading-mode-hint" style="margin-top:16px;padding:14px 18px;background:rgba(83,52,131,.06);border-radius:10px;font-size:.9rem;line-height:1.5;color:var(--text-body);"></div>
+</div>
+
+  <div class="filters" role="group" aria-label="Filtrer les modules">
+    <button class="filter-btn active" data-filter="all">Tous les modules</button>
+    <button class="filter-btn" data-filter="started">En cours</button>
+    <button class="filter-btn" data-filter="completed">Complétés</button>
+    <button class="filter-btn" data-filter="notstarted">Non commencés</button>
+  </div>
+
+  <div id="modules-grid">
+    <section class="mod-groupe">
+      <h2 class="mod-groupe-titre"><span>Étape 1</span> Partir de soi</h2>
+      <div class="modules-grid">
+    <a href="module1.html" class="mod-card mod-1" data-mod="1">
+      <div class="mod-card-head">
+        <div class="mod-card-num">1</div>
+        <div class="mod-card-meta">
+          <div class="mod-card-eyebrow">Module 1 · ~35 min</div>
+          <h3 class="mod-card-title">Bien-être professionnel enseignant</h3>
+        </div>
+      </div>
+      <p class="mod-card-sub">5 dimensions du bien-être · Signaux d'alerte précoces · Facteurs de protection</p>
+      <div class="mod-card-status">
+        <span class="status-tag" id="status-1">Non commencé</span>
+        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
+      </div>
+    </a>
+
+    <a href="module2.html" class="mod-card mod-2" data-mod="2">
+      <div class="mod-card-head">
+        <div class="mod-card-num">2</div>
+        <div class="mod-card-meta">
+          <div class="mod-card-eyebrow">Module 2 · ~35 min</div>
+          <h3 class="mod-card-title">Prévention de l'épuisement professionnel</h3>
+        </div>
+      </div>
+      <p class="mod-card-sub">Modèle MBI-ES · Processus du burnout · Leviers préventifs</p>
+      <div class="mod-card-status">
+        <span class="status-tag" id="status-2">Non commencé</span>
+        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
+      </div>
+    </a>
+
+    <a href="module4.html" class="mod-card mod-4" data-mod="4">
+      <div class="mod-card-head">
+        <div class="mod-card-num">4</div>
+        <div class="mod-card-meta">
+          <div class="mod-card-eyebrow">Module 4 · ~35 min</div>
+          <h3 class="mod-card-title">Vulnérabilité individuelle au stress</h3>
+        </div>
+      </div>
+      <p class="mod-card-sub">Facteurs de risque · Régulation émotionnelle · Stratégies de coping</p>
+      <div class="mod-card-status">
+        <span class="status-tag" id="status-4">Non commencé</span>
+        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
+      </div>
+    </a>
+      </div>
+    </section>
+    <section class="mod-groupe">
+      <h2 class="mod-groupe-titre"><span>Étape 2</span> Comprendre</h2>
+      <div class="modules-grid">
+    <a href="module3.html" class="mod-card mod-3" data-mod="3">
+      <div class="mod-card-head">
+        <div class="mod-card-num">3</div>
+        <div class="mod-card-meta">
+          <div class="mod-card-eyebrow">Module 3 · ~40 min</div>
+          <h3 class="mod-card-title">Profil des besoins de formation</h3>
+        </div>
+      </div>
+      <p class="mod-card-sub">10 domaines Gaudreau · Grille réflexive · Priorités de développement</p>
+      <div class="mod-card-status">
+        <span class="status-tag" id="status-3">Non commencé</span>
+        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
+      </div>
+    </a>
+
+    <a href="module6.html" class="mod-card mod-6" data-mod="6">
+      <div class="mod-card-head">
+        <div class="mod-card-num">6</div>
+        <div class="mod-card-meta">
+          <div class="mod-card-eyebrow">Module 6 · ~40 min</div>
+          <h3 class="mod-card-title">Cartographie personnelle des ressources</h3>
+        </div>
+      </div>
+      <p class="mod-card-sub">Forces identifiées · Zones de développement · Ressources externes</p>
+      <div class="mod-card-status">
+        <span class="status-tag" id="status-6">Non commencé</span>
+        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
+      </div>
+    </a>
+      </div>
+    </section>
+    <section class="mod-groupe">
+      <h2 class="mod-groupe-titre"><span>Étapes 3 à 5</span> Agir sur sa posture, observer, ajuster</h2>
+      <div class="modules-grid">
+    <a href="module5.html" class="mod-card mod-5" data-mod="5">
+      <div class="mod-card-head">
+        <div class="mod-card-num">5</div>
+        <div class="mod-card-meta">
+          <div class="mod-card-eyebrow">Module 5 · ~40 min</div>
+          <h3 class="mod-card-title">Posture professionnelle et modèle PRÉSENCE</h3>
+        </div>
+      </div>
+      <p class="mod-card-sub">Modèle PRÉSENCE · 8 dimensions de posture · Contagion émotionnelle</p>
+      <div class="mod-card-status">
+        <span class="status-tag" id="status-5">Non commencé</span>
+        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
+      </div>
+    </a>
+
+    <a href="module7.html" class="mod-card mod-7" data-mod="7">
+      <div class="mod-card-head">
+        <div class="mod-card-num">7</div>
+        <div class="mod-card-meta">
+          <div class="mod-card-eyebrow">Module 7 · ~40 min</div>
+          <h3 class="mod-card-title">Mentorat et pratique réflexive entre pairs</h3>
+        </div>
+      </div>
+      <p class="mod-card-sub">Co-observation · Partage de pratiques · Communauté apprenante</p>
+      <div class="mod-card-status">
+        <span class="status-tag" id="status-7">Non commencé</span>
+        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
+      </div>
+    </a>
+      </div>
+    </section>
+    <section class="mod-groupe">
+      <h2 class="mod-groupe-titre"><span>Étape 6</span> Gérer la complexité</h2>
+      <div class="modules-grid">
+    <a href="module8.html" class="mod-card mod-8" data-mod="8">
+      <div class="mod-card-head">
+        <div class="mod-card-num">8</div>
+        <div class="mod-card-meta">
+          <div class="mod-card-eyebrow">Module 8 · ~45 min</div>
+          <h3 class="mod-card-title">TDAH, classes difficiles et autodétermination</h3>
+        </div>
+      </div>
+      <p class="mod-card-sub">Élèves à besoins · TDAH · CUA · Gestion des comportements</p>
+      <div class="mod-card-status">
+        <span class="status-tag" id="status-8">Non commencé</span>
+        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
+      </div>
+    </a>
+      </div>
+    </section>
+    <section class="mod-groupe">
+      <h2 class="mod-groupe-titre"><span>Étape 7</span> Prendre soin de soi</h2>
+      <div class="modules-grid">
+    <a href="module9.html" class="mod-card mod-9" data-mod="9">
+      <div class="mod-card-head">
+        <div class="mod-card-num">9</div>
+        <div class="mod-card-meta">
+          <div class="mod-card-eyebrow">Module 9 · ~40 min</div>
+          <h3 class="mod-card-title">Prendre soin de soi · Fatigue de compassion</h3>
+        </div>
+      </div>
+      <p class="mod-card-sub">Régulation émotionnelle · Posture face à la vulnérabilité · Prévention fatigue de compassion</p>
+      <div class="mod-card-status">
+        <span class="status-tag" id="status-9">Non commencé</span>
+        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
+      </div>
+    </a>
+      </div>
+    </section>
+  </div>
+
+<div class="reading-mode-section" id="onboarding-section" style="margin-top:40px;border-left:4px solid var(--accent2);">
+  <h3 class="reading-mode-title">Comment fonctionnent les modules</h3>
+  <p class="reading-mode-desc">Le parcours se suit en autonomie, à votre rythme :</p>
   <ol style="margin:14px 0 18px 22px;padding:0;line-height:1.7;font-size:.9rem;color:var(--text-body);">
-    <li style="margin-bottom:6px;"><strong>Évaluez votre point de départ</strong> — avant de démarrer les modules, complétez le <a href="diagnostic.html">dépistage d'autoévaluation</a> (rapide ~5 min ou complet ~20 min). Il identifie vos besoins prioritaires et personnalise les recommandations de modules.</li>
-    <li style="margin-bottom:6px;"><strong>Parcourez les modules</strong> — dans l'ordre suggéré ou en sélectif (voir ci-dessous). Chaque module se conclut par un quiz de validation (seuil de 80%) à atteindre pour le marquer comme complété.</li>
-    <li style="margin-bottom:6px;"><strong>Générez votre attestation</strong> — une fois les 9 modules validés, votre certificat de complétion se génère automatiquement depuis la <a href="index.html">page d'accueil</a>.</li>
+    <li style="margin-bottom:6px;"><strong>Parcourez les modules</strong> — tous, ou seulement vos priorités (voir « Mode de parcours »). Chaque module se conclut par un quiz de validation (seuil de 80%) à atteindre pour le marquer comme complété.</li>
+    <li style="margin-bottom:6px;"><strong>Générez votre attestation</strong> — une fois les 9 modules validés, votre certificat de complétion se génère automatiquement depuis <a href="mon-suivi.html#bilan">Suivi et bilan</a>.</li>
     <li><strong>Évaluez la formation</strong> — un court <a href="mon-suivi.html#satisfaction">questionnaire de satisfaction</a> (~5 min) permet de documenter votre expérience et d'améliorer la plateforme.</li>
   </ol>
 
@@ -1119,180 +1340,26 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 
   <p style="font-size:.8rem;color:var(--text-subtle);margin-top:12px;margin-bottom:0;">Besoin d'aide ? Contactez votre formateur·rice ou la personne de référence indiquée dans votre convocation de formation. Pour une demande de reconnaissance d'heures de formation continue, consultez la <a href="declaration-conformite.html">déclaration de conformité pédagogique</a>.</p>
 </div>
-
-<!-- Mode lecture toggle -->
-<div class="reading-mode-section">
-  <h3 class="reading-mode-title">Mode de parcours</h3>
-  <p class="reading-mode-desc">Choisissez selon votre besoin. Vous pouvez changer à tout moment.</p>
-  <div class="reading-mode-options">
-    <button class="reading-mode-btn" data-mode="sequential" onclick="setReadingMode('sequential')">
-      
-      <span class="reading-mode-btn-content">
-        <span class="reading-mode-btn-label">Parcours complet (recommandé)</span>
-        <span class="reading-mode-btn-sub">Suivre les 9 modules dans l'ordre suggéré, pour un parcours intégré</span>
-      </span>
-    </button>
-    <button class="reading-mode-btn" data-mode="selective" onclick="setReadingMode('selective')">
-      
-      <span class="reading-mode-btn-content">
-        <span class="reading-mode-btn-label">Parcours sélectif</span>
-        <span class="reading-mode-btn-sub">Sélectionner uniquement les modules pertinents pour ma situation actuelle</span>
-      </span>
-    </button>
-  </div>
-  <div id="reading-mode-hint" style="margin-top:16px;padding:14px 18px;background:rgba(83,52,131,.06);border-radius:10px;font-size:.9rem;line-height:1.5;color:var(--text-body);"><strong>Mode parcours complet activé.</strong> Nous vous recommandons de suivre les modules dans l'ordre : 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 → 9. Chaque module prépare le suivant.</div>
-</div>
-
-  <div class="filters" role="group" aria-label="Filtrer les modules">
-    <button class="filter-btn active" data-filter="all">Tous les modules</button>
-    <button class="filter-btn" data-filter="started">En cours</button>
-    <button class="filter-btn" data-filter="completed">Complétés</button>
-    <button class="filter-btn" data-filter="notstarted">Non commencés</button>
-  </div>
-
-  <div class="modules-grid" id="modules-grid">
-    <a href="module1.html" class="mod-card mod-1" data-mod="1">
-      <div class="mod-card-head">
-        <div class="mod-card-num">1</div>
-        <div class="mod-card-meta">
-          <div class="mod-card-eyebrow">Démarche · étape 1 · ~35 min</div>
-          <h2 class="mod-card-title">Bien-être professionnel enseignant</h2>
-        </div>
-      </div>
-      <p class="mod-card-sub">5 dimensions du bien-être · Signaux d'alerte précoces · Facteurs de protection</p>
-      <div class="mod-card-status">
-        <span class="status-tag" id="status-1">Non commencé</span>
-        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
-      </div>
-    </a>
-
-    <a href="module2.html" class="mod-card mod-2" data-mod="2">
-      <div class="mod-card-head">
-        <div class="mod-card-num">2</div>
-        <div class="mod-card-meta">
-          <div class="mod-card-eyebrow">Démarche · étape 1 · ~35 min</div>
-          <h2 class="mod-card-title">Prévention de l'épuisement professionnel</h2>
-        </div>
-      </div>
-      <p class="mod-card-sub">Modèle MBI-ES · Processus du burnout · Leviers préventifs</p>
-      <div class="mod-card-status">
-        <span class="status-tag" id="status-2">Non commencé</span>
-        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
-      </div>
-    </a>
-
-    <a href="module3.html" class="mod-card mod-3" data-mod="3">
-      <div class="mod-card-head">
-        <div class="mod-card-num">3</div>
-        <div class="mod-card-meta">
-          <div class="mod-card-eyebrow">Démarche · étape 2 · ~40 min</div>
-          <h2 class="mod-card-title">Profil des besoins de formation</h2>
-        </div>
-      </div>
-      <p class="mod-card-sub">10 domaines Gaudreau · Grille réflexive · Priorités de développement</p>
-      <div class="mod-card-status">
-        <span class="status-tag" id="status-3">Non commencé</span>
-        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
-      </div>
-    </a>
-
-    <a href="module4.html" class="mod-card mod-4" data-mod="4">
-      <div class="mod-card-head">
-        <div class="mod-card-num">4</div>
-        <div class="mod-card-meta">
-          <div class="mod-card-eyebrow">Démarche · étapes 1-2 · ~35 min</div>
-          <h2 class="mod-card-title">Vulnérabilité individuelle au stress</h2>
-        </div>
-      </div>
-      <p class="mod-card-sub">Facteurs de risque · Régulation émotionnelle · Stratégies de coping</p>
-      <div class="mod-card-status">
-        <span class="status-tag" id="status-4">Non commencé</span>
-        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
-      </div>
-    </a>
-    <a href="module5.html" class="mod-card mod-5" data-mod="5">
-      <div class="mod-card-head">
-        <div class="mod-card-num">5</div>
-        <div class="mod-card-meta">
-          <div class="mod-card-eyebrow">Démarche · étapes 3-4-5 · ~40 min</div>
-          <h2 class="mod-card-title">Posture professionnelle et modèle PRÉSENCE</h2>
-        </div>
-      </div>
-      <p class="mod-card-sub">Modèle PRÉSENCE · 8 dimensions de posture · Contagion émotionnelle</p>
-      <div class="mod-card-status">
-        <span class="status-tag" id="status-5">Non commencé</span>
-        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
-      </div>
-    </a>
-
-    <a href="module6.html" class="mod-card mod-6" data-mod="6">
-      <div class="mod-card-head">
-        <div class="mod-card-num">6</div>
-        <div class="mod-card-meta">
-          <div class="mod-card-eyebrow">Démarche · étapes 2-3 · ~40 min</div>
-          <h2 class="mod-card-title">Cartographie personnelle des ressources</h2>
-        </div>
-      </div>
-      <p class="mod-card-sub">Forces identifiées · Zones de développement · Ressources externes</p>
-      <div class="mod-card-status">
-        <span class="status-tag" id="status-6">Non commencé</span>
-        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
-      </div>
-    </a>
-
-    <a href="module7.html" class="mod-card mod-7" data-mod="7">
-      <div class="mod-card-head">
-        <div class="mod-card-num">7</div>
-        <div class="mod-card-meta">
-          <div class="mod-card-eyebrow">Démarche · étape 5 · ~40 min</div>
-          <h2 class="mod-card-title">Mentorat et pratique réflexive entre pairs</h2>
-        </div>
-      </div>
-      <p class="mod-card-sub">Co-observation · Partage de pratiques · Communauté apprenante</p>
-      <div class="mod-card-status">
-        <span class="status-tag" id="status-7">Non commencé</span>
-        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
-      </div>
-    </a>
-
-    <a href="module8.html" class="mod-card mod-8" data-mod="8">
-      <div class="mod-card-head">
-        <div class="mod-card-num">8</div>
-        <div class="mod-card-meta">
-          <div class="mod-card-eyebrow">Démarche · étape 6 · ~45 min</div>
-          <h2 class="mod-card-title">TDAH, classes difficiles et autodétermination</h2>
-        </div>
-      </div>
-      <p class="mod-card-sub">Élèves à besoins · TDAH · CUA · Gestion des comportements</p>
-      <div class="mod-card-status">
-        <span class="status-tag" id="status-8">Non commencé</span>
-        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
-      </div>
-    </a>
-
-    <a href="module9.html" class="mod-card mod-9" data-mod="9">
-      <div class="mod-card-head">
-        <div class="mod-card-num">9</div>
-        <div class="mod-card-meta">
-          <div class="mod-card-eyebrow">Module complémentaire · ~40 min</div>
-          <h2 class="mod-card-title">Prendre soin de soi · Fatigue de compassion</h2>
-        </div>
-      </div>
-      <p class="mod-card-sub">Régulation émotionnelle · Posture face à la vulnérabilité · Prévention fatigue de compassion</p>
-      <div class="mod-card-status">
-        <span class="status-tag" id="status-9">Non commencé</span>
-        <span style="color:var(--mod-color);font-weight:700">Ouvrir →</span>
-      </div>
-    </a>
-  </div>
 </main>
+
+<div class="next-step-bar">
+  <a class="next-step-card" href="mon-suivi.html#bilan">
+    <div class="next-step-txt">
+      <span class="next-step-eyebrow">Volet 4 sur 4</span>
+      <span class="next-step-title">Suivi et bilan</span>
+      <span class="next-step-desc">Quand vos modules sont faits : mesurez votre évolution et récupérez votre attestation.</span>
+    </div>
+    <span class="next-step-arrow" aria-hidden="true">→</span>
+  </a>
+</div>
 
 <footer>
   <div class="footer-links">
       <a href="index.html">Accueil</a>
       <a href="diagnostic.html">Dépistage</a>
-      <a href="modules.html">Modules</a>
       <a href="fondements.html">Cadres de référence</a>
+      <a href="modules.html">Modules</a>
+      <a href="mon-suivi.html">Suivi et bilan</a>
       <a href="bibliotheque.html">Bibliothèque</a>
       <a href="glossaire.html">Glossaire</a>
       <a href="declaration-conformite.html">Déclaration de conformité</a>
@@ -1315,7 +1382,7 @@ function updateStatusTags(){
     if(!el) return;
     var state = getModuleState(n);
     el.className = 'mod-card-status-tag';
-    if(!state){
+    if(!state || (!state.completed && (!state.lastSection || state.lastSection === 's1'))){
       el.classList.add('tag-notstarted');
       el.innerHTML = 'Non commencé';
     } else if(state.completed){
@@ -1341,6 +1408,9 @@ function applyFilter(filter){
     else if(filter === 'started') show = state && !state.completed && state.lastSection && state.lastSection !== 's1';
     else if(filter === 'notstarted') show = !state || (!state.completed && (!state.lastSection || state.lastSection === 's1'));
     card.style.display = show ? '' : 'none';
+  });
+  document.querySelectorAll('.mod-groupe').forEach(function(g){
+    g.style.display = Array.from(g.querySelectorAll('.mod-card')).some(function(c){ return c.style.display !== 'none'; }) ? '' : 'none';
   });
 }
 
@@ -1816,22 +1886,12 @@ function setReadingMode(mode){
   var hint = document.getElementById('reading-mode-hint');
   if (hint) {
     if (mode === 'sequential') {
-      hint.innerHTML = '<strong>Mode parcours complet activé.</strong> Nous vous recommandons de suivre les modules dans l\'ordre : 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 → 9. Chaque module prépare le suivant.';
-      /* hint toujours visible */
+      hint.innerHTML = '<strong>Parcours complet.</strong> Ordre conseillé : 1 → 2 → 4 → 3 → 6 → 5 → 7 → 8 → 9. Vos modules prioritaires passent en premier.';
     } else {
-      hint.innerHTML = '<strong>Mode sélectif activé.</strong> Parcourez les modules ci-dessous et ouvrez ceux qui correspondent à vos besoins actuels. Faites le dépistage si vous hésitez sur les modules prioritaires.';
-      /* hint toujours visible */
+      hint.innerHTML = '<strong>Parcours sélectif.</strong> Les 9 modules restent ouverts. L\'attestation demande de les valider tous les neuf.';
     }
   }
-  // Numérotation d'ordre visible en mode séquentiel
-  document.querySelectorAll('.module-card').forEach(function(card, i){
-    var orderBadge = card.querySelector('.module-order-badge');
-    if (mode === 'sequential') {
-      if (orderBadge) orderBadge.style.display = 'inline-flex';
-    } else {
-      if (orderBadge) orderBadge.style.display = 'none';
-    }
-  });
+  if (window.AutParcours) AutParcours.afficher();
 }
 // Init au chargement
 (function(){

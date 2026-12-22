@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Glossaire, FAQ et bibliographie des concepts-clés de la résilience professionnelle et des neurosciences éducatives.">
+  <meta name="description" content="Glossaire, FAQ et bibliographie des concepts-clés de la résilience professionnelle et des neurosciences de l'éducation.">
 <title>Glossaire · FAQ · Bibliographie · Autoformation</title>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Autoformation à la résilience professionnelle enseignante">
   <meta property="og:title" content="Glossaire · FAQ · Bibliographie · Autoformation">
-  <meta property="og:description" content="Glossaire, FAQ et bibliographie des concepts-clés de la résilience professionnelle et des neurosciences éducatives.">
+  <meta property="og:description" content="Glossaire, FAQ et bibliographie des concepts-clés de la résilience professionnelle et des neurosciences de l'éducation.">
   <meta property="og:url" content="https://rodoguigs.github.io/Ressources_Autoformation/glossaire.html">
   <meta property="og:locale" content="fr_CH">
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="polices/polices.css">
 <style>
 .skip-link{position:absolute;left:-999px;top:0;z-index:1000;background:var(--accent3,#533483);color:#fff;padding:10px 18px;border-radius:0 0 8px 0;font-weight:600;text-decoration:none;}
 .skip-link:focus{left:0;}
@@ -101,6 +101,7 @@ a:hover{text-decoration:underline}
 .nav-step-num[data-n="1"]{background:var(--accent1)}
 .nav-step-num[data-n="2"]{background:var(--accent3)}
 .nav-step-num[data-n="3"]{background:var(--sage)}
+.nav-step-num[data-n="4"]{background:#9a6700}
 .nav-link:hover .nav-step-num{transform:scale(1.15)}
 .nav-link.active .nav-step-num{transform:scale(1.15);box-shadow:0 0 0 2px rgba(255,255,255,.6)}
 .nav-biblio-btn{
@@ -335,7 +336,7 @@ function getModuleState(num){
 
 /* Scanner tous les modules : retourne {completed:[1,2], inProgress:{num,section}, total:8} */
 function scanAllModules(){
-  var nums = [1,2,3,4,6,7,8,9];
+  var nums = [1,2,3,4,5,6,7,8,9];
   var completed = [];
   var inProgress = null;
   nums.forEach(function(n){
@@ -1093,8 +1094,16 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 .nav-links{flex-wrap:wrap;row-gap:4px}
 .nav-link,.nav-biblio-btn,.nav-plus-btn,.nav-step{white-space:nowrap}
 .app-header{row-gap:8px}
-@media (max-width:1100px){
+@media (max-width:1500px){
   .nav-sep{display:none}
+  .app-header{gap:12px;padding-left:20px;padding-right:20px}
+  .nav-links{gap:0}
+  .nav-link{padding:6px 9px}
+}
+@media (max-width:900px){
+  .nav-links{flex:1 1 100%;order:5}
+}
+@media (max-width:1100px){
   .nav-links{gap:2px;font-size:.8rem}
   .nav-link{padding:5px 9px}
 }
@@ -1106,6 +1115,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 </style>
 
 <style>@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style>
+<link rel="stylesheet" href="autoformation.css">
 </head>
 <body>
 <a href="#main" class="skip-link">Aller au contenu principal</a>
@@ -1114,7 +1124,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 <div class="aut-progress-bar"><div class="aut-progress-fill" id="aut-global-fill"></div></div>
 <div class="aut-progress-info" id="aut-progress-info" style="display:none;">
   
-  <span><strong id="aut-pct">0%</strong> · <span id="aut-count">0/8</span> modules</span>
+  <span><strong id="aut-pct">0%</strong> · <span id="aut-count">0/9</span> modules</span>
 </div>
 
 
@@ -1139,6 +1149,8 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <a href="fondements.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="2">2</span>Cadres de référence</span></a>
     <span class="nav-sep">→</span>
     <a href="modules.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="3">3</span>Modules</span></a>
+    <span class="nav-sep">→</span>
+    <a href="mon-suivi.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="4">4</span>Suivi et bilan</span></a>
     <div class="nav-plus-wrap" id="nav-plus-wrap">
       <button class="nav-plus-btn active" onclick="toggleNavPlus()" aria-label="Plus" aria-haspopup="true" aria-expanded="false" aria-controls="nav-plus-dropdown" type="button">
         Plus <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="6 9 12 15 18 9"/></svg>
@@ -1146,7 +1158,6 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
       <div class="nav-plus-dropdown" id="nav-plus-dropdown">
         <a href="demarche.html">Démarche</a>
         <a href="glossaire.html">Glossaire</a>
-        <a href="mon-suivi.html">Mon suivi</a>
       </div>
     </div>
   </nav>
@@ -1195,12 +1206,11 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 
 <div style="max-width:980px;margin:0 auto;">
 <div class="section-label">Lexique</div>
-<h2>Glossaire des termes neuroéducatifs</h2>
+<h2>Glossaire des neurosciences de l'éducation</h2>
 <div class="divider"></div>
 <p style="font-size:.88rem;color:#555;margin-bottom:24px;">Définitions accessibles des concepts utilisés dans cette démarche. Utilisez la recherche pour trouver rapidement un terme.</p>
 <input class="glossaire-search" oninput="filterGlossaire(this.value)" placeholder="Rechercher un terme... (ex : épigénétique, burnout, SEP)" type="text"/>
 </div>
- ── CARTE DES SIGLES — repère rapide ── 
 <div id="sigles-quickref" style="max-width:980px;margin:32px auto 36px;background:#fafbff;border:1px solid #e0e6f5;border-radius:14px;padding:22px 26px;">
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap;">
 
@@ -1208,7 +1218,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 </div>
 <p style="font-size:.78rem;color:#666;margin:0 0 16px;line-height:1.55;">Repère synthétique des abréviations rencontrées dans le parcours. Pour les définitions conceptuelles approfondies, voir le glossaire ci-dessous.</p>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px 22px;font-size:.8rem;line-height:1.55;">
-<div id="g-presence"><strong style="color:#533483;">PRÉSENCE</strong> — Modèle intégratif de Fahim (2022) : <em>Plasticité · Régulation · Émotion · Sens · Engagement · Neurosciences · Conscience · Éducation</em>. Cadre de référence du parcours.</div>
+<div id="g-presence"><strong style="color:#533483;">PRÉSENCE</strong> — Modèle intégratif de Fahim (2022) : <em>Prédisposition génétique et épigénétique · Réseaux de neurones · Élagage synaptique (enfance) · Synchronisation cérébrale · Élagage synaptique (adolescence) · Neuroplasticité · Conscience · Et le libre arbitre</em>. Cadre de référence du parcours.</div>
 <div><strong style="color:#533483;">CUA</strong> / <strong style="color:#533483;">UDL</strong> — Conception universelle de l'apprentissage / <em>Universal Design for Learning</em>. Cadre de différenciation pédagogique pensé en amont (vs. adaptation a posteriori).</div>
 <div id="g-sep"><strong style="color:#533483;">SEP</strong> — Sentiment d'efficacité personnelle (Bandura). Croyance en sa capacité à réussir une tâche, prédicteur fort de l'engagement et de la persévérance.</div>
 <div><strong style="color:#533483;">SEÉ</strong> / <strong style="color:#533483;">CSÉ</strong> — Compétences socio-émotionnelles / Compétences sociales et émotionnelles. Aptitudes de régulation émotionnelle, relationnelles et de conscience de soi.</div>
@@ -1237,7 +1247,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 <p>Processus de sélection et suppression de connexions neuronales peu utilisées, particulièrement intense à l'adolescence. Le cerveau "taille" ses circuits pour les rendre plus efficaces — comme un jardinier qui taille un arbre. Ce processus explique pourquoi certaines compétences se renforcent et d'autres s'étiolent selon les expériences vécues.</p>
 </div>
 <div class="glossaire-entry" data-tags="épigénétique gène environnement expression">
-<span class="g-tag">Neuroéducation · Biologie</span>
+<span class="g-tag">Neurosciences de l'éducation · Biologie</span>
 <h4>Épigénétique</h4>
 <p>Mécanismes par lesquels l'environnement (stress, relations, expériences) modifie l'expression des gènes <em>sans altérer leur séquence</em>. En éducation : les expériences relationnelles vécues en classe influencent littéralement la biologie des élèves et de l'enseignant. Une relation sécurisante peut "activer" des gènes protecteurs.</p>
 </div>
@@ -1269,7 +1279,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 <div class="glossaire-entry" data-tags="neuroplasticité plasticité cérébrale apprentissage changement">
 <span class="g-tag">Neurosciences · Fondamental</span>
 <h4>Neuroplasticité</h4>
-<p>Capacité du cerveau à se modifier structurellement et fonctionnellement en réponse à l'expérience, l'apprentissage ou l'environnement. Principe fondateur de la neuroéducation : il n'est jamais trop tard pour apprendre ni pour changer ses habitudes professionnelles. Le cerveau adulte reste plastique tout au long de la vie.</p>
+<p>Capacité du cerveau à se modifier structurellement et fonctionnellement en réponse à l'expérience, l'apprentissage ou l'environnement. Principe fondateur des neurosciences de l'éducation : il n'est jamais trop tard pour apprendre ni pour changer ses habitudes professionnelles. Le cerveau adulte reste plastique tout au long de la vie.</p>
 </div>
 <div class="glossaire-entry" data-tags="réévaluation cognitive reappraisal émotion régulation ERQ">
 <span class="g-tag">Psychologie des émotions</span>
@@ -1334,7 +1344,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 <div class="glossaire-entry" data-tags="contagion émotionnelle neurones miroirs synchronisation classe">
 <span class="g-tag">Neurosciences · Relation</span>
 <h4>Contagion émotionnelle</h4>
-<p>Transmission involontaire des états émotionnels d'une personne à une autre, via les neurones miroirs. En classe, l'état émotionnel de l'enseignant·e (calme ou stress) se diffuse aux élèves. C'est la lettre S (Synchronisation) du modèle PRÉSENCE.</p>
+<p>Transmission involontaire des états émotionnels d'une personne à une autre, par l'imitation en grande partie automatique du ton, du visage et de la posture (Hatfield, Cacioppo &amp; Rapson, 1993). Les neurones miroirs, souvent cités, ne suffisent pas à l'expliquer (Heyes &amp; Catmur, 2022). En classe, l'état émotionnel de l'enseignant·e (calme ou stress) se diffuse aux élèves. C'est la lettre S (Synchronisation) du modèle PRÉSENCE.</p>
 </div>
 <div class="glossaire-entry" data-tags="conservation ressources Hobfoll COR spirale pertes">
 <span class="g-tag">Psychologie du travail</span>
@@ -1438,7 +1448,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 </div>
 <div class="faq-a">
 <span class="faq-profil-badge" style="background:#ffebee;color:#c62828;">Profil vulnérable · Épuisement</span><br/>
-      Si vous vous sentez dépassé(e), commencez par <strong>l'Étape 2 uniquement</strong> — évaluer votre bien-être et identifier les signaux d'alerte. Pas l'Étape 1 (trop théorique pour un état d'épuisement) ni l'Étape 3 (trop exigeante). Complétez la Fiche Action de l'Étape 2 en 15 minutes. Revenez au reste quand vous vous sentirez un peu plus disponible.<br/><br/>
+      Si vous vous sentez dépassé(e), commencez par le <strong><a href="module1.html">Module 1</a> uniquement</strong> — évaluer votre bien-être et identifier les signaux d'alerte. Laissez de côté pour l'instant les cadres de référence, trop théoriques pour un état d'épuisement, et les autres modules, plus exigeants. Complétez la fiche action du Module 1 en 15 minutes. Revenez au reste quand vous vous sentirez un peu plus disponible.<br/><br/>
 <strong>Si l'épuisement est sévère :</strong> avant toute autoformation, consultez un médecin ou un professionnel de santé. Cette démarche est un outil de développement professionnel, pas un dispositif thérapeutique. Elle complète — sans remplacer — le suivi médical ou psychologique.
     </div>
 </div>
@@ -1458,7 +1468,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 </div>
 <div class="faq-a">
 <span class="faq-profil-badge" style="background:#e8f5e9;color:#2e7d32;">Organisation pratique</span><br/>
-      Le parcours de base est conçu pour <strong>6 semaines</strong> à raison d'environ 45-60 minutes par semaine. Mais la démarche est volontairement flexible : vous pouvez aller plus lentement (6 mois) si la charge professionnelle est élevée, ou plus rapidement si vous êtes en formation intensive. L'important est de compléter les fiches action de chaque étape avant de passer à la suivante — elles créent la continuité du parcours.
+      Le parcours essentiel représente <strong>environ 6h25</strong>, soit 35 à 45 minutes par module. La <a href="demarche.html">démarche en 7 étapes</a> le répartit sur environ trois mois. Le rythme reste libre : plus lent si la charge professionnelle est élevée, plus rapide en formation intensive. L'important est de compléter la fiche action d'un module avant de passer au suivant.
     </div>
 </div>
 <div class="faq-item">
@@ -1467,7 +1477,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 </div>
 <div class="faq-a">
 <span class="faq-profil-badge" style="background:#fff8e1;color:#e65100;">Suivi longitudinal</span><br/>
-      L'absence d'amélioration entre T1 et T2 est une <em>information précieuse</em>, pas un échec. Cela peut signifier : (1) que vous avez ciblé une dimension trop difficile à changer seul (→ chercher un soutien, un mentor, ou un ajustement de charge) ; (2) que le contexte institutionnel génère des demandes trop élevées (→ impliquer la direction) ; (3) que 6 semaines ne sont pas suffisantes pour cette dimension (→ réinitialiser le calendrier sur 12 semaines). Le progrès n'est jamais linéaire. Certaines dimensions régressent avant de s'améliorer.
+      L'absence d'amélioration entre T1 et T2 est une <em>information précieuse</em>, pas un échec. Cela peut signifier : (1) que vous avez ciblé une dimension trop difficile à changer seul (→ chercher un soutien, un mentor, ou un ajustement de charge) ; (2) que le contexte institutionnel génère des demandes trop élevées (→ impliquer la direction) ; (3) que le délai est trop court pour cette dimension (→ laisser passer 3 à 6 mois avant de refaire le point). Le progrès n'est jamais linéaire. Certaines dimensions régressent avant de s'améliorer.
     </div>
 </div>
 <div class="faq-item">
@@ -1476,7 +1486,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 </div>
 <div class="faq-a">
 <span class="faq-profil-badge" style="background:#e0f7fa;color:#00695c;">Enseignant débutant</span><br/>
-      Consultez le <strong>Cas pratique "Léa, enseignante débutante"</strong> dans la section Cas pratiques pour un exemple concret. En tant que débutant(e), votre priorité devrait être : <strong>Étape 1</strong> (comprendre le modèle PRÉSENCE pour donner du sens à vos expériences) → <strong>Étape 2</strong> (surveiller vos signaux d'alerte précoces — le début de carrière est une période à risque de burnout) → <strong>Étape 3</strong> (identifier vos forces, pas seulement vos lacunes). Évitez de vouloir tout améliorer à la fois — une priorité de développement à la fois produit les effets les plus durables.
+      Commencez par le <a href="diagnostic.html">dépistage</a>, puis suivez les modules qu'il vous recommande. En tant que débutant(e), accordez une attention particulière au <strong><a href="module2.html">Module 2</a></strong> (repérer vos signaux d'alerte précoces — le début de carrière est une période à risque de burnout) et au <strong><a href="module3.html">Module 3</a></strong> (identifier vos forces, pas seulement vos lacunes). Évitez de vouloir tout améliorer à la fois — une priorité de développement à la fois produit les effets les plus durables.
     </div>
 </div>
 <div class="faq-item">
@@ -1495,7 +1505,7 @@ Trois principes encadrent l'usage de la démarche, y compris en contexte d'étab
 </div>
 <div class="faq-a">
 <span class="faq-profil-badge" style="background:#f0f4ff;color:var(--accent2);">Positionnement</span><br/>
-      Le bilan de compétences est un dispositif RH formel, mené par un professionnel externe, orienté vers la mobilité professionnelle. La démarche est différente sur trois points : (1) <strong>autodirigée</strong> — vous êtes le seul évaluateur de votre propre parcours ; (2) <strong>centrée sur le développement en contexte</strong> — l'objectif est de mieux fonctionner dans votre poste actuel, pas d'en changer ; (3) <strong>ancrée dans la neuroéducation</strong> — les dimensions évaluées sont spécifiques aux défis propres à l'enseignement. Les deux démarches sont complémentaires.
+      Le bilan de compétences est un dispositif RH formel, mené par un professionnel externe, orienté vers la mobilité professionnelle. La démarche est différente sur trois points : (1) <strong>autodirigée</strong> — vous êtes le seul évaluateur de votre propre parcours ; (2) <strong>centrée sur le développement en contexte</strong> — l'objectif est de mieux fonctionner dans votre poste actuel, pas d'en changer ; (3) <strong>ancrée dans les neurosciences de l'éducation</strong> — les dimensions évaluées sont spécifiques aux défis propres à l'enseignement. Les deux démarches sont complémentaires.
     </div>
 </div>
 
@@ -1531,6 +1541,7 @@ Trois principes encadrent l'usage de la démarche, y compris en contexte d'étab
 <div class="biblio-entry">Maslach, C., Jackson, S. E., &amp; Leiter, M. P. (1996). <em>Maslach Burnout Inventory Manual (3e éd.).</em> Consulting Psychologists Press.</div>
 <div class="biblio-entry">Maslach, C., &amp; Leiter, M. P. (1997). <em>The Truth About Burnout: How Organizations Cause Personal Stress and What to Do About It.</em> San Francisco : Jossey-Bass.</div>
 <div class="biblio-entry">Maslach, C., &amp; Leiter, M. P. (2016). Understanding the burnout experience: Recent research and its implications for psychiatry. <em>World Psychiatry, 15</em>(2), 103–111. <a href="https://doi.org/10.1002/wps.20311" rel="noopener noreferrer" target="_blank">https://doi.org/10.1002/wps.20311</a></div>
+<div class="biblio-entry">Wenger, E. (1998). <em>Communities of practice: Learning, meaning, and identity.</em> Cambridge : Cambridge University Press.</div>
 <div class="biblio-entry">Pianta, R. C. (2008). <em>Student-Teacher Relationship Scale (STRS).</em> Psychological Assessment Resources.</div>
 <div class="biblio-entry">Porges, S. W. (2011). <em>The polyvagal theory: Neurophysiological foundations of emotions, attachment, communication, and self-regulation.</em> New York, NY : W. W. Norton.</div>
 <div class="biblio-entry">Schön, D. A. (1983). <em>The Reflective Practitioner.</em> Basic Books.</div>
@@ -1553,10 +1564,14 @@ Trois principes encadrent l'usage de la démarche, y compris en contexte d'étab
 <div class="biblio-entry">Connor, K. M., &amp; Davidson, J. R. T. (2003). Development of a new resilience scale. <em>Depression and Anxiety, 18(2)</em>, 76–82.</div>
 <div class="biblio-entry">Daniilidou, A., &amp; Platsidou, M. (2024). Teachers' Personal Factors Resilience Scale. <em>Educational Psychology, 44(1).</em></div>
 <div class="biblio-entry">Davidson, R. J. et McEwen, B. S. (2012). Social influences on neuroplasticity. <em>Nature Neuroscience, 15(5)</em>, 689-695. <a href="https://doi.org/10.1038/nn.3093" rel="noopener noreferrer" target="_blank">doi:10.1038/nn.3093</a></div>
+<div class="biblio-entry">Draganski, B., Gaser, C., Busch, V., Schuierer, G., Bogdahn, U., &amp; May, A. (2004). Neuroplasticity: Changes in grey matter induced by training. <em>Nature, 427</em>, 311–312.</div>
+<div class="biblio-entry">Hatfield, E., Cacioppo, J. T., &amp; Rapson, R. L. (1993). Emotional contagion. <em>Current Directions in Psychological Science, 2</em>(3), 96–99.</div>
+<div class="biblio-entry">Heyes, C., &amp; Catmur, C. (2022). What happened to mirror neurons? <em>Perspectives on Psychological Science, 17</em>(1), 153–168. <a href="https://doi.org/10.1177/1745691621990638" target="_blank" rel="noopener noreferrer">doi:10.1177/1745691621990638</a></div>
+<div class="biblio-entry">Zelazo, P. D., &amp; Carlson, S. M. (2012). Hot and cool executive function in childhood and adolescence: Development and plasticity. <em>Child Development Perspectives, 6</em>(4), 354–360.</div>
 <div class="biblio-entry">Huttenlocher, P. R. (1979). Synaptic density in human frontal cortex — developmental changes and effects of aging. <em>Brain Research, 163</em>(2), 195–205.</div>
 <div class="biblio-entry">Huttenlocher, P. R., &amp; Dabholkar, A. S. (1997). Regional differences in synaptogenesis in human cerebral cortex. <em>Journal of Comparative Neurology, 387</em>(2), 167–178.</div>
 <div class="biblio-entry">Masson, S. (2020). <em>Activer ses neurones : pour mieux apprendre et enseigner.</em> Paris : Odile Jacob.</div>
-<div class="biblio-entry">Vohs, K. D., &amp; Schooler, J. W. (2008). The value of believing in free will: Encouraging a belief in determinism increases cheating. <em>Psychological Science, 19</em>(1), 49–54.</div>
+<div class="biblio-entry">Vohs, K. D., &amp; Schooler, J. W. (2008). The value of believing in free will: Encouraging a belief in determinism increases cheating. <em>Psychological Science, 19</em>(1), 49–54. [Résultat non retrouvé par la méta-analyse de Genschow et al., 2023]</div>
 <div class="biblio-entry">Skovholt, T. M., &amp; Trotter-Mathison, M. (2016). <em>The Resilient Practitioner: Burnout and Compassion Fatigue Prevention and Self-Care Strategies for the Helping Professions</em> (3e éd.). New York : Routledge.</div>
 <div class="biblio-entry">Deklerck, J. (2012). <em>La pyramide de la prévention, un cadre de prévention intégrale dans l'enseignement.</em> Université catholique de Louvain. [Adaptée au contexte scolaire québécois par Beaumont, 2014]</div>
 <div class="biblio-entry">De Stercke, J., Temperman, G., De Lièvre, B. et Lacocque, J. (2014). Échelle de sentiment d'efficacité personnelle des enseignants (ESEPE) : traduction francophone de la <em>Teachers' Sense of Efficacy Scale.</em> Service de Pédagogie Générale et des Médias Éducatifs, Université de Mons. <a href="https://hal.science/hal-01145411/" rel="noopener noreferrer" target="_blank">hal.science/hal-01145411</a></div>
@@ -1588,10 +1603,10 @@ Trois principes encadrent l'usage de la démarche, y compris en contexte d'étab
 <div class="biblio-group">
 <div class="biblio-group-title">Ressources en ligne &amp; rapports</div>
 <div class="biblio-list">
-<div class="biblio-entry">Beaumont, C. (2023). <em>Promouvoir à la fois la santé mentale, un climat scolaire positif et la prévention de la violence : Guide de planification pour soutenir de manière continue le bien-être à l'école.</em> Chaire de recherche Bienêtre à l'école et prévention de la violence, Université Laval. <a href="https://www.violence-ecole.ulaval.ca/" rel="noopener noreferrer" target="_blank">violence-ecole.ulaval.ca</a> [Guide source de la section 6.3 — Pyramide de prévention à 4 niveaux]</div>
+<div class="biblio-entry">Beaumont, C. (2023). <em>Promouvoir à la fois la santé mentale, un climat scolaire positif et la prévention de la violence : Guide de planification pour soutenir de manière continue le bien-être à l'école.</em> Chaire de recherche Bienêtre à l'école et prévention de la violence, Université Laval. <a href="https://www.violence-ecole.ulaval.ca/" rel="noopener noreferrer" target="_blank">violence-ecole.ulaval.ca</a> [Guide source de la section 7.3 des Cadres de référence — Pyramide de prévention à 4 niveaux]</div>
 <div class="biblio-entry">État du Valais &amp; FMEP. (2024). <em>Enquête de satisfaction du personnel enseignant du canton du Valais.</em> Service de l'enseignement du Valais. (Reporté par RTS Info, 4 février 2025 : <a href="https://www.rts.ch/info/regions/valais/2025/article/stress-et-charge-de-travail-en-hausse-chez-les-enseignants-valaisans-28779013.html" rel="noopener noreferrer" target="_blank">rts.ch</a>)</div>
 <div class="biblio-entry">Kunz Heim, D., Böhm, A. et al. (2014). <em>Gesundheitliche Belastungen, Ressourcen und Arbeitsbewältigung von Lehrpersonen.</em> Haute École Pédagogique de la Suisse du Nord-Ouest (FHNW). [Burnout estimé entre 23 % et 34 % des enseignants en Suisse alémanique]</div>
-<div class="biblio-entry">Studer, R., &amp; Quarroz, S. (2017). <em>Santé des enseignants romands.</em> Institut de santé au travail (IST), Lausanne. Enquête mandatée par le Syndicat des Enseignants Romands (SER). [22.5 % présentaient un score élevé d'épuisement ; enquête sur ~5 500 enseignants]</div>
+<div class="biblio-entry">Studer, R., &amp; Quarroz, S. (2017). <em>Enquête sur la santé des enseignants romands.</em> Institut universitaire romand de santé au travail (IST), sur mandat du Syndicat des enseignants romands (SER). [Score de burnout élevé : 42,4 % sur la dimension personnelle, 26 % sur la relation avec les élèves, 22,5 % sur le travail] <a href="https://union-ge.ch/wp-content/uploads/2017/08/RA-Sant%C3%A9-des-enseignants-en-Suisse-romande.pdf" target="_blank" rel="noopener noreferrer">Rapport (PDF)</a></div>
 <div class="biblio-entry">Trachsler, E., et al. (2003, 2006, 2008). Études sur le burnout des enseignants en Suisse. <em>Pädagogische Hochschule Thurgau.</em></div>
 <div class="biblio-entry">Lane K., Weatherby K. et Bain, M. (2024). <em>Le bien-être du personnel est essentiel à la réussite des élèves.</em> Le réseau Edcan. <a href="https://www.edcan.ca/articles/le-bien-etre-du-personnel-est-essentiel-a-la-reussite-des-eleves/?lang=fr" rel="noopener noreferrer" target="_blank">edcan.ca</a></div>
 <div class="biblio-entry">Turmel, N. (2015). <em>Cadre de référence et guide à l'intention du milieu scolaire.</em> Ministère de l'Education du Québec. <a href="https://www.meesr.gouv.qc.ca" rel="noopener noreferrer" target="_blank">meesr.gouv.qc.ca</a></div>
@@ -1607,8 +1622,9 @@ Trois principes encadrent l'usage de la démarche, y compris en contexte d'étab
   <div class="footer-links">
       <a href="index.html">Accueil</a>
       <a href="diagnostic.html">Dépistage</a>
-      <a href="modules.html">Modules</a>
       <a href="fondements.html">Cadres de référence</a>
+      <a href="modules.html">Modules</a>
+      <a href="mon-suivi.html">Suivi et bilan</a>
       <a href="bibliotheque.html">Bibliothèque</a>
       <a href="glossaire.html">Glossaire</a>
       <a href="declaration-conformite.html">Déclaration de conformité</a>
@@ -1635,14 +1651,18 @@ document.querySelectorAll('.tab-btn').forEach(function(btn){
   });
 });
 
+// Lien direct vers un onglet : glossaire.html#faq ou #biblio
+var _tab = document.querySelector('.tab-btn[data-tab="' + location.hash.slice(1).replace(/\W/g,'') + '"]');
+if (_tab) _tab.click();
+
 // Recherche glossaire
-var _gs = document.getElementById('gloss-search'); if (_gs) _gs.addEventListener('input', function(){
-  var q = this.value.toLowerCase();
-  document.querySelectorAll('.gloss-item').forEach(function(item){
-    var txt = item.textContent.toLowerCase();
+function filterGlossaire(q){
+  q = q.trim().toLowerCase();
+  document.querySelectorAll('.glossaire-entry').forEach(function(item){
+    var txt = (item.textContent + ' ' + (item.dataset.tags || '')).toLowerCase();
     item.style.display = txt.indexOf(q) !== -1 ? '' : 'none';
   });
-});
+}
 </script>
 
 <script>

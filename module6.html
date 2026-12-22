@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="polices/polices.css">
 <script>
 (function() {
   try {
@@ -2351,6 +2351,7 @@ body{
 .guide-inline-link{color:var(--mod-color-deep,var(--accent3));font-weight:600;text-decoration:underline;text-underline-offset:2px}
 .guide-inline-link:hover{color:var(--mod-color,var(--accent3))}
 </style>
+<link rel="stylesheet" href="autoformation.css">
 </head>
 <body>
 
@@ -2358,7 +2359,7 @@ body{
 <div class="aut-progress-bar"><div class="aut-progress-fill" id="aut-global-fill"></div></div>
 <div class="aut-progress-info" id="aut-progress-info" style="display:none;">
   
-  <span><strong id="aut-pct">0%</strong> · <span id="aut-count">0/8</span> modules</span>
+  <span><strong id="aut-pct">0%</strong> · <span id="aut-count">0/9</span> modules</span>
 </div>
 
 
@@ -2442,7 +2443,7 @@ body{
         <svg class="icon"><use href="#i-refresh"/></svg>
         Réinitialiser ce module
       </button>
-      <button onclick="closeHeaderMenu();alert('Aide à venir')" role="menuitem">
+      <button onclick="window.location.href='glossaire.html#faq'" role="menuitem">
         <svg class="icon"><use href="#i-help"/></svg>
         Aide
       </button>
@@ -2461,6 +2462,9 @@ body{
 </div>
 
 
+<!-- ═══ REPÈRE DU PARCOURS (rempli par autoformation.js) ═══ -->
+<nav class="parcours-repere" data-parcours="repere" data-volet="3" aria-label="Votre parcours"></nav>
+
 <!-- ═══ BANDEAU REPRISE / COMPLÉTÉ ═══ -->
 <div class="resume-banner hidden" id="resume-banner" role="status">
   <span id="resume-text">Vous avez commencé ce module — section 3 sur 6</span>
@@ -2473,18 +2477,12 @@ body{
   </button>
 </div>
 
-<!-- Note prototype -->
-<div class="proto-note">
-  <svg class="icon icon-lg" style="color:#92400e;flex-shrink:0;margin-top:2px"><use href="#i-target"/></svg>
-  <div><strong>Module 6 — Cartographie des ressources</strong> : ancré dans le modèle PRÉSENCE (Fahim, 2022) et les apports de Goyette (2023), Bourassa (2017), Hobfoll. Ce module combine théorie, auto-évaluation et engagement concret pour développer une dimension précise de la résilience professionnelle.</div>
-</div>
-
 <!-- ═══ BANNIÈRE MODULE ═══ -->
 <div class="mod-banner" id="mod-banner">
   <div class="mod-banner-inner">
     <div class="mod-banner-num">6</div>
     <div class="mod-banner-meta">
-      <div class="mod-banner-eyebrow">Module 6 · Étape 2–3</div>
+      <div class="mod-banner-eyebrow">Module 6 · Démarche, étape 2 : comprendre</div>
       <h1 class="mod-banner-title">Cartographie personnelle des ressources</h1>
       <div class="mod-banner-sub">Forces identifiées · Zones de développement · Ressources externes</div>
       <div class="mod-banner-chips">
@@ -2497,7 +2495,7 @@ body{
           Approfondissement
         </span>
         
-        <a href="fondements.html#presence-R" class="mod-chip-link" target="_blank" rel="noopener" title="Voir la composante PRÉSENCE associée">
+        <a href="fondements.html#presence-P" class="mod-chip-link" target="_blank" rel="noopener" title="Voir la composante PRÉSENCE associée">
           <svg class="icon icon-sm"><use href="#i-pillar"/></svg>
           Composante PRÉSENCE : Prédisposition
           <svg class="icon icon-sm"><use href="#i-arrow-right"/></svg>
@@ -2516,6 +2514,13 @@ body{
     </div>
   </div>
 </div>
+
+<!-- Ancrage théorique du module -->
+<div class="proto-note">
+  <svg class="icon icon-lg" style="color:#92400e;flex-shrink:0;margin-top:2px"><use href="#i-target"/></svg>
+  <div><strong>Module 6 — Cartographie des ressources</strong> : ancré dans le modèle PRÉSENCE (Fahim, 2022) et les apports de Goyette (2023), Bourassa (2017), Hobfoll. Ce module combine théorie, auto-évaluation et engagement concret pour développer une dimension précise de la résilience professionnelle.</div>
+</div>
+
 
 <!-- ═══ LAYOUT ═══ -->
 <div class="mod-layout">
@@ -2560,7 +2565,7 @@ body{
       </div>
     </div>
 
-    <a href="diagnostic.html" class="mod-toc-back">
+    <a href="diagnostic.html#resultat" class="mod-toc-back">
       <svg class="icon icon-sm"><use href="#i-back"/></svg>
       Mes recommandations
     </a>
@@ -2612,14 +2617,14 @@ body{
         <div class="mod-section-meta">~3 min</div>
       </div>
 
-      <div class="diag-result" role="region" aria-label="Résultat de votre dépistage personnel">
-        <div class="diag-result-avatar">G</div>
+      <div class="diag-result" data-parcours="lien-depistage" data-mod="6" role="region" aria-label="Lien avec votre dépistage">
+        <div class="diag-result-avatar" aria-hidden="true">6</div>
         <div class="diag-result-content">
-          <div class="diag-result-eyebrow">D'après votre auto-évaluation PRÉSENCE</div>
-          <h3 class="diag-result-title">Module recommandé pour vous</h3>
+          <div class="diag-result-eyebrow">Lien avec votre dépistage</div>
+          <h3 class="diag-result-title">Ce module travaille la composante « Prédisposition »</h3>
           <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
             <span class="diag-result-dim">Composante · Prédisposition</span>
-            <a href="diagnostic.html" target="_blank" rel="noopener" class="diag-result-link">Voir mon profil complet →</a>
+            <a href="diagnostic.html#resultat" class="diag-result-link">Voir mes recommandations →</a>
           </div>
         </div>
       </div>
@@ -2636,7 +2641,7 @@ body{
         <p style="margin:0 0 8px;font-size:.88rem">Ces modules partagent une thématique connexe et se nourrissent mutuellement.</p>
         <div class="complement-list">
           <a href="module3.html" class="complement-link">Module 3 — Profil des besoins de formation</a>
-          <a href="module7.html" class="complement-link">Module 6 — Mentorat et pratique réflexive</a>
+          <a href="module7.html" class="complement-link">Module 7 — Mentorat et pratique réflexive</a>
         </div>
       </div>
     </section>
@@ -2659,7 +2664,7 @@ body{
         <a href="#s3-3">Leviers à renforcer</a>
       </div>
 
-      <a href="fondements.html#presence-R" class="presence-link" target="_blank" rel="noopener">
+      <a href="fondements.html#presence-P" class="presence-link" target="_blank" rel="noopener">
         <div class="presence-link-icon"><svg class="icon icon-lg"><use href="#i-pillar"/></svg></div>
         <div class="presence-link-content">
           <div class="presence-link-eyebrow">Composante PRÉSENCE associée</div>
@@ -2756,7 +2761,7 @@ body{
           <svg class="icon"><use href="#i-pdf"/></svg>
           Module 6 — Guide de formation (p. 15–16)
         </a>
-        <a class="ref-internal" href="fondements.html#presence-R" target="_blank" rel="noopener" title="Naviguer vers la vue Fondements PRÉSENCE">
+        <a class="ref-internal" href="fondements.html#presence-P" target="_blank" rel="noopener" title="Naviguer vers la vue Fondements PRÉSENCE">
           <svg class="icon icon-sm"><use href="#i-pillar"/></svg>
           Voir Fondements PRÉSENCE
           <svg class="icon icon-sm"><use href="#i-arrow-right"/></svg>
@@ -3117,19 +3122,19 @@ body{
           Marquer ce module comme complété
         </button>
         <p id="mark-done-hint" class="mark-done-hint" style="display:none;flex:1 1 100%;width:100%;box-sizing:border-box;margin:10px 0 0;padding:10px 14px;border-radius:10px;background:rgba(45,156,219,.1);color:var(--text-body,#333);font-size:.85rem;line-height:1.55;"></p>
-        <a href="diagnostic.html" class="back-to-diag-btn">
+        <a href="modules.html" class="back-to-diag-btn">
           <svg class="icon icon-sm"><use href="#i-back"/></svg>
-          Mes recommandations
+          Tous les modules
         </a>
       </div>
 
-      <div class="next-mod">
-        <div class="next-mod-icon">7</div>
+      <div class="next-mod" data-parcours="suite" data-mod="6">
+        <div class="next-mod-icon">5</div>
         <div class="next-mod-text">
-          <div class="next-mod-eyebrow">Suite recommandée</div>
-          <div class="next-mod-titre">Module 7 — Mentorat et pratique réflexive</div>
+          <div class="next-mod-eyebrow">Suite du parcours</div>
+          <div class="next-mod-titre">Module 5 — Posture professionnelle et modèle PRÉSENCE</div>
         </div>
-        <a href="module7.html" class="next-mod-btn">
+        <a href="module5.html" class="next-mod-btn">
           Continuer
           <svg class="icon icon-sm" style="margin-left:4px"><use href="#i-arrow-right"/></svg>
         </a>

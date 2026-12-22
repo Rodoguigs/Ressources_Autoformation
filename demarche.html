@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="polices/polices.css">
 <style>
 .skip-link{position:absolute;left:-999px;top:0;z-index:1000;background:var(--accent3,#533483);color:#fff;padding:10px 18px;border-radius:0 0 8px 0;font-weight:600;text-decoration:none;}
 .skip-link:focus{left:0;}
@@ -101,6 +101,7 @@ a:hover{text-decoration:underline}
 .nav-step-num[data-n="1"]{background:var(--accent1)}
 .nav-step-num[data-n="2"]{background:var(--accent3)}
 .nav-step-num[data-n="3"]{background:var(--sage)}
+.nav-step-num[data-n="4"]{background:#9a6700}
 .nav-link:hover .nav-step-num{transform:scale(1.15)}
 .nav-link.active .nav-step-num{transform:scale(1.15);box-shadow:0 0 0 2px rgba(255,255,255,.6)}
 .nav-biblio-btn{
@@ -869,8 +870,16 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 .nav-links{flex-wrap:wrap;row-gap:4px}
 .nav-link,.nav-biblio-btn,.nav-plus-btn,.nav-step{white-space:nowrap}
 .app-header{row-gap:8px}
-@media (max-width:1100px){
+@media (max-width:1500px){
   .nav-sep{display:none}
+  .app-header{gap:12px;padding-left:20px;padding-right:20px}
+  .nav-links{gap:0}
+  .nav-link{padding:6px 9px}
+}
+@media (max-width:900px){
+  .nav-links{flex:1 1 100%;order:5}
+}
+@media (max-width:1100px){
   .nav-links{gap:2px;font-size:.8rem}
   .nav-link{padding:5px 9px}
 }
@@ -899,6 +908,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 [data-theme="dark"] .next-step-card{background:var(--surface,#1a1d26);}
 @media(max-width:600px){.next-step-card{padding:16px 18px;}.next-step-desc{display:none;}}
 </style>
+<link rel="stylesheet" href="autoformation.css">
 </head>
 <body>
 <a href="#main" class="skip-link">Aller au contenu principal</a>
@@ -907,7 +917,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 <div class="aut-progress-bar"><div class="aut-progress-fill" id="aut-global-fill"></div></div>
 <div class="aut-progress-info" id="aut-progress-info" style="display:none;">
   
-  <span><strong id="aut-pct">0%</strong> · <span id="aut-count">0/8</span> modules</span>
+  <span><strong id="aut-pct">0%</strong> · <span id="aut-count">0/9</span> modules</span>
 </div>
 
 
@@ -935,6 +945,8 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <a href="fondements.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="2">2</span>Cadres de référence</span></a>
     <span class="nav-sep">→</span>
     <a href="modules.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="3">3</span>Modules</span></a>
+    <span class="nav-sep">→</span>
+    <a href="mon-suivi.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="4">4</span>Suivi et bilan</span></a>
     <div class="nav-plus-wrap" id="nav-plus-wrap">
       <button class="nav-plus-btn" onclick="toggleNavPlus()" aria-label="Plus" aria-haspopup="true" aria-expanded="false" aria-controls="nav-plus-dropdown" type="button">
         Plus <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="6 9 12 15 18 9"/></svg>
@@ -942,7 +954,6 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
       <div class="nav-plus-dropdown" id="nav-plus-dropdown">
         <a href="demarche.html" class="active">Démarche</a>
         <a href="glossaire.html">Glossaire</a>
-        <a href="mon-suivi.html">Mon suivi</a>
       </div>
     </div>
   </nav>
@@ -982,11 +993,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 
 <main id="main">
   <div class="info-block">
-    <strong>Comment utiliser cette démarche ?</strong> Vous pouvez suivre les 7 étapes dans l'ordre, en y consacrant 1 à 2 semaines chacune. Vous pouvez aussi accéder directement à une étape spécifique selon vos besoins du moment. Les modules associés (chips colorés sous chaque étape) constituent les ressources théoriques et pratiques de l'étape — vous pouvez les ouvrir directement.
-  </div>
-
-  <div class="info-block" style="border-left-color:var(--sage);">
-    <strong>Cette page et le <a href="modules.html">catalogue des modules</a>, quelle différence ?</strong> Ce sont les mêmes 9 modules — mais deux façons d'y accéder. Ici, ils sont organisés selon une progression dans le temps, avec le fil conducteur de chaque étape. Dans le <a href="modules.html">catalogue</a>, ils sont listés à plat, pour un accès direct et le suivi de votre avancement (quiz, certificat). Choisissez la démarche si vous voulez un parcours guidé sur plusieurs semaines ; le catalogue si vous savez déjà ce que vous cherchez.
+    <strong>À quoi sert cette page ?</strong> Elle répartit les <a href="modules.html">9 modules</a> sur un calendrier d'environ trois mois. Ce sont les mêmes modules, dans le même ordre que dans le catalogue. Prévoyez une à deux semaines par étape. Pas encore de point de départ ? Commencez par le <a href="diagnostic.html">dépistage</a>.
   </div>
 
   <div class="timeline">
@@ -994,7 +1001,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <div class="etape et-1">
       <div class="etape-num">1</div>
       <div class="etape-content">
-        <div class="etape-eyebrow">Semaine 1-2 · Partir de soi</div>
+        <div class="etape-eyebrow">Semaine 1-2</div>
         <h2 class="etape-title">Partir de soi</h2>
         <p class="etape-sub">Explorer son bien-être professionnel, ses vulnérabilités et son profil de résilience. C'est le point de départ : on ne peut accompagner durablement les élèves qu'en prenant d'abord soin de ses propres ressources.</p>
         <div class="etape-modules">
@@ -1008,7 +1015,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <div class="etape et-2">
       <div class="etape-num">2</div>
       <div class="etape-content">
-        <div class="etape-eyebrow">Semaine 3-4 · Comprendre</div>
+        <div class="etape-eyebrow">Semaine 3-4</div>
         <h2 class="etape-title">Comprendre</h2>
         <p class="etape-sub">Cartographier ses ressources (personnelles, professionnelles, relationnelles, institutionnelles, externes) et identifier ses besoins de formation prioritaires par une analyse stratégique.</p>
         <div class="etape-modules">
@@ -1021,7 +1028,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <div class="etape et-3">
       <div class="etape-num">3</div>
       <div class="etape-content">
-        <div class="etape-eyebrow">Semaine 5-6 · Agir sur la posture</div>
+        <div class="etape-eyebrow">Semaine 5-6</div>
         <h2 class="etape-title">Agir sur la posture</h2>
         <p class="etape-sub">Développer sa présence professionnelle et ses compétences socio-émotionnelles à partir du modèle PRÉSENCE (Fahim, 2022) et des 8 dimensions de la posture enseignante.</p>
         <div class="etape-modules">
@@ -1033,7 +1040,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <div class="etape et-4">
       <div class="etape-num">4</div>
       <div class="etape-content">
-        <div class="etape-eyebrow">Semaine 7 · Observer</div>
+        <div class="etape-eyebrow">Semaine 7</div>
         <h2 class="etape-title">Observer</h2>
         <p class="etape-sub">Analyser les dynamiques de classe et les interactions à la lumière de sa posture : repérer les boucles de rétroaction, la contagion émotionnelle et les leviers d'ajustement.</p>
         <div class="etape-modules">
@@ -1045,7 +1052,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <div class="etape et-5">
       <div class="etape-num">5</div>
       <div class="etape-content">
-        <div class="etape-eyebrow">Semaine 8-10 · Ajuster</div>
+        <div class="etape-eyebrow">Semaine 8-10</div>
         <h2 class="etape-title">Ajuster</h2>
         <p class="etape-sub">Affiner sa posture dans la durée et développer des pratiques de soutien mutuel entre pairs (mentorat informel, pratique réflexive partagée).</p>
         <div class="etape-modules">
@@ -1058,7 +1065,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <div class="etape et-6">
       <div class="etape-num">6</div>
       <div class="etape-content">
-        <div class="etape-eyebrow">Semaine 11+ · Gérer la complexité</div>
+        <div class="etape-eyebrow">Semaine 11+</div>
         <h2 class="etape-title">Gérer la complexité</h2>
         <p class="etape-sub">Intervenir face aux situations complexes : TDAH, classes difficiles, comportements perturbateurs. Comprendre les fonctions exécutives, utiliser le recadrage gradué et favoriser l'autodétermination.</p>
         <div class="etape-modules">
@@ -1070,7 +1077,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <div class="etape et-7">
       <div class="etape-num">7</div>
       <div class="etape-content">
-        <div class="etape-eyebrow">Transversal · Prendre soin de soi</div>
+        <div class="etape-eyebrow">Transversal</div>
         <h2 class="etape-title">Prendre soin de soi pour prendre soin des autres</h2>
         <p class="etape-sub">Réguler ses propres ressources pour accompagner durablement : prévenir la fatigue de compassion, cultiver la satisfaction de compassion, poser des limites bienveillantes.</p>
         <div class="etape-modules">
@@ -1082,22 +1089,14 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
   </div>
 </main>
 
-<div class="next-step-bar">
-  <a class="next-step-card" href="modules.html">
-    <div class="next-step-txt">
-      <span class="next-step-eyebrow">Suite</span>
-      <span class="next-step-title">Les modules</span>
-      <span class="next-step-desc">Vous connaissez la démarche. Passez aux modules pour la mettre en œuvre.</span>
-    </div>
-    <span class="next-step-arrow" aria-hidden="true">→</span>
-  </a>
-</div>
+<div class="next-step-bar" data-parcours="prochaine"></div>
 <footer>
   <div class="footer-links">
       <a href="index.html">Accueil</a>
       <a href="diagnostic.html">Dépistage</a>
-      <a href="modules.html">Modules</a>
       <a href="fondements.html">Cadres de référence</a>
+      <a href="modules.html">Modules</a>
+      <a href="mon-suivi.html">Suivi et bilan</a>
       <a href="bibliotheque.html">Bibliothèque</a>
       <a href="glossaire.html">Glossaire</a>
       <a href="declaration-conformite.html">Déclaration de conformité</a>

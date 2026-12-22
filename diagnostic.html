@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="polices/polices.css">
 <script>
 (function() {
   try {
@@ -90,6 +90,7 @@ a:hover{text-decoration:underline}
 .nav-step-num[data-n="1"]{background:var(--accent1)}
 .nav-step-num[data-n="2"]{background:var(--accent3)}
 .nav-step-num[data-n="3"]{background:var(--sage)}
+.nav-step-num[data-n="4"]{background:#9a6700}
 .nav-link:hover .nav-step-num{transform:scale(1.15)}
 .nav-link.active .nav-step-num{transform:scale(1.15);box-shadow:0 0 0 2px rgba(255,255,255,.6)}
 .nav-biblio-btn{
@@ -264,14 +265,14 @@ main{flex:1;max-width:1400px;margin:0 auto;padding:32px 48px;width:100%;}
 .diag-scale-btn.selected{background:var(--comp-color);border-color:var(--comp-color);color:white;transform:translateY(-1px);}
 .diag-scale-labels{display:flex;justify-content:space-between;margin-top:6px;font-size:.72rem;color:var(--text-subtle);}
 
-.comp-P{--comp-color:#e94560}
-.comp-R{--comp-color:#2d9cdb}
-.comp-E1{--comp-color:#27ae60}
-.comp-S{--comp-color:#f39c12}
-.comp-E2{--comp-color:#8e44ad}
-.comp-N{--comp-color:#16a085}
-.comp-C{--comp-color:#2980b9}
-.comp-E3{--comp-color:#0f3460}
+.comp-P{--comp-color:var(--lettre-P)}
+.comp-R{--comp-color:var(--lettre-R)}
+.comp-E1{--comp-color:var(--lettre-E1)}
+.comp-S{--comp-color:var(--lettre-S)}
+.comp-E2{--comp-color:var(--lettre-E2)}
+.comp-N{--comp-color:var(--lettre-N)}
+.comp-C{--comp-color:var(--lettre-C)}
+.comp-E3{--comp-color:var(--lettre-E3)}
 
 /* ─── Mode approfondi : dimension dépliable ─── */
 .dim-section{margin-bottom:14px}
@@ -650,8 +651,16 @@ footer .footer-meta{border-top:1px solid var(--border-soft);padding-top:16px;max
 .nav-links{flex-wrap:wrap;row-gap:4px}
 .nav-link,.nav-biblio-btn,.nav-plus-btn,.nav-step{white-space:nowrap}
 .app-header{row-gap:8px}
-@media (max-width:1100px){
+@media (max-width:1500px){
   .nav-sep{display:none}
+  .app-header{gap:12px;padding-left:20px;padding-right:20px}
+  .nav-links{gap:0}
+  .nav-link{padding:6px 9px}
+}
+@media (max-width:900px){
+  .nav-links{flex:1 1 100%;order:5}
+}
+@media (max-width:1100px){
   .nav-links{gap:2px;font-size:.8rem}
   .nav-link{padding:5px 9px}
 }
@@ -675,21 +684,11 @@ footer .footer-meta{border-top:1px solid var(--border-soft);padding-top:16px;max
 
 <style>@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style>
 
-<style id="next-step-css">
-.next-step-bar{max-width:900px;margin:10px auto 40px;padding:0 24px;}
-.next-step-card{display:flex;align-items:center;justify-content:space-between;gap:18px;
-  background:var(--surface-alt,#f5efe3);border:1px solid var(--border-soft,#e3d9c8);
-  border-radius:14px;padding:20px 26px;text-decoration:none;transition:all .15s;}
-.next-step-card:hover{border-color:var(--gold,#c8962a);transform:translateY(-1px);box-shadow:0 6px 20px rgba(22,33,62,.08);}
-.next-step-txt{display:flex;flex-direction:column;gap:3px;min-width:0;}
-.next-step-eyebrow{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-subtle,#5a5248);}
-.next-step-title{font-size:1.12rem;font-weight:700;color:var(--text-strong,#1a1a2e);}
-.next-step-desc{font-size:.86rem;color:var(--text-muted,#555);line-height:1.4;}
-.next-step-arrow{flex-shrink:0;width:44px;height:44px;border-radius:50%;background:var(--deep,#16213e);
-  color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.3rem;}
-.next-step-card:hover .next-step-arrow{background:var(--gold,#c8962a);}
-[data-theme="dark"] .next-step-card{background:var(--surface,#1a1d26);}
-@media(max-width:600px){.next-step-card{padding:16px 18px;}.next-step-desc{display:none;}}
+<style>
+.diag-saved{margin:22px 0 0;font-size:.85rem;color:var(--text-muted)}
+a.diag-btn{color:#fff;text-decoration:none}
+a.diag-btn-secondary{color:var(--accent3)}
+[data-theme="dark"] .diag-btn-secondary{color:var(--text-strong);border-color:var(--text-muted)}
 
 /* ═══ Infobulles : bascule sous le mot si le bandeau supérieur gêne ═══ */
 .gloss-term .gloss-tip,.gloss-tip .gloss-tip-box{transform:translateX(calc(-50% + var(--tip-shift,0px)));}
@@ -699,6 +698,7 @@ footer .footer-meta{border-top:1px solid var(--border-soft);padding-top:16px;max
 [data-theme="dark"] .gloss-term.tip-below .gloss-tip::after{border-top-color:transparent;border-bottom-color:#2a2d36;}
 .gloss-tip.tip-below .gloss-tip-box::after{top:auto;bottom:100%;border-top-color:transparent;border-bottom-color:var(--text-strong);}
 </style>
+<link rel="stylesheet" href="autoformation.css">
 </head>
 <body>
 <a href="#main" class="skip-link">Aller au contenu principal</a>
@@ -707,7 +707,7 @@ footer .footer-meta{border-top:1px solid var(--border-soft);padding-top:16px;max
 <div class="aut-progress-bar"><div class="aut-progress-fill" id="aut-global-fill"></div></div>
 <div class="aut-progress-info" id="aut-progress-info" style="display:none;">
   
-  <span><strong id="aut-pct">0%</strong> · <span id="aut-count">0/8</span> modules</span>
+  <span><strong id="aut-pct">0%</strong> · <span id="aut-count">0/9</span> modules</span>
 </div>
 
 
@@ -740,6 +740,8 @@ footer .footer-meta{border-top:1px solid var(--border-soft);padding-top:16px;max
     <a href="fondements.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="2">2</span>Cadres de référence</span></a>
     <span class="nav-sep">→</span>
     <a href="modules.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="3">3</span>Modules</span></a>
+    <span class="nav-sep">→</span>
+    <a href="mon-suivi.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="4">4</span>Suivi et bilan</span></a>
     <div class="nav-plus-wrap" id="nav-plus-wrap">
       <button class="nav-plus-btn" onclick="toggleNavPlus()" aria-label="Plus" aria-haspopup="true" aria-expanded="false" aria-controls="nav-plus-dropdown" type="button">
         Plus <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="6 9 12 15 18 9"/></svg>
@@ -747,7 +749,6 @@ footer .footer-meta{border-top:1px solid var(--border-soft);padding-top:16px;max
       <div class="nav-plus-dropdown" id="nav-plus-dropdown">
         <a href="demarche.html">Démarche</a>
         <a href="glossaire.html">Glossaire</a>
-        <a href="mon-suivi.html">Mon suivi</a>
       </div>
     </div>
   </nav>
@@ -840,7 +841,7 @@ footer .footer-meta{border-top:1px solid var(--border-soft);padding-top:16px;max
     <p style="margin-top:10px;font-size:.85rem;color:var(--text-muted)">À faire après avoir travaillé plusieurs modules, pour mesurer votre évolution.</p>
   </div>
 
-  <section class="diag-result-block hidden" id="diag-result-block">
+  <section class="diag-result-block hidden" id="diag-result-block" style="scroll-margin-top:90px">
     <h2>Votre profil</h2>
     <p class="diag-result-summary" id="diag-result-summary"></p>
     <div id="diag-profil-container"></div>
@@ -879,30 +880,23 @@ footer .footer-meta{border-top:1px solid var(--border-soft);padding-top:16px;max
       <div class="metacog-meta"><span id="metacog-saved">Sauvegarde automatique locale</span></div>
     </div>
 
+    <p class="diag-saved" role="status">Profil enregistré automatiquement dans ce navigateur.</p>
     <div class="diag-actions">
-      <button class="diag-btn" onclick="saveAndContinue()"><svg class="icon icon-sm"><use href="#i-save"/></svg> Enregistrer mon profil</button>
+      <a class="diag-btn" href="fondements.html">Continuer : les cadres de référence →</a>
+      <a class="diag-btn diag-btn-secondary" id="diag-premier-module" href="modules.html">Aller directement aux modules</a>
       <button class="diag-btn diag-btn-secondary" onclick="resetCurrentTemps()"><svg class="icon icon-sm"><use href="#i-refresh"/></svg> Recommencer</button>
     </div>
   </section>
 
 </main>
 
-<div class="next-step-bar">
-  <a class="next-step-card" href="fondements.html">
-    <div class="next-step-txt">
-      <span class="next-step-eyebrow">Étape 2 sur 3</span>
-      <span class="next-step-title">Cadres de référence</span>
-      <span class="next-step-desc">Vous avez identifié vos priorités. Découvrez maintenant les modèles théoriques qui les éclairent.</span>
-    </div>
-    <span class="next-step-arrow" aria-hidden="true">→</span>
-  </a>
-</div>
 <footer>
   <div class="footer-links">
       <a href="index.html">Accueil</a>
       <a href="diagnostic.html">Dépistage</a>
-      <a href="modules.html">Modules</a>
       <a href="fondements.html">Cadres de référence</a>
+      <a href="modules.html">Modules</a>
+      <a href="mon-suivi.html">Suivi et bilan</a>
       <a href="bibliotheque.html">Bibliothèque</a>
       <a href="glossaire.html">Glossaire</a>
       <a href="declaration-conformite.html">Déclaration de conformité</a>
@@ -937,35 +931,35 @@ function dimSubHtml(dim){
    ═══════════════════════════════════════════════════════════════ */
 
 var COMPOSANTES = [
-  { key:'P', lettre:'P', label:'Prédisposition', color:'#e94560', sous:'Croyances, valeurs, posture réflexive',
+  { key:'P', lettre:'P', label:'Prédisposition', color:'#b5391f', sous:'Croyances, valeurs, posture réflexive',
     def:'Profil biologique et psychologique de départ (génétique, croyances, valeurs) — un point de départ, pas un destin figé.', anchor:'presence-P',
     rapide: "À quel point estimez-vous que vos croyances et valeurs professionnelles sont stables et alignées avec votre pratique actuelle ?",
     labels: ['Très fragile','Très solide'], mods:[1,5] },
-  { key:'R', lettre:'R', label:'Réseaux neuronaux', color:'#2d9cdb', sous:'Connectivité cérébrale, accordage neural',
+  { key:'R', lettre:'R', label:'Réseaux neuronaux', color:'#1b6698', sous:'Connectivité cérébrale, accordage neural',
     def:'Les connexions entre neurones se renforcent par la répétition et la pratique — la base biologique de tout apprentissage.', anchor:'presence-R',
     rapide: "À quel point votre cerveau d'enseignant est-il accordé à celui de vos élèves (lecture des signaux non verbaux, ajustements en temps réel) ?",
     labels: ['Peu accordé·e','Très accordé·e'], mods:[5,4] },
-  { key:'E1', lettre:'É', label:'Élagage', color:'#27ae60', sous:'Développement des compétences clés',
+  { key:'E1', lettre:'É', label:'Élagage', color:'#3a7536', sous:'Développement des compétences clés',
     def:"Élagage synaptique de l'enfance (2-6 ans) : le cerveau élimine les connexions peu stimulées et renforce les plus actives — fenêtre de plasticité maximale.", anchor:'presence-E1',
     rapide: "Vous sentez-vous compétent·e dans les six ingrédients de la gestion de classe (climat, attentes, comportements, engagement, apprentissage, soutien) ?",
     labels: ['En difficulté',"Très à l'aise"], mods:[3,8] },
-  { key:'S', lettre:'S', label:'Synchronisation', color:'#f39c12', sous:'Régulation émotionnelle, sécurité affective',
+  { key:'S', lettre:'S', label:'Synchronisation', color:'#946000', sous:'Régulation émotionnelle, sécurité affective',
     def:"Les cerveaux se synchronisent en interaction : le calme de l'enseignant·e se propage neurobiologiquement à la classe.", anchor:'presence-S',
     rapide: "Parvenez-vous à rester calme et stable émotionnellement face aux situations difficiles en classe ?",
     labels: ['Très réactif·ve','Très régulé·e'], mods:[4,1,9] },
-  { key:'E2', lettre:'E', label:'Élagage adolescent', color:'#8e44ad', sous:'Maturation cortex préfrontal, autodétermination',
+  { key:'E2', lettre:'E', label:'Élagage adolescent', color:'#6f3a9c', sous:'Maturation cortex préfrontal, autodétermination',
     def:"Second élagage synaptique à l'adolescence, surtout dans le cortex préfrontal — explique l'impulsivité et l'instabilité émotionnelle des ados.", anchor:'presence-E2',
     rapide: "À quel point vous sentez-vous outillé·e pour accompagner les comportements typiques des adolescents ?",
     labels: ['Démuni·e','Bien outillé·e'], mods:[8] },
-  { key:'N', lettre:'N', label:'Neuroplasticité', color:'#16a085', sous:'Capacité de changement, apprentissage continu',
+  { key:'N', lettre:'N', label:'Neuroplasticité', color:'#0e7270', sous:'Capacité de changement, apprentissage continu',
     def:"Le cerveau se modifie et se réorganise tout au long de la vie en réponse à l'expérience — il n'est jamais trop tard pour changer.", anchor:'presence-N',
     rapide: "Êtes-vous engagé·e dans une démarche d'apprentissage continu (lectures, formations, expérimentations) ?",
     labels: ['Très peu','Très investi·e'], mods:[3,6] },
-  { key:'C', lettre:'C', label:'Conscience', color:'#2980b9', sous:'Métacognition, réflexivité',
+  { key:'C', lettre:'C', label:'Conscience', color:'#a32d78', sous:'Métacognition, réflexivité',
     def:'Conscience de ses émotions, de ses automatismes et de son état interne — améliore la régulation et la prise de décision.', anchor:'presence-C',
     rapide: "Prenez-vous régulièrement du recul sur votre pratique (journal, supervision, analyse de situations) ?",
     labels: ['Jamais','Très régulièrement'], mods:[7,6] },
-  { key:'E3', lettre:'E', label:'Libre arbitre', color:'#0f3460', sous:"Autodétermination, sentiment d'agentivité",
+  { key:'E3', lettre:'E', label:'Libre arbitre', color:'#33406b', sous:"Autodétermination, sentiment d'agentivité",
     def:"Percevoir qu'on a du pouvoir sur ses choix active la motivation intrinsèque — le cerveau investit davantage ce qu'il a choisi.", anchor:'presence-EL',
     rapide: "Vous sentez-vous acteur/actrice de votre vie professionnelle, capable d'influer sur vos conditions d'exercice ?",
     labels: ['Subi·e','Acteur·rice'], mods:[6,8] }
@@ -973,10 +967,10 @@ var COMPOSANTES = [
 
 var MODULES_META = {
   1: {titre:'Bien-être professionnel', color:'#e94560', fichier:'module1.html'},
-  2: {titre:'Prévention du burnout', color:'#c0392b', fichier:'module2.html'},
+  2: {titre:'Prévention du burnout', color:'#c2570c', fichier:'module2.html'},
   3: {titre:'Besoins de formation', color:'#0f3460', fichier:'module3.html'},
   4: {titre:'Vulnérabilité au stress', color:'#b8860b', fichier:'module4.html'},
-  5: {titre:'Posture professionnelle et modèle PRÉSENCE', color:'#533483', fichier:'module5.html'},
+  5: {titre:'Posture professionnelle et modèle PRÉSENCE', color:'#b5307f', fichier:'module5.html'},
   6: {titre:'Cartographie des ressources', color:'#138d75', fichier:'module6.html'},
   7: {titre:'Mentorat entre pairs', color:'#2980b9', fichier:'module7.html'},
   8: {titre:'TDAH, classes difficiles et autodétermination', color:'#8e44ad', fichier:'module8.html'},
@@ -1294,7 +1288,7 @@ function renderContent(){
   renderTempsContent('t1');
   if (isTempsComplete('t1')) {
     document.getElementById('temps-2-block').style.display = '';
-    if (countTempsResponses('t2') > 0) {
+    if (currentTemps === 2 || countTempsResponses('t2') > 0) {
       renderTempsContent('t2');
       document.getElementById('launch-t2-wrapper').style.display = 'none';
     } else {
@@ -1314,6 +1308,9 @@ function renderTempsContent(temps){
     container.innerHTML = renderRapide(temps);
   } else {
     container.innerHTML = renderApprofondi(temps);
+    // Ouvrir la première dimension à compléter
+    var aOuvrir = Array.from(container.querySelectorAll('.dim-card')).find(function(c){ return Array.from(c.querySelectorAll('.diag-scale')).some(function(s){ return !s.querySelector('.selected'); }); });
+    if (aOuvrir) aOuvrir.classList.add('open');
   }
 
   if (responses._t1_completed_at) document.getElementById('t1-date').textContent = formatDate(responses._t1_completed_at);
@@ -1344,7 +1341,7 @@ function renderRapideQuestion(comp, temps, currentVal){
   var html = '<div class="diag-question-block"><p class="diag-question">' + comp.rapide + '</p><div class="diag-scale" role="radiogroup">';
   for (var i = 1; i <= 5; i++) {
     var sel = (currentVal === i) ? ' selected' : '';
-    html += '<button class="diag-scale-btn' + sel + '" data-temps="' + temps + '" data-key="' + comp.key + '" data-val="' + i + '" onclick="setRapideResponse(this)">' + i + '</button>';
+    html += '<button type="button" role="radio" aria-checked="' + !!sel + '" class="diag-scale-btn' + sel + '" data-temps="' + temps + '" data-key="' + comp.key + '" data-val="' + i + '" onclick="setRapideResponse(this)">' + i + '</button>';
   }
   html += '</div><div class="diag-scale-labels"><span>' + comp.labels[0] + '</span><span>' + comp.labels[1] + '</span></div></div>';
   return html;
@@ -1385,7 +1382,7 @@ function renderApprofondi(temps){
           + '<div class="diag-scale" role="radiogroup">';
         for (var i = 1; i <= 5; i++) {
           var sel = (val === i) ? ' selected' : '';
-          html += '<button class="diag-scale-btn' + sel + '" style="--comp-color:' + dim.color + '" data-temps="' + temps + '" data-section="' + section + '" data-dim="' + dimKey + '" data-idx="' + idx + '" data-val="' + i + '" onclick="setApprofondiResponse(this)">' + i + '</button>';
+          html += '<button type="button" role="radio" aria-checked="' + !!sel + '" class="diag-scale-btn' + sel + '" style="--comp-color:' + dim.color + '" data-temps="' + temps + '" data-section="' + section + '" data-dim="' + dimKey + '" data-idx="' + idx + '" data-val="' + i + '" onclick="setApprofondiResponse(this)">' + i + '</button>';
         }
         html += '</div><div class="diag-scale-labels"><span>' + dim.ancres[0] + '</span><span>' + dim.ancres[dim.ancres.length - 1] + '</span></div></div>';
       });
@@ -1409,6 +1406,7 @@ function setRapideResponse(btn){
 
   document.querySelectorAll('.diag-scale-btn[data-temps="' + temps + '"][data-key="' + key + '"]').forEach(function(b){
     b.classList.toggle('selected', parseInt(b.dataset.val) === val);
+    b.setAttribute('aria-checked', parseInt(b.dataset.val) === val);
   });
 
   // Score affiché
@@ -1444,6 +1442,7 @@ function setApprofondiResponse(btn){
 
   document.querySelectorAll('.diag-scale-btn[data-temps="' + temps + '"][data-section="' + section + '"][data-dim="' + dimKey + '"][data-idx="' + idx + '"]').forEach(function(b){
     b.classList.toggle('selected', parseInt(b.dataset.val) === val);
+    b.setAttribute('aria-checked', parseInt(b.dataset.val) === val);
   });
 
   refreshDimCard(temps, section, dimKey);
@@ -1658,16 +1657,15 @@ function showResultRapide(hasT1, hasT2, showCompare){
   }
   document.getElementById('diag-result-summary').innerHTML = summary;
 
-  // Profil type (version rapide basée sur le score global PRÉSENCE)
+  // Le profil « personnel / professionnel » demande la version approfondie : la version rapide ne mesure pas ces deux scores
   var profilContainerR = document.getElementById('diag-profil-container');
   if (profilContainerR) {
-    // En mode rapide, on estime perso/pro à partir du score global
-    profilContainerR.innerHTML = buildProfilHtml(pctT1, pctT1);
+    profilContainerR.innerHTML = '<p class="diag-profil-intro">Pour distinguer vos ressources personnelles et professionnelles, faites la version approfondie (~20 min).</p>';
   }
 
   document.getElementById('result-radars').innerHTML = '<div class="radars-grid"><div class="radar-card"><h3>Profil PRÉSENCE</h3>' + buildRadarSVG('rapide', COMPOSANTES, scoresT1, hasT2 ? scoresT2 : null) + '</div></div>';
 
-  document.getElementById('diag-recos').innerHTML = buildRecosHtml(sortedMods.slice(0, 3));
+  enregistrerProfil(weakest, sortedMods.slice(0, 3));
 }
 
 
@@ -1677,44 +1675,36 @@ var PROFILS_TYPES = {
     badge: 'Ressources personnelles fragiles · Ressources professionnelles solides',
     situation: "Compétent·e dans la pratique, mais à bout. Le professionnel tient à force de volonté, parfois au détriment de la personne.",
     priorite: "Reconstruire les ressources personnelles (bien-être, régulation émotionnelle, identité). Le risque ici est le décrochage progressif malgré la compétence professionnelle visible.",
-    etapes: "Modules 1 et 4 en priorité — construire des routines de récupération avant de toucher aux pratiques.",
-    attention: "Ne pas confondre la résistance professionnelle apparente avec un bien-être réel. C'est le profil le plus à risque de burnout tardif.",
-    modules: [1, 4]
+    etapes: "Construire des routines de récupération avant de toucher aux pratiques.",
+    attention: "Ne pas confondre la résistance professionnelle apparente avec un bien-être réel. C'est le profil le plus à risque de burnout tardif."
   },
   'perso-forte-pro-faible': {
     badge: 'Ressources personnelles solides · Ressources professionnelles à développer',
     situation: "Personne enseignante bien dans sa peau, mais pratiques pédagogiques à développer — typique des enseignant·es débutant·es ou en reconversion.",
     priorite: "Cibler les compétences professionnelles spécifiques identifiées (gestion de classe, différenciation, attentes). Les ressources personnelles constituent un appui solide pour cette progression.",
-    etapes: "Modules 2, 3 et 6 — s'appuyer sur les forces personnelles comme carburant du développement professionnel.",
-    attention: "Le sentiment d'efficacité personnelle (SEP) est probablement votre meilleur levier : capitalisez dessus.",
-    modules: [2, 3, 6]
+    etapes: "S'appuyer sur les forces personnelles comme carburant du développement professionnel.",
+    attention: "Le sentiment d'efficacité personnelle (SEP) est probablement votre meilleur levier : capitalisez dessus."
   },
   'perso-forte-pro-forte': {
     badge: 'Ressources personnelles et professionnelles solides',
     situation: "Profil de résilience élevée. Les deux types de ressources sont solides — c'est le socle d'un développement professionnel continu.",
     priorite: "Maintenir l'équilibre, approfondir les dimensions les plus faibles (même à 70%), et engager la dimension collective. C'est le bon moment pour devenir une ressource pour les collègues.",
-    etapes: "Modules 7 et 8 — cycle d'amélioration permanente plutôt que réponse à une crise.",
-    attention: "Ce profil peut masquer une tendance au perfectionnisme ou une difficulté à demander de l'aide. Restez attentif·ve aux signaux faibles.",
-    modules: [7, 8]
+    etapes: "Privilégier un cycle d'amélioration permanente plutôt que réponse à une crise.",
+    attention: "Ce profil peut masquer une tendance au perfectionnisme ou une difficulté à demander de l'aide. Restez attentif·ve aux signaux faibles."
   },
   'equilibre-fragile': {
     badge: 'Ressources à consolider sur les deux plans',
     situation: "Les ressources personnelles et professionnelles sont toutes deux à renforcer. C'est une étape normale, surtout en début de parcours ou après une période difficile.",
     priorite: "Commencer par stabiliser le socle personnel (bien-être, régulation) avant d'élargir vers les compétences professionnelles.",
-    etapes: "Suivre le parcours dans l'ordre : Module 1, puis 4, puis 2.",
-    attention: "Avancez par petits pas. L'objectif n'est pas de tout régler d'un coup mais de retrouver progressivement des marges de manœuvre.",
-    modules: [1, 4, 2]
+    etapes: "Avancer dans l'ordre, un module à la fois, en commençant par le bien-être professionnel.",
+    attention: "Avancez par petits pas. L'objectif n'est pas de tout régler d'un coup mais de retrouver progressivement des marges de manœuvre."
   }
 };
 
-function getModuleUrlDiag(num){
-  return 'module' + num + '.html';
-}
-
+var SEUIL_PROFIL = 65;
 function determinerProfil(pctPerso, pctPro){
-  var SEUIL = 65;
-  var persoForte = pctPerso >= SEUIL;
-  var proForte = pctPro >= SEUIL;
+  var persoForte = pctPerso >= SEUIL_PROFIL;
+  var proForte = pctPro >= SEUIL_PROFIL;
   if (!persoForte && proForte) return 'perso-faible-pro-forte';
   if (persoForte && !proForte) return 'perso-forte-pro-faible';
   if (persoForte && proForte) return 'perso-forte-pro-forte';
@@ -1726,10 +1716,6 @@ function buildProfilHtml(pctPerso, pctPro){
   var p = PROFILS_TYPES[profilKey];
   if (!p) return '';
 
-  var modLinks = p.modules.map(function(num){
-    return '<a href="' + getModuleUrlDiag(num) + '" style="display:inline-block;margin:4px 6px 0 0;padding:6px 14px;background:var(--accent3);color:white;border-radius:8px;text-decoration:none;font-size:.82rem;font-weight:600;">Module ' + num + ' →</a>';
-  }).join('');
-
   return '<div class="diag-profil-section">'
     + '<h3>Votre profil de résilience</h3>'
     + '<p class="diag-profil-intro">Établi à partir de vos scores : ressources personnelles ' + pctPerso + '%, ressources professionnelles ' + pctPro + '%.</p>'
@@ -1737,7 +1723,7 @@ function buildProfilHtml(pctPerso, pctPro){
     + '<div class="diag-profil-badge">' + p.badge + '</div>'
     + '<div class="diag-profil-row"><div class="diag-profil-row-label">Situation</div><div class="diag-profil-row-content">' + p.situation + '</div></div>'
     + '<div class="diag-profil-row priorite"><div class="diag-profil-row-label">Priorité</div><div class="diag-profil-row-content">' + p.priorite + '</div></div>'
-    + '<div class="diag-profil-row"><div class="diag-profil-row-label">Parcours</div><div class="diag-profil-row-content">' + p.etapes + '<br>' + modLinks + '</div></div>'
+    + '<div class="diag-profil-row"><div class="diag-profil-row-label">Parcours</div><div class="diag-profil-row-content">' + p.etapes + ' Vos modules prioritaires sont listés plus bas.'+ '</div></div>'
     + '<div class="diag-profil-row attention"><div class="diag-profil-row-label">Vigilance</div><div class="diag-profil-row-content">' + p.attention + '</div></div>'
     + '<div class="diag-profil-row"><div class="diag-profil-row-label">Ressources</div><div class="diag-profil-row-content">Pour approfondir : <a href="fondements.html" style="color:var(--accent3);font-weight:600;">les fondements scientifiques</a>, <a href="bibliotheque.html" style="color:var(--accent3);font-weight:600;">la bibliothèque de ressources</a> (fiches, livres, rapports), et <a href="demarche.html" style="color:var(--accent3);font-weight:600;">la démarche en 7 étapes</a> pour structurer votre progression.</div></div>'
     + '</div></div>';
@@ -1812,7 +1798,10 @@ function showResultApprofondi(hasT1, hasT2, showCompare){
     + '<div class="radar-card"><h3>Ressources professionnelles (Gaudreau)</h3>' + buildRadarSVG('pro', dimsPro, scoresT1Pro, hasT2 ? scoresT2Pro : null) + '</div>'
   + '</div>';
 
-  document.getElementById('diag-recos').innerHTML = buildRecosHtml(sortedMods.slice(0, 3));
+  // Ressources personnelles fragiles : le Module 1 (bien-être) passe en tête, comme l'indique le profil
+  var recos = sortedMods;
+  if (pctPersoOnly < SEUIL_PROFIL) recos = ['1'].concat(sortedMods.filter(function(m){ return m !== '1'; }));
+  enregistrerProfil(weakest, recos.slice(0, 3));
 
   // ─── Ressources ciblées par dimension (seuils 2 niveaux) ───
   var ciblees = computeRessourcesCiblees(scoresT1Perso, scoresT1Pro);
@@ -1983,29 +1972,23 @@ function renderRessourceCard(entry, level){
     + '</a>';
 }
 
-function saveAndContinue(){
-  saveState();
-  // Mettre à jour aut_diagnostic_v1 pour rétrocompat avec mon-suivi et index
-  var weakest = [];
-  var sortedMods = [];
-  if (currentMode === 'rapide') {
-    var scores = {};
-    COMPOSANTES.forEach(function(c){ scores[c.key] = responses.t1.rapide[c.key] || null; });
-    var ranked = COMPOSANTES.slice().sort(function(a,b){ return (scores[a.key]||5) - (scores[b.key]||5); });
-    weakest = ranked.slice(0, 3).map(function(c){return c.key;});
-    var modCount = {};
-    ranked.slice(0,3).forEach(function(c){ c.mods.forEach(function(m){ modCount[m] = (modCount[m]||0) + 1; }); });
-    sortedMods = Object.keys(modCount).sort(function(a,b){ return modCount[b] - modCount[a]; }).slice(0, 3);
+/* Affiche les modules prioritaires et les transmet au reste du parcours (accueil, modules, suivi) */
+function enregistrerProfil(weakest, mods){
+  document.getElementById('diag-recos').innerHTML = buildRecosHtml(mods);
+  var premier = document.getElementById('diag-premier-module');
+  if (premier && mods.length) {
+    premier.href = MODULES_META[mods[0]].fichier;
+    premier.textContent = 'Aller directement au Module ' + mods[0];
   }
+  saveState();
   try {
     localStorage.setItem('aut_diagnostic_v1', JSON.stringify({
       mode: currentMode,
-      weakest: weakest,
-      recommendedModules: sortedMods,
+      weakest: weakest.map(function(d){ return d.key; }),
+      recommendedModules: mods,
       completedAt: responses._t1_completed_at || new Date().toISOString()
     }));
   } catch(e){}
-  alert('Profil enregistré. Vous pouvez maintenant ouvrir un des modules recommandés.');
 }
 
 function resetCurrentTemps(){
@@ -2086,9 +2069,28 @@ window.addEventListener('DOMContentLoaded', function(){
   // Le verrou HEP s'applique en dernier pour neutraliser les deux lignes ci-dessus
   applyHepLock();
   document.getElementById('diag-total').textContent = totalQuestions();
+  if (countTempsResponses('t2') > 0) currentTemps = 2; // reprise d'un Temps 2 déjà commencé
   renderContent();
   updateProgress();
+  ouvrirSelonAncre();
+  window.addEventListener('hashchange', ouvrirSelonAncre);
 });
+
+/* Liens directs : #resultat affiche le profil, #temps2 lance ou reprend le second dépistage */
+function ouvrirSelonAncre(){
+  if (location.hash !== '#resultat' && location.hash !== '#temps2') return;
+  if (!isTempsComplete('t1') && !isHepMode()) {
+    var mode = currentMode;
+    currentMode = mode === 'rapide' ? 'approfondi' : 'rapide';
+    var autre = isTempsComplete('t1');
+    currentMode = mode;
+    if (autre) switchMode(mode === 'rapide' ? 'approfondi' : 'rapide');
+  }
+  if (!isTempsComplete('t1')) return;
+  if (location.hash === '#resultat') { showResult(); return; }
+  if (currentTemps === 1) launchTemps2();
+  else document.getElementById('temps-2-block').scrollIntoView({block:'start'});
+}
 </script>
 
 <script>

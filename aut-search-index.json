@@ -5,20 +5,19 @@
     "desc": "Page d'accueil de la plateforme",
     "keywords": [
       "Pourquoi développer sa résilience professionnelle ?",
-      "Mode de parcours",
       "La résilience professionnelle enseignante, pas à pas",
-      "Trois portes d'entrée selon votre besoin",
-      "Je suis la démarche en 7 étapes",
       "Ressources et approfondissements",
       "Facteurs de risque identifiés",
-      "Je commence par le dépistage",
-      "Mode HEP-VS activé ✓",
       "Un contexte préoccupant",
       "La réponse : renforcer les ressources professionnelles ET personnelles",
-      "Activer le mode HEP-VS",
-      "J'accède directement aux 8 modules",
       "Origine du projet — CAS neurosciences de l'éducation, Université de Fribourg",
-      "Collaboration Dre Cherine Fahim · Endoxa Neuroscience"
+      "Collaboration Dre Cherine Fahim · Endoxa Neuroscience",
+      "Un parcours en quatre volets",
+      "Par où commencer",
+      "Me situer · Comprendre · Me former · Faire le point",
+      "Exporter ou restaurer ma progression (sauvegarde)",
+      "Certificat · attestation",
+      "Mode HEP-VS"
     ]
   },
   {
@@ -26,36 +25,36 @@
     "label": "Démarche",
     "desc": "Démarche en 7 étapes",
     "keywords": [
-      "Mode de parcours",
       "La démarche en 7 étapes",
-      "Évaluer son bien-être professionnel &amp; sa vulnérabilité au stress",
-      "S'auto-évaluer — ressources professionnelles et personnelles",
-      "Formaliser un plan d'action",
-      "Développer l'autodétermination des élèves",
-      "Mettre en œuvre, évaluer &amp; ajuster dans la durée",
-      "Prendre soin de soi pour prendre soin des autres",
-      "Analyser et prioriser — modèle PRÉSENCE",
-      "Activer le mode HEP-VS",
-      "Mode HEP-VS activé ✓"
+      "Calendrier semaine par semaine",
+      "Partir de soi",
+      "Comprendre",
+      "Agir sur la posture",
+      "Observer",
+      "Ajuster",
+      "Gérer la complexité",
+      "Prendre soin de soi pour prendre soin des autres"
     ]
   },
   {
     "page": "modules.html",
-    "label": "Catalogue",
+    "label": "Modules",
     "desc": "Catalogue des 9 modules",
     "keywords": [
       "Mentorat et pratique réflexive entre pairs",
       "Prendre soin de soi · Fatigue de compassion",
       "Cartographie personnelle des ressources",
       "Bien-être professionnel enseignant",
-      "Mode de parcours",
-      "Stratégies pédagogiques &amp; autodétermination",
       "Profil des besoins de formation",
       "Prévention de l'épuisement professionnel",
-      "Les 8 modules de la plateforme",
-      "Activer le mode HEP-VS",
-      "Mode HEP-VS activé ✓",
-      "Vulnérabilité individuelle au stress"
+      "Vulnérabilité individuelle au stress",
+      "Les 9 modules de la plateforme",
+      "Posture professionnelle et modèle PRÉSENCE",
+      "TDAH, classes difficiles et autodétermination",
+      "Mode de parcours — complet ou sélectif",
+      "Ordre conseillé des modules",
+      "Temps à prévoir",
+      "Comment fonctionnent les modules"
     ]
   },
   {
@@ -67,40 +66,39 @@
       "Dépistage — autoévaluation guidée",
       "Profil PRÉSENCE",
       "Version approfondie — pour un bilan fin",
-      "Mode de parcours",
       "Version rapide — pour s'orienter",
       "Votre profil",
-      "Mode HEP-VS activé ✓",
       "Ressources personnelles (Ben Alya)",
       "Modules recommandés en priorité",
       "Ressources professionnelles (Gaudreau)",
-      "Activer le mode HEP-VS",
-      "Mon profil après le parcours"
+      "Mon profil après le parcours",
+      "Temps 2 — mesurer mon évolution",
+      "Ressources ciblées pour votre profil",
+      "Retour réflexif sur mes résultats",
+      "Diagnostic",
+      "Autoévaluation"
     ]
   },
   {
     "page": "fondements.html",
-    "label": "Fondements",
-    "desc": "Fondements scientifiques en 8 parties",
+    "label": "Cadres de référence",
+    "desc": "Modèles théoriques en 8 parties, dont PRÉSENCE",
     "keywords": [
       "Le modèle PRÉSENCE en pratique — applications pédagogiques",
-      "Fondements PRÉSENCE — Cadres théoriques et modèles de référence",
       "Le modèle PRÉSENCE — fil conducteur de la démarche",
-      "6.3 — La pyramide de prévention à quatre niveaux",
+      "7.3 — La pyramide de prévention à quatre niveaux",
       "Quatre niveaux d'intervention",
       "Conception systémique des ressources enseignantes",
-      "6.2 — Le modèle écosystémique des compétences socio-émotionnelles",
-      "Activer le mode HEP-VS",
+      "7.2 — Le modèle écosystémique des compétences socio-émotionnelles",
       "Moi · Toi · Nous",
-      "Bourassa, Menot-Martin &amp; Philion — Le Profil Apprenant",
+      "Bourassa, Menot-Martin & Philion — Le Profil Apprenant",
       "P · E · R · M · A",
       "Résilience professionnelle — au-delà de la résistance",
       "Les trois pôles du Profil Apprenant",
-      "Mode de parcours",
       "Trois définitions complémentaires de la résilience professionnelle",
       "Application en contexte scolaire",
       "Connaître les composantes de la bienveillance pour bien les modeler auprès des élèves",
-      "6.1 — Les cinq déterminants du bien-être : le modèle PERMA",
+      "7.1 — Les cinq déterminants du bien-être : le modèle PERMA",
       "Les 6 composantes de la gestion de classe — Correspondance avec les dimensions",
       "Une banque d'outils opérationnels",
       "Stress chronique — trois étapes physiologiques",
@@ -117,19 +115,34 @@
       "Doré-Côté (2006) — relation enseignant-élève",
       "Potvin et al. (2007) — décrochage scolaire",
       "Références du modèle PRÉSENCE",
-      "Bibliographie PRÉSENCE — neurosciences"
+      "Bibliographie PRÉSENCE — neurosciences",
+      "Cadres de référence — Modèles théoriques mobilisés dans la démarche",
+      "Fondements scientifiques",
+      "Ce que disent les recherches récentes",
+      "Apports récents des neurosciences de l'éducation",
+      "Neuromythes styles d'apprentissage neurones miroirs",
+      "Par où commencer la lecture",
+      "Prédisposition génétique et épigénétique",
+      "Réseaux de neurones",
+      "Élagage synaptique (enfance)",
+      "Synchronisation cérébrale",
+      "Élagage synaptique (adolescence)",
+      "Neuroplasticité",
+      "Conscience",
+      "Et le libre arbitre",
+      "Deux grandes phases d'élagage synaptique",
+      "Le chef d'orchestre du cerveau : les fonctions exécutives",
+      "Surfer sur la vague des difficultés — Fahim (2025)",
+      "C.E.F.E.R. — Beaumont"
     ]
   },
   {
     "page": "bibliotheque.html",
     "label": "Bibliothèque",
-    "desc": "Trousse pédagogique 7 dossiers",
+    "desc": "Trousse pédagogique en 10 dossiers",
     "keywords": [
       "Ma trousse pédagogique",
-      "Mode de parcours",
       "Bibliothèque de ressources",
-      "Activer le mode HEP-VS",
-      "Mode HEP-VS activé ✓",
       "Surfe ton stress — CESH",
       "Mon Fantastique Cerveau — CESH",
       "TéCOOL® — régulation émotionnelle",
@@ -145,14 +158,11 @@
     "label": "Glossaire",
     "desc": "Glossaire, FAQ, bibliographie",
     "keywords": [
-      "Glossaire des termes neuroéducatifs",
+      "Glossaire des neurosciences de l'éducation",
       "FAQ — Questions fréquentes",
-      "Mode de parcours",
-      "Activer le mode HEP-VS",
       "Bibliographie",
       "Glossaire · FAQ · Bibliographie",
       "Sigles et acronymes utilisés dans la démarche",
-      "Mode HEP-VS activé ✓",
       "Amygdale",
       "Hippocampe",
       "Insula",
@@ -166,20 +176,26 @@
       "Pennebaker — Écriture expressive",
       "Damasio — L'Erreur de Descartes",
       "Doré-Côté — style de communication enseignant",
-      "Potvin — prévention décrochage scolaire"
+      "Potvin — prévention décrochage scolaire",
+      "PRÉSENCE — les 8 composantes",
+      "Bibliographie complète"
     ]
   },
   {
     "page": "mon-suivi.html",
-    "label": "Mon suivi",
-    "desc": "Progression et statistiques personnelles",
+    "label": "Suivi et bilan",
+    "desc": "Progression, plan d'action, bilan et attestation",
     "keywords": [
       "Mon suivi",
-      "Mode de parcours",
-      "Mode HEP-VS activé ✓",
-      "Activer le mode HEP-VS",
       "Progression par module",
-      "Historique des dépistages"
+      "Historique des dépistages",
+      "Suivi et bilan",
+      "Mon bilan de fin de parcours",
+      "Mon plan d'action",
+      "Journal réflexif",
+      "Questionnaire de satisfaction",
+      "Attestation · certificat",
+      "Exporter en PDF"
     ]
   },
   {
@@ -188,20 +204,15 @@
     "desc": "Bien-être professionnel",
     "keywords": [
       "Mise en pratique",
-      "Module recommandé en priorité pour vous",
       "Bien-être professionnel enseignant",
-      "Mode de parcours",
-      "Activer le mode HEP-VS",
-      "Synthèse &amp; suite",
       "Pourquoi ce module",
       "Pour aller plus loin",
       "Facteurs de protection",
       "Signaux d'alerte précoces",
       "En 30 secondes",
       "Les 5 dimensions du bien-être professionnel enseignant",
-      "Cas pratique — Marie, 8H",
       "Fondements scientifiques",
-      "Mode HEP-VS activé ✓"
+      "Composante PRÉSENCE : Synchronisation"
     ]
   },
   {
@@ -209,13 +220,8 @@
     "label": "Module 2",
     "desc": "Prévention du burnout",
     "keywords": [
-      "Module recommandé pour vous",
-      "Mode de parcours",
       "4 signaux d'alerte précoces",
-      "Cas pratique — Module 2",
-      "Activer le mode HEP-VS",
       "Concepts-clés du module",
-      "Synthèse &amp; suite",
       "Prévention de l'épuisement professionnel",
       "Stratégies de prévention (4 axes)",
       "Pourquoi ce module",
@@ -223,9 +229,9 @@
       "Mise en pratique",
       "En 30 secondes",
       "Fondements scientifiques",
-      "Mode HEP-VS activé ✓",
       "Hobfoll (1989) — conservation des ressources",
-      "Théorie COR — stress et ressources"
+      "Théorie COR — stress et ressources",
+      "Composante PRÉSENCE : Synchronisation"
     ]
   },
   {
@@ -233,21 +239,16 @@
     "label": "Module 3",
     "desc": "Profil des besoins de formation",
     "keywords": [
-      "Module recommandé pour vous",
       "Leviers à renforcer",
-      "Mode de parcours",
       "Signaux à repérer",
-      "Activer le mode HEP-VS",
       "Concepts-clés du module",
-      "Synthèse &amp; suite",
       "Profil des besoins de formation",
       "Pourquoi ce module",
-      "Cas pratique — Module 3",
       "Pour aller plus loin",
       "Mise en pratique",
       "En 30 secondes",
       "Fondements scientifiques",
-      "Mode HEP-VS activé ✓"
+      "Composante PRÉSENCE : Élagage (enfance)"
     ]
   },
   {
@@ -255,20 +256,14 @@
     "label": "Module 4",
     "desc": "Vulnérabilité au stress",
     "keywords": [
-      "Module recommandé pour vous",
       "Leviers à renforcer",
-      "Mode de parcours",
       "Signaux à repérer",
-      "Activer le mode HEP-VS",
       "Concepts-clés du module",
-      "Synthèse &amp; suite",
       "Pourquoi ce module",
       "Pour aller plus loin",
-      "Cas pratique — Module 4",
       "Mise en pratique",
       "En 30 secondes",
       "Fondements scientifiques",
-      "Mode HEP-VS activé ✓",
       "Vulnérabilité individuelle au stress",
       "Insula — voie corps-cognition",
       "Marqueurs somatiques",
@@ -277,7 +272,8 @@
       "BDNF hippocampique",
       "Recette 7 étapes — gestion du stress",
       "Modèle processuel de Gross — régulation émotionnelle",
-      "CESH — Centre d'études sur le stress humain"
+      "CESH — Centre d'études sur le stress humain",
+      "Composante PRÉSENCE : Synchronisation"
     ]
   },
   {
@@ -296,14 +292,13 @@
       "Communication non violente CNV",
       "Correspondances PRÉSENCE Gaudreau",
       "Contagion émotionnelle",
-      "Synchronisation cérébrale neurones miroirs",
+      "Synchronisation cérébrale",
       "Fahim 2022",
       "Concepts-clés du module",
       "Pourquoi ce module",
       "Fondements scientifiques",
       "Mise en pratique",
       "Pour aller plus loin",
-      "Synthèse &amp; suite",
       "Goyette (2023) — identité professionnelle et bien-être"
     ]
   },
@@ -312,23 +307,18 @@
     "label": "Module 6",
     "desc": "Cartographie des ressources",
     "keywords": [
-      "Module recommandé pour vous",
       "Cartographie personnelle des ressources",
-      "Mode de parcours",
       "Signaux à repérer",
       "Connaître ses ressources pour les mobiliser stratégiquement",
       "Concepts-clés du module",
-      "Activer le mode HEP-VS",
-      "Synthèse &amp; suite",
       "Pourquoi ce module",
-      "Cas pratique — Module 6",
       "Pour aller plus loin",
       "Mise en pratique",
       "En 30 secondes",
       "Fondements scientifiques",
-      "Mode HEP-VS activé ✓",
       "Hobfoll (1989) — conservation des ressources",
-      "Goyette (2023) — posture professionnelle"
+      "Goyette (2023) — posture professionnelle",
+      "Composante PRÉSENCE : Prédisposition"
     ]
   },
   {
@@ -336,23 +326,18 @@
     "label": "Module 7",
     "desc": "Mentorat entre pairs",
     "keywords": [
-      "Module recommandé pour vous",
       "Mentorat et pratique réflexive entre pairs",
       "Leviers à renforcer",
-      "Mode de parcours",
       "Signaux à repérer",
-      "Activer le mode HEP-VS",
       "Concepts-clés du module",
-      "Synthèse &amp; suite",
-      "Cas pratique — Module 7",
       "Pourquoi ce module",
       "Pour aller plus loin",
       "Mise en pratique",
       "En 30 secondes",
       "Fondements scientifiques",
-      "Mode HEP-VS activé ✓",
       "Beaumont (2019) — posture bienveillante",
-      "Communauté d'apprentissage professionnelle — DuFour & Eaker"
+      "Communauté d'apprentissage professionnelle — DuFour & Eaker",
+      "Composante PRÉSENCE : Réseaux de neurones"
     ]
   },
   {
@@ -360,25 +345,20 @@
     "label": "Module 8",
     "desc": "TDAH, classes difficiles et autodétermination",
     "keywords": [
-      "Module recommandé pour vous",
-      "Stratégies pédagogiques efficaces & autodétermination des élèves",
+      "TDAH, classes difficiles et autodétermination",
       "Leviers à renforcer",
-      "Mode de parcours",
       "Signaux à repérer",
-      "Activer le mode HEP-VS",
       "Concepts-clés du module",
-      "Synthèse &amp; suite",
       "Pourquoi ce module",
       "Pour aller plus loin",
-      "Cas pratique — Module 8",
       "Mise en pratique",
       "En 30 secondes",
       "Fondements scientifiques",
-      "Mode HEP-VS activé ✓",
       "Gaudreau (2024) — gestion de classe",
       "L'angle mort de l'expert — biais d'expertise",
       "Malédiction de la connaissance",
-      "Enseignement explicite — CSEN"
+      "Enseignement explicite — CSEN",
+      "Composante PRÉSENCE : Élagage (adolescence)"
     ]
   },
   {
@@ -386,24 +366,33 @@
     "label": "Module 9",
     "desc": "Prendre soin de soi pour prendre soin des autres",
     "keywords": [
-      "Module recommandé pour vous",
       "Deux repères pour accompagner sans s'épuiser",
       "Leviers à renforcer",
-      "Mode de parcours",
       "Signaux à repérer",
-      "Activer le mode HEP-VS",
-      "Synthèse &amp; suite",
       "Pourquoi ce module est-il indispensable ?",
       "Pourquoi ce module",
       "Pour aller plus loin",
       "Prendre soin de soi pour prendre soin des autres",
       "Mise en pratique",
       "En 30 secondes",
-      "Cas pratique — Module 9",
       "Fondements scientifiques",
-      "Mode HEP-VS activé ✓",
       "Pennebaker (1997) — écriture expressive",
-      "Fatigue de compassion — Figley"
+      "Fatigue de compassion — Figley",
+      "Composante PRÉSENCE : Synchronisation"
+    ]
+  },
+  {
+    "page": "declaration-conformite.html",
+    "label": "Déclaration de conformité",
+    "desc": "Objectifs, modalités, volume horaire et certification",
+    "keywords": [
+      "Intitulé de la formation",
+      "Public cible",
+      "Prérequis",
+      "Objectifs pédagogiques globaux",
+      "Modalités d'évaluation et de certification",
+      "Volume horaire",
+      "Reconnaissance des heures de formation continue"
     ]
   }
 ]

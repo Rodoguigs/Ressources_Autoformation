@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="polices/polices.css">
 <script>
 (function() {
   try {
@@ -33,9 +33,9 @@
   --surface:#ffffff; --surface-alt:#fafbff;
   --text-strong:#1a1a2e; --text-body:#333; --text-muted:#555; --text-subtle:#5a5248;
   --border-soft:rgba(0,0,0,.08);
-  --mod-color: #533483;
-  --mod-color-soft: #f4f0fa;
-  --mod-color-deep: #3b2361;
+  --mod-color: #b5307f;
+  --mod-color-soft: #fdeef6;
+  --mod-color-deep: #84215c;
   --shadow-soft: 0 1px 3px rgba(0,0,0,.02);
   --shadow-floating: 0 4px 14px rgba(0,0,0,.12);
 
@@ -85,9 +85,9 @@
   --border-soft:rgba(255,255,255,.1);
   --accent1:#ff5e7a; --accent2:#5582d4; --accent3:#7b54a0;
   --gold:#ffb74d; --sage:#7fb88a; --sky:#5ab8e8;
-  --mod-color: #9d7fc9;
+  --mod-color: #e07ab4;
   --mod-color-soft: rgba(83,52,131,.2);
-  --mod-color-deep: #c4b0e3;
+  --mod-color-deep: #f0b0d3;
   --shadow-floating: 0 4px 14px rgba(0,0,0,.5);
 
   /* Palette sections en mode sombre — versions très désaturées */
@@ -2351,6 +2351,7 @@ body{
 .guide-inline-link{color:var(--mod-color-deep,var(--accent3));font-weight:600;text-decoration:underline;text-underline-offset:2px}
 .guide-inline-link:hover{color:var(--mod-color,var(--accent3))}
 </style>
+<link rel="stylesheet" href="autoformation.css">
 </head>
 <body>
 
@@ -2443,7 +2444,7 @@ body{
         <svg class="icon"><use href="#i-refresh"/></svg>
         Réinitialiser ce module
       </button>
-      <button onclick="closeHeaderMenu();alert('Aide à venir')" role="menuitem">
+      <button onclick="window.location.href='glossaire.html#faq'" role="menuitem">
         <svg class="icon"><use href="#i-help"/></svg>
         Aide
       </button>
@@ -2462,6 +2463,9 @@ body{
 </div>
 
 
+<!-- ═══ REPÈRE DU PARCOURS (rempli par autoformation.js) ═══ -->
+<nav class="parcours-repere" data-parcours="repere" data-volet="3" aria-label="Votre parcours"></nav>
+
 <!-- ═══ BANDEAU REPRISE / COMPLÉTÉ ═══ -->
 <div class="resume-banner hidden" id="resume-banner" role="status">
   <span id="resume-text">Vous avez commencé ce module — section 3 sur 6</span>
@@ -2474,18 +2478,12 @@ body{
   </button>
 </div>
 
-<!-- Note prototype -->
-<div class="proto-note">
-  <svg class="icon icon-lg" style="color:#92400e;flex-shrink:0;margin-top:2px"><use href="#i-target"/></svg>
-  <div><strong>Module 5 — Posture professionnelle</strong> : ancré dans le modèle PRÉSENCE (Fahim, 2022) et les apports de Goyette (2023), Bourassa (2017), Hobfoll. Ce module combine théorie, auto-évaluation et engagement concret pour développer une dimension précise de la résilience professionnelle.</div>
-</div>
-
 <!-- ═══ BANNIÈRE MODULE ═══ -->
 <div class="mod-banner" id="mod-banner">
   <div class="mod-banner-inner">
     <div class="mod-banner-num">5</div>
     <div class="mod-banner-meta">
-      <div class="mod-banner-eyebrow">Module 5 · Étapes 3-4-5</div>
+      <div class="mod-banner-eyebrow">Module 5 · Démarche, étapes 3 à 5 : agir, observer, ajuster</div>
       <h1 class="mod-banner-title">Posture professionnelle et modèle PRÉSENCE</h1>
       <div class="mod-banner-sub">Développer une posture professionnelle ancrée dans les neurosciences : les 8 dimensions de la présence enseignante et le modèle PRÉSENCE de Fahim (2022).</div>
       <div class="mod-banner-chips">
@@ -2498,7 +2496,7 @@ body{
           Approfondissement
         </span>
         
-        <a href="fondements.html#presence-P" class="mod-chip-link" target="_blank" rel="noopener" title="Voir la composante PRÉSENCE associée">
+        <a href="fondements.html#presence-S" class="mod-chip-link" target="_blank" rel="noopener" title="Voir la composante PRÉSENCE associée">
           <svg class="icon icon-sm"><use href="#i-pillar"/></svg>
           Composante PRÉSENCE : Synchronisation
           <svg class="icon icon-sm"><use href="#i-arrow-right"/></svg>
@@ -2517,6 +2515,13 @@ body{
     </div>
   </div>
 </div>
+
+<!-- Ancrage théorique du module -->
+<div class="proto-note">
+  <svg class="icon icon-lg" style="color:#92400e;flex-shrink:0;margin-top:2px"><use href="#i-target"/></svg>
+  <div><strong>Module 5 — Posture professionnelle</strong> : ancré dans le modèle PRÉSENCE (Fahim, 2022) et les apports de Goyette (2023), Bourassa (2017), Hobfoll. Ce module combine théorie, auto-évaluation et engagement concret pour développer une dimension précise de la résilience professionnelle.</div>
+</div>
+
 
 <!-- ═══ LAYOUT ═══ -->
 <div class="mod-layout">
@@ -2561,7 +2566,7 @@ body{
       </div>
     </div>
 
-    <a href="diagnostic.html" class="mod-toc-back">
+    <a href="diagnostic.html#resultat" class="mod-toc-back">
       <svg class="icon icon-sm"><use href="#i-back"/></svg>
       Mes recommandations
     </a>
@@ -2613,14 +2618,14 @@ body{
         <div class="mod-section-meta">~3 min</div>
       </div>
 
-      <div class="diag-result" role="region" aria-label="Résultat de votre dépistage personnel">
-        <div class="diag-result-avatar">G</div>
+      <div class="diag-result" data-parcours="lien-depistage" data-mod="5" role="region" aria-label="Lien avec votre dépistage">
+        <div class="diag-result-avatar" aria-hidden="true">5</div>
         <div class="diag-result-content">
-          <div class="diag-result-eyebrow">D'après votre auto-évaluation PRÉSENCE</div>
-          <h3 class="diag-result-title">Module recommandé pour vous</h3>
+          <div class="diag-result-eyebrow">Lien avec votre dépistage</div>
+          <h3 class="diag-result-title">Ce module travaille la composante « Synchronisation »</h3>
           <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
             <span class="diag-result-dim">Composante · Synchronisation</span>
-            <a href="diagnostic.html" target="_blank" rel="noopener" class="diag-result-link">Voir mon profil complet →</a>
+            <a href="diagnostic.html#resultat" class="diag-result-link">Voir mes recommandations →</a>
           </div>
         </div>
       </div>
@@ -2637,7 +2642,7 @@ body{
         <p style="margin:0 0 8px;font-size:.88rem">Ces modules partagent une thématique connexe et se nourrissent mutuellement.</p>
         <div class="complement-list">
           <a href="module3.html" class="complement-link">Module 3 — Profil des besoins de formation</a>
-          <a href="module7.html" class="complement-link">Module 6 — Mentorat et pratique réflexive</a>
+          <a href="module7.html" class="complement-link">Module 7 — Mentorat et pratique réflexive</a>
         </div>
       </div>
     </section>
@@ -2660,7 +2665,7 @@ body{
         <a href="#s3-3">Leviers à renforcer</a>
       </div>
 
-      <a href="fondements.html#presence-P" class="presence-link" target="_blank" rel="noopener">
+      <a href="fondements.html#presence-S" class="presence-link" target="_blank" rel="noopener">
         <div class="presence-link-icon"><svg class="icon icon-lg"><use href="#i-pillar"/></svg></div>
         <div class="presence-link-content">
           <div class="presence-link-eyebrow">Composante PRÉSENCE associée</div>
@@ -2681,7 +2686,7 @@ body{
         <li><strong>P — Prédisposition</strong> (génétique et épigénétique) : chaque élève arrive avec une configuration unique ; l'environnement module l'expression des gènes.</li>
         <li><strong>R — Réseaux de neurones</strong> : apprendre modifie structurellement le cerveau ; répétition espacée et sens favorisent la consolidation.</li>
         <li><strong>É — Élagage synaptique de l'enfance</strong> : les premières années sont une fenêtre déterminante pour les apprentissages fondamentaux.</li>
-        <li><strong>S — Synchronisation cérébrale</strong> : les neurones miroirs transmettent l'état émotionnel de l'enseignant·e à toute la classe.</li>
+        <li><strong>S — Synchronisation cérébrale</strong> : l'enseignant·e et les élèves s'accordent pendant l'échange ; les émotions se transmettent par la voix, le visage et la posture. <a href="fondements.html#recherches-recentes">Ce que dit la recherche</a></li>
         <li><strong>E — Élagage synaptique de l'adolescence</strong> : le cerveau adolescent est en reconstruction ; impulsivité et prise de risque sont neurobiologiques.</li>
         <li><strong>N — Neuroplasticité</strong> : le cerveau reste modifiable toute la vie ; les expériences enrichissantes renforcent les connexions.</li>
         <li><strong>C — Conscience</strong> : la métacognition permet de réguler ses propres processus cognitifs et émotionnels.</li>
@@ -2763,7 +2768,7 @@ body{
           <li><strong>Délai de réponse</strong> — instaurer une micro-pause avant de réagir à une provocation, le temps de repasser en mode réflexif.</li>
           <li><strong>Cadre explicite et prévisible</strong> — règles claires, conséquences connues et appliquées avec constance, indépendamment de l'humeur.</li>
           <li><strong>Langage de croissance</strong> — formuler au conditionnel et sur le comportement (« je constate que… ») plutôt que sur la personne.</li>
-          <li><strong>Conscience de sa contagion</strong> — savoir que son calme se transmet autant que son stress, et l'utiliser comme levier (neurones miroirs).</li>
+          <li><strong>Conscience de sa contagion</strong> — savoir que son calme se transmet autant que son stress, et l'utiliser comme levier.</li>
         </ul>
       </div>
 
@@ -2799,7 +2804,7 @@ body{
           <svg class="icon"><use href="#i-pdf"/></svg>
           Module 5 — Guide de formation (p. 12–14)
         </a>
-        <a class="ref-internal" href="fondements.html#presence-P" target="_blank" rel="noopener" title="Naviguer vers la vue Fondements PRÉSENCE">
+        <a class="ref-internal" href="fondements.html#presence-S" target="_blank" rel="noopener" title="Naviguer vers la vue Fondements PRÉSENCE">
           <svg class="icon icon-sm"><use href="#i-pillar"/></svg>
           Voir Fondements PRÉSENCE
           <svg class="icon icon-sm"><use href="#i-arrow-right"/></svg>
@@ -2856,7 +2861,7 @@ body{
           <div class="pratique-field"><label for="t-energie">① Ancrage corporel &amp; présence (1-5) <span class="thermo-help" data-tip="Votre tonus, votre respiration, votre présence physique en classe : entrez-vous ancré·e ou tendu·e ?">?</span></label><input type="number" min="1" max="5" id="t-energie" oninput="updateThermo()"></div>
           <div class="pratique-field"><label for="t-emotion">② Régulation émotionnelle (1-5) <span class="thermo-help" data-tip="Votre capacité à gérer vos propres réactions face aux provocations ou tensions, sans vous laisser déborder.">?</span></label><input type="number" min="1" max="5" id="t-emotion" oninput="updateThermo()"></div>
           <div class="pratique-field"><label for="t-cognitif">③ Cadre &amp; cohérence (1-5) <span class="thermo-help" data-tip="La clarté et la constance de votre cadre : règles explicites, conséquences prévisibles, application régulière.">?</span></label><input type="number" min="1" max="5" id="t-cognitif" oninput="updateThermo()"></div>
-          <div class="pratique-field"><label for="t-social">④ Conscience de sa contagion (1-5) <span class="thermo-help" data-tip="Votre conscience que votre état émotionnel se transmet à la classe via les neurones miroirs — votre calme comme votre stress sont contagieux.">?</span></label><input type="number" min="1" max="5" id="t-social" oninput="updateThermo()"></div>
+          <div class="pratique-field"><label for="t-social">④ Conscience de sa contagion (1-5) <span class="thermo-help" data-tip="Votre conscience que votre état émotionnel se transmet à la classe — votre calme comme votre stress sont contagieux.">?</span></label><input type="number" min="1" max="5" id="t-social" oninput="updateThermo()"></div>
         </div>
         <div class="thermo-resultat" aria-live="polite">
           <div class="thermo-score">
@@ -3012,7 +3017,7 @@ body{
           <div class="ressource-sous">Neurosciences et posture professionnelle (ouvrage de référence)</div>
         </div>
       </div>
-      <a href="fondements.html#presence-P" class="ressource-card res-note">
+      <a href="fondements.html#presence-S" class="ressource-card res-note">
         <div class="ressource-icon"><svg class="icon"><use href="#i-note"/></svg></div>
         <div>
           <div class="ressource-titre">Le modèle PRÉSENCE — Fondements <span class="ressource-type-badge">Page interne</span></div>
@@ -3089,7 +3094,7 @@ body{
           <div class="qcm-options" role="radiogroup">
             <label class="qcm-option"><input type="radio" name="q1" value="opt-q1-a" onchange="checkQcm(this)"> La stabilité du cadre et des règles de la classe</label>
             <label class="qcm-option"><input type="radio" name="q1" value="opt-q1-b" onchange="checkQcm(this)"> La sécurité physique de l'environnement scolaire</label>
-            <label class="qcm-option"><input type="radio" name="q1" value="opt-q1-c" onchange="checkQcm(this)"> La synchronisation cérébrale : la contagion émotionnelle via les neurones miroirs</label>
+            <label class="qcm-option"><input type="radio" name="q1" value="opt-q1-c" onchange="checkQcm(this)"> La synchronisation cérébrale : l'accord entre l'enseignant·e et les élèves pendant l'échange</label>
             <label class="qcm-option"><input type="radio" name="q1" value="opt-q1-d" onchange="checkQcm(this)"> La structuration séquentielle des apprentissages</label>
           </div>
           <div class="qcm-feedback" id="fb-q1"></div>
@@ -3098,10 +3103,10 @@ body{
         <div class="qcm-block" data-correct="opt-q2-a">
           <div class="qcm-question">
             <span class="qcm-question-num">2</span>
-            <span>Quel mécanisme neurobiologique explique que l'état émotionnel de l'enseignant·e se transmette à la classe ?</span>
+            <span>Par quel processus l'état émotionnel de l'enseignant·e se transmet-il à la classe ?</span>
           </div>
           <div class="qcm-options" role="radiogroup">
-            <label class="qcm-option"><input type="radio" name="q2" value="opt-q2-a" onchange="checkQcm(this)"> Les neurones miroirs, qui font résonner l'état émotionnel d'autrui</label>
+            <label class="qcm-option"><input type="radio" name="q2" value="opt-q2-a" onchange="checkQcm(this)"> La contagion émotionnelle, par la voix, le visage et la posture</label>
             <label class="qcm-option"><input type="radio" name="q2" value="opt-q2-b" onchange="checkQcm(this)"> La sécrétion volontaire d'endorphines par l'enseignant·e</label>
             <label class="qcm-option"><input type="radio" name="q2" value="opt-q2-c" onchange="checkQcm(this)"> Un réflexe conditionné acquis en début d'année</label>
             <label class="qcm-option"><input type="radio" name="q2" value="opt-q2-d" onchange="checkQcm(this)"> La transmission consciente de consignes verbales</label>
@@ -3179,19 +3184,19 @@ body{
           Marquer ce module comme complété
         </button>
         <p id="mark-done-hint" class="mark-done-hint" style="display:none;flex:1 1 100%;width:100%;box-sizing:border-box;margin:10px 0 0;padding:10px 14px;border-radius:10px;background:rgba(45,156,219,.1);color:var(--text-body,#333);font-size:.85rem;line-height:1.55;"></p>
-        <a href="diagnostic.html" class="back-to-diag-btn">
+        <a href="modules.html" class="back-to-diag-btn">
           <svg class="icon icon-sm"><use href="#i-back"/></svg>
-          Mes recommandations
+          Tous les modules
         </a>
       </div>
 
-      <div class="next-mod">
-        <div class="next-mod-icon">6</div>
+      <div class="next-mod" data-parcours="suite" data-mod="5">
+        <div class="next-mod-icon">7</div>
         <div class="next-mod-text">
-          <div class="next-mod-eyebrow">Suite recommandée</div>
-          <div class="next-mod-titre">Module 6 — Cartographie personnelle des ressources</div>
+          <div class="next-mod-eyebrow">Suite du parcours</div>
+          <div class="next-mod-titre">Module 7 — Mentorat et pratique réflexive entre pairs</div>
         </div>
-        <a href="module6.html" class="next-mod-btn">
+        <a href="module7.html" class="next-mod-btn">
           Continuer
           <svg class="icon icon-sm" style="margin-left:4px"><use href="#i-arrow-right"/></svg>
         </a>
@@ -3754,12 +3759,12 @@ function retryQcm(btn){
 
 function getQcmExplanation(qName, isCorrect){
   if(qName === 'q1'){
-    if(isCorrect) return "Exactement. La lettre S d\u00e9signe la <strong>synchronisation c\u00e9r\u00e9brale</strong> : via les neurones miroirs, l'\u00e9tat \u00e9motionnel de l'enseignant\u00b7e se diffuse \u00e0 la classe. Son calme \u2014 comme son stress \u2014 est contagieux.";
-    return "Pas tout \u00e0 fait. Dans PR\u00c9SENCE, le S renvoie \u00e0 la <strong>synchronisation c\u00e9r\u00e9brale</strong> (contagion \u00e9motionnelle via les neurones miroirs), et non au cadre ou \u00e0 la s\u00e9curit\u00e9 physique. C'est ce qui fait de la r\u00e9gulation \u00e9motionnelle de l'enseignant\u00b7e un levier majeur.";
+    if(isCorrect) return "Exactement. La lettre S désigne la <strong>synchronisation cérébrale</strong> : pendant l'échange, l'enseignant·e et les élèves s'accordent. Son calme — comme son stress — se transmet à la classe.";
+    return "Pas tout à fait. Dans PRÉSENCE, le S renvoie à la <strong>synchronisation cérébrale</strong>, l'accord entre l'enseignant·e et les élèves pendant l'échange, et non au cadre ou à la sécurité physique. C'est ce qui fait de la régulation émotionnelle de l'enseignant·e un levier majeur.";
   }
   if(qName === 'q2'){
-    if(isCorrect) return "Oui. Les <strong>neurones miroirs</strong> font r\u00e9sonner en nous l'\u00e9tat \u00e9motionnel observ\u00e9 chez autrui. C'est le substrat neurobiologique de la contagion \u00e9motionnelle en classe (lettre S du mod\u00e8le PR\u00c9SENCE).";
-    return "Le m\u00e9canisme cl\u00e9 est celui des <strong>neurones miroirs</strong> : ils font r\u00e9sonner l'\u00e9tat \u00e9motionnel d'autrui, sans intention consciente. La contagion \u00e9motionnelle n'est ni un r\u00e9flexe appris ni une transmission verbale.";
+    if(isCorrect) return "Oui. Sans y penser, les élèves captent et reproduisent en partie le ton, le visage et la posture de l'enseignant·e : c'est la <strong>contagion émotionnelle</strong> (lettre S). Les neurones miroirs, souvent cités, ne suffisent pas à l'expliquer (Heyes &amp; Catmur, 2022).";
+    return "Il s'agit de la <strong>contagion émotionnelle</strong> : sans intention consciente, les élèves captent le ton, le visage et la posture de l'enseignant·e. Ce n'est ni un réflexe acquis en début d'année ni une transmission verbale.";
   }
   if(qName === 'q3'){
     if(isCorrect) return "La <strong>neutralit\u00e9 et non-escalade</strong> consiste pr\u00e9cis\u00e9ment \u00e0 garder un ton neutre et un d\u00e9lai de r\u00e9ponse face aux provocations, plut\u00f4t que d'entrer dans l'escalade.";
