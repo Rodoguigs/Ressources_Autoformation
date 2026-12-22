@@ -393,6 +393,15 @@
     }
   }
   
+  /* ═══ Pied de page : date de la dernière mise en ligne, fournie par le serveur.
+     Sans cette information, la date écrite dans la page reste affichée. ═══ */
+  function dateMiseAJour() {
+    const d = new Date(document.lastModified);
+    if (isNaN(d) || Math.abs(Date.now() - d) < 60000) return;
+    const texte = d.toLocaleDateString('fr-CH', { day: 'numeric', month: 'long', year: 'numeric' }).replace(/^1 /, '1er ');
+    document.querySelectorAll('[data-maj]').forEach(e => { e.textContent = texte; });
+  }
+
   function demarrer() {
     // Quitter les cadres vers la suite vaut lecture faite
     if (page() === 'fondements.html') {
@@ -403,6 +412,7 @@
     afficher();
     accessibilite();
     suivreBandeau();
+    dateMiseAJour();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', demarrer);
   else demarrer();

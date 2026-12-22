@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="polices.css?v=20261222-5">
+<link rel="stylesheet" href="polices.css?v=20261222-7">
 <style>
 .skip-link{position:absolute;left:-999px;top:0;z-index:1000;background:var(--accent3,#533483);color:#fff;padding:10px 18px;border-radius:0 0 8px 0;font-weight:600;text-decoration:none;}
 .skip-link:focus{left:0;}
@@ -1115,7 +1115,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 </style>
 
 <style>@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style>
-<link rel="stylesheet" href="autoformation.css?v=20261222-5">
+<link rel="stylesheet" href="autoformation.css?v=20261222-7">
 </head>
 <body class="p-glossaire">
 <a href="#main" class="skip-link">Aller au contenu principal</a>
@@ -1210,40 +1210,21 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 
 <div style="max-width:980px;margin:0 auto;">
 <div class="section-label">Lexique</div>
-<h2>Glossaire des neurosciences de l'éducation</h2>
+<h2>Glossaire par thème</h2>
 <div class="divider"></div>
-<p style="font-size:.88rem;color:#555;margin-bottom:24px;">Définitions accessibles des concepts utilisés dans cette démarche. Utilisez la recherche pour trouver rapidement un terme.</p>
-<input class="glossaire-search" oninput="filterGlossaire(this.value)" placeholder="Rechercher un terme... (ex : épigénétique, burnout, SEP)" type="text"/>
+<p style="font-size:.88rem;color:#555;margin-bottom:24px;">Choisissez un thème ou cherchez un terme. Dans chaque thème, les mots sont classés par ordre alphabétique.</p>
+<input class="glossaire-search" oninput="filterGlossaire(this.value)" aria-label="Rechercher un terme" placeholder="Rechercher un terme ou un sigle (ex. : cortisol, burnout, CNV)" type="text"/>
 </div>
-<div id="sigles-quickref" style="max-width:980px;margin:32px auto 36px;background:#fafbff;border:1px solid #e0e6f5;border-radius:14px;padding:22px 26px;">
-<div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap;">
-
-<h3 style="margin:0;font-family:'DM Sans',Arial,sans-serif;font-size:1.1rem;color:#16213e;font-weight:700;">Sigles et acronymes utilisés dans la démarche</h3>
-</div>
-<p style="font-size:.78rem;color:#666;margin:0 0 16px;line-height:1.55;">Repère synthétique des abréviations rencontrées dans le parcours. Pour les définitions conceptuelles approfondies, voir le glossaire ci-dessous.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px 22px;font-size:.8rem;line-height:1.55;">
-<div id="g-presence"><strong style="color:#533483;">PRÉSENCE</strong> — Modèle intégratif de Fahim (2022) : <em>Prédisposition génétique et épigénétique · Réseaux de neurones · Élagage synaptique (enfance) · Synchronisation cérébrale · Élagage synaptique (adolescence) · Neuroplasticité · Conscience · Et le libre arbitre</em>. Cadre de référence du parcours.</div>
-<div><strong style="color:#533483;">CUA</strong> / <strong style="color:#533483;">UDL</strong> — Conception universelle de l'apprentissage / <em>Universal Design for Learning</em>. Cadre de différenciation pédagogique pensé en amont (vs. adaptation a posteriori).</div>
-<div id="g-sep"><strong style="color:#533483;">SEP</strong> — Sentiment d'efficacité personnelle (Bandura). Croyance en sa capacité à réussir une tâche, prédicteur fort de l'engagement et de la persévérance.</div>
-<div><strong style="color:#533483;">SEÉ</strong> / <strong style="color:#533483;">CSÉ</strong> — Compétences socio-émotionnelles / Compétences sociales et émotionnelles. Aptitudes de régulation émotionnelle, relationnelles et de conscience de soi.</div>
-<div><strong style="color:#533483;">MBI-ES</strong> — <em>Maslach Burnout Inventory – Educators Survey</em>. Échelle de référence pour mesurer les 3 dimensions du burnout enseignant.</div>
-<div><strong style="color:#533483;">TDAH</strong> — Trouble du déficit de l'attention avec ou sans hyperactivité. Trouble neurodéveloppemental affectant attention, inhibition et fonctions exécutives.</div>
-<div><strong style="color:#533483;">TSA</strong> — Trouble du spectre de l'autisme. Trouble neurodéveloppemental caractérisé par des particularités de communication sociale et des intérêts restreints.</div>
-<div><strong style="color:#533483;">TND</strong> — Trouble neurodéveloppemental. Catégorie regroupant les troubles qui affectent le développement du système nerveux et se manifestent tôt dans la vie : TDAH, trouble du spectre de l'autisme (TSA), troubles spécifiques des apprentissages (dyslexie, dysorthographie, dyscalculie, dyspraxie, dysphasie), trouble développemental de la coordination, etc. Ces troubles touchent fréquemment les fonctions exécutives et nécessitent un étayage pédagogique adapté plutôt que des sanctions.</div>
-<div><strong style="color:#533483;">TAD</strong> — Théorie de l'autodétermination (Deci &amp; Ryan). Trois besoins psychologiques fondamentaux : autonomie, compétence, appartenance.</div>
-<div><strong style="color:#533483;">Grille réflexive des 10 domaines</strong> — Outil d'autoévaluation des compétences professionnelles enseignantes (Module 3), croisé avec les 6 ingrédients de gestion de classe (Gaudreau) pour identifier une priorité concrète de développement.</div>
-
-
-<div><strong style="color:#533483;">RE21</strong> — Réseau d'écoles 21 (santé et durabilité). Réseau suisse romand d'établissements engagés dans une démarche globale de promotion de la santé.</div>
-<div><strong style="color:#533483;">PER</strong> — Plan d'études romand. Référentiel commun aux cantons romands pour la scolarité obligatoire.</div>
-
-</div>
-</div>
-<div class="glossaire-grid" id="glossaire-grid">
-<div class="glossaire-entry" data-tags="burnout épuisement MBI maslach professionnel">
-<span class="g-tag">Psychologie du travail</span>
-<h4>Burnout (épuisement professionnel)</h4>
-<p>Syndrome de déséquilibre chronique entre les demandes et les ressources, caractérisé par trois dimensions (Maslach) : épuisement émotionnel, dépersonnalisation (cynisme, détachement), et réduction du sentiment d'accomplissement. Mesuré par le MBI-ES (Maslach Burnout Inventory – Educators Survey). Distinct de la fatigue ponctuelle ou du stress aigu.</p>
+<nav class="gloss-themes" aria-label="Thèmes du glossaire"><a href="#theme-cerveau">Cerveau et apprentissage</a><a href="#theme-stress">Stress et signaux du corps</a><a href="#theme-emotions">Émotions et relation</a><a href="#theme-ressources">Bien-être, ressources et résilience</a><a href="#theme-pratique">Pratique enseignante</a><a href="#theme-echelles">Échelles et questionnaires</a><a href="#theme-sigles">Sigles et acronymes</a></nav>
+<p class="gloss-vide" id="gloss-vide" hidden>Aucun terme trouvé. Essayez un mot plus court ou sans accent.</p>
+<div id="glossaire-grid">
+<section class="gloss-theme" id="theme-cerveau">
+<h3>Cerveau et apprentissage</h3>
+<div class="glossaire-grid">
+<div class="glossaire-entry" data-tags="amygdale peur émotion stress menace cerveau limbique">
+<span class="g-tag">Neurosciences · Fondamental</span>
+<h4>Amygdale</h4>
+<p>Structure en amande au cœur du système limbique, spécialisée dans la détection des menaces et la régulation de la peur et des émotions négatives. Activée en contexte de stress, elle peut court-circuiter l'accès au cortex préfrontal via la <em>voie courte thalamo-amygdalienne</em> (LeDoux, 1996) — plus rapide que le traitement conscient. En classe, une amygdale sur-activée (chez l'élève ou l'enseignant) signale un mode de survie incompatible avec les apprentissages.</p>
 </div>
 <div class="glossaire-entry" data-tags="élagage synaptique connexions neurones adolescence cerveau">
 <span class="g-tag">Neurosciences · Développement</span>
@@ -1265,95 +1246,175 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 <h4>Fonctions exécutives froides et chaudes</h4>
 <p>Distinction fonctionnelle (Zelazo &amp; Carlson, 2012) au sein des fonctions exécutives. Les fonctions exécutives <em>froides</em> (<strong>cold</strong>) sont mobilisées dans des contextes neutres, dénués d'enjeu affectif : inhibition, mémoire de travail, flexibilité cognitive, planification. Les fonctions exécutives <em>chaudes</em> (<strong>hot</strong>) interviennent dans les situations à forte charge émotionnelle ou motivationnelle : régulation des émotions, prise de décision en contexte affectif, report de gratification, évaluation de la récompense. Cette distinction est centrale en classe : un élève peut disposer de bonnes fonctions froides « au calme » mais voir ses fonctions chaudes débordées sous stress, frustration ou tension relationnelle. Développer un climat qui régule la charge émotionnelle revient donc à préserver l'accès aux fonctions exécutives chaudes nécessaires aux apprentissages.</p>
 </div>
-<div class="glossaire-entry" data-tags="axe HPA hypothalamo-hypophyso-surrénalien stress cortisol réponse biologique">
-<span class="g-tag">Neurosciences · Stress</span>
-<h4>Axe HPA (hypothalamo-hypophyso-surrénalien)</h4>
-<p>Circuit neuroendocrinien central dans la réponse biologique au stress. Face à un stresseur, l'hypothalamus, l'hypophyse puis les glandes surrénales s'activent en cascade pour libérer du cortisol. Cette réponse est adaptative à court terme, mais son activation <em>chronique</em> — chez l'enseignant comme chez l'élève — altère le fonctionnement du cortex préfrontal et donc des fonctions exécutives. L'axe HPA fournit un substrat biologique mesurable à l'idée qu'un environnement sécurisant favorise les apprentissages : il ne s'agit pas d'un « confort » subjectif, mais de conditions physiologiques d'accès à la cognition de haut niveau.</p>
-</div>
-<div class="glossaire-entry" data-tags="cortisol hormone stress glucocorticoïde cortex préfrontal plasticité">
-<span class="g-tag">Neurosciences · Stress</span>
-<h4>Cortisol</h4>
-<p>Principale hormone glucocorticoïde libérée par l'axe HPA en réponse au stress. À dose ponctuelle, il mobilise l'organisme ; à dose élevée et prolongée, il altère la plasticité neuronale du cortex préfrontal (Ochsner &amp; Gross, 2005) et dégrade les capacités d'autorégulation et de mémoire de travail. C'est le mécanisme par lequel un stress chronique — chez l'enseignant comme chez l'élève — réduit l'accès aux fonctions exécutives nécessaires à l'enseignement et à l'apprentissage.</p>
-</div>
-<div class="glossaire-entry" data-tags="locus contrôle interne externe pouvoir agir Rotter">
-<span class="g-tag">Psychologie sociale</span>
-<h4>Locus de contrôle interne</h4>
-<p>Croyance qu'on exerce une influence réelle sur ce qui nous arrive (vs. locus externe : sentiment d'être soumis au hasard ou aux autres). En autoformation : développer un locus interne signifie identifier ce sur quoi on peut <em>réellement agir</em> — même dans un contexte difficile — pour retrouver un sentiment d'efficacité.</p>
+<div class="glossaire-entry" data-tags="hippocampe mémoire apprentissage BDNF plasticité stress">
+<span class="g-tag">Neurosciences · Mémoire</span>
+<h4>Hippocampe</h4>
+<p>Structure cérébrale essentielle à la consolidation de la mémoire épisodique et à l'apprentissage. Sa plasticité synaptique se renforce lors d'activités réductrices de stress (Davidson &amp; McEwen, 2012). Le stress chronique réduit la production de BDNF (facteur neurotrophique) dans l'hippocampe, dégradant la capacité à encoder et consolider les informations. C'est l'un des mécanismes par lesquels un environnement sécurisant favorise directement les apprentissages.</p>
 </div>
 <div class="glossaire-entry" data-tags="neuroplasticité plasticité cérébrale apprentissage changement">
 <span class="g-tag">Neurosciences · Fondamental</span>
 <h4>Neuroplasticité</h4>
 <p>Capacité du cerveau à se modifier structurellement et fonctionnellement en réponse à l'expérience, l'apprentissage ou l'environnement. Principe fondateur des neurosciences de l'éducation : il n'est jamais trop tard pour apprendre ni pour changer ses habitudes professionnelles. Le cerveau adulte reste plastique tout au long de la vie.</p>
 </div>
-<div class="glossaire-entry" data-tags="réévaluation cognitive reappraisal émotion régulation ERQ">
-<span class="g-tag">Psychologie des émotions</span>
-<h4>Réévaluation cognitive (reappraisal)</h4>
-<p>Stratégie de régulation émotionnelle consistant à modifier son interprétation d'une situation pour en changer l'impact émotionnel. Ex. : face à un élève perturbateur, passer de "il me manque de respect" à "il exprime une détresse qu'il ne sait pas gérer autrement". Mesurée par l'ERQ (Gross &amp; John, 2003). Stratégie la plus efficace à long terme selon la recherche.</p>
-</div>
-<div class="glossaire-entry" data-tags="résilience CD-RISC adaptation adversité rebondir">
-<span class="g-tag">Psychologie positive</span>
-<h4>Résilience professionnelle</h4>
-<p>Capacité à maintenir ou restaurer un fonctionnement professionnel satisfaisant face à l'adversité (Beltman et al., 2011). Mesurée notamment par la CD-RISC-10 (Campbell-Sills &amp; Stein, 2007), version abrégée à 10 items de l'échelle originale à 25 items de Connor &amp; Davidson (2003). La résilience n'est <em>pas</em> une caractéristique fixe — c'est un processus dynamique qui peut se développer par la réflexivité, le soutien social et le renforcement des ressources.</p>
-</div>
-<div class="glossaire-entry" data-tags="SEP sentiment efficacité personnelle bandura compétence">
-<span class="g-tag">Psychologie · Bandura</span>
-<h4>SEP — Sentiment d'efficacité personnelle</h4>
-<p>Conviction d'un individu en sa capacité à accomplir une tâche donnée (Bandura, 1997). En enseignement : croyance de l'enseignant en sa capacité à influencer positivement l'apprentissage des élèves. Le SEP est l'un des plus puissants prédicteurs de la qualité de l'enseignement et de la résilience professionnelle.</p>
-</div>
-<div class="glossaire-entry" data-tags="synchronisation neuronale lien émotionnel relation sécurité">
-<span class="g-tag">Neurosciences sociales</span>
-<h4>Synchronisation neuronale</h4>
-<p>Alignement des activités cérébrales entre deux personnes en interaction. Quand l'enseignant et l'élève "se synchronisent" émotionnellement (contact visuel, écoute, empathie), leurs cerveaux co-régulent l'état d'activation — ce qui facilite l'apprentissage. Fondement neurobiologique de la relation pédagogique.</p>
-</div>
 <div class="glossaire-entry" data-tags="TDAH attention hyperactivité fonctions exécutives déficit">
 <span class="g-tag">Neurodéveloppement · Clinique</span>
 <h4>TDAH (Trouble déficit de l'attention avec/sans hyperactivité)</h4>
 <p>Trouble neurodéveloppemental caractérisé par des difficultés persistantes d'attention, d'impulsivité et/ou d'hyperactivité, résultant d'une maturation différente des fonctions exécutives (contrôle inhibiteur, mémoire de travail, flexibilité cognitive). Prévalence scolaire estimée à 5-7%. L'enseignant joue un rôle déterminant dans la mise en place d'adaptations environnementales efficaces.</p>
 </div>
-<div class="glossaire-entry" data-tags="autodétermination TAD Deci Ryan motivation intrinsèque autonomie">
-<span class="g-tag">Psychologie motivationnelle</span>
-<h4>Théorie de l'autodétermination (TAD)</h4>
-<p>Modèle de Deci &amp; Ryan identifiant trois besoins psychologiques fondamentaux : <em>autonomie</em> (agir par choix), <em>compétence</em> (se sentir efficace), <em>appartenance</em> (se sentir connecté). Satisfaire ces besoins favorise la motivation intrinsèque — tant chez les élèves que chez les enseignants. Ces principes sont intégrés dans cette démarche.</p>
 </div>
-<div class="glossaire-entry" data-tags="facteurs protection résilience ressources prévention">
-<span class="g-tag">Psychologie de la santé</span>
-<h4>Facteurs de protection</h4>
-<p>Ressources internes (compétences, optimisme, sentiment d'efficacité) et externes (soutien social, reconnaissance) qui réduisent l'impact des facteurs de risque et favorisent la résilience. Les renforcer est aussi important que de réduire les facteurs de stress.</p>
+</section>
+<section class="gloss-theme" id="theme-stress">
+<h3>Stress et signaux du corps</h3>
+<div class="glossaire-grid">
+<div class="glossaire-entry" data-tags="axe HPA hypothalamo-hypophyso-surrénalien stress cortisol réponse biologique">
+<span class="g-tag">Neurosciences · Stress</span>
+<h4>Axe HPA (hypothalamo-hypophyso-surrénalien)</h4>
+<p>Circuit neuroendocrinien central dans la réponse biologique au stress. Face à un stresseur, l'hypothalamus, l'hypophyse puis les glandes surrénales s'activent en cascade pour libérer du cortisol. Cette réponse est adaptative à court terme, mais son activation <em>chronique</em> — chez l'enseignant comme chez l'élève — altère le fonctionnement du cortex préfrontal et donc des fonctions exécutives. L'axe HPA fournit un substrat biologique mesurable à l'idée qu'un environnement sécurisant favorise les apprentissages : il ne s'agit pas d'un « confort » subjectif, mais de conditions physiologiques d'accès à la cognition de haut niveau.</p>
 </div>
-<div class="glossaire-entry" data-tags="métacognition réflexion pratique conscience professionnelle">
-<span class="g-tag">Sciences cognitives</span>
-<h4>Métacognition professionnelle</h4>
-<p>Capacité de l'enseignant·e à réfléchir sur ses propres processus de pensée et d'action professionnelle : prendre conscience de ses stratégies, les évaluer et les ajuster. C'est le moteur du praticien réflexif.</p>
-</div>
-<div class="glossaire-entry" data-tags="zone proximale développement Vygotski étayage ZPD">
-<span class="g-tag">Psychologie de l'apprentissage</span>
-<h4>Zone proximale de développement</h4>
-<p>Concept de Vygotski : l'écart entre ce qu'une personne sait faire seule et ce qu'elle peut faire avec un accompagnement adapté. Appliqué à l'enseignant en formation, il désigne la marge de progression accessible avec le bon étayage (mentor, ressources).</p>
-</div>
-<div class="glossaire-entry" data-tags="marqueurs somatiques Damasio émotion décision corps">
-<span class="g-tag">Neurosciences · Décision</span>
-<h4>Marqueurs somatiques</h4>
-<p>Signaux corporels (sensations, réactions physiologiques) associés à nos expériences passées qui orientent rapidement nos décisions (Damasio). Ils montrent que l'émotion n'est pas l'ennemie de la raison, mais une aide indispensable au jugement.</p>
+<div class="glossaire-entry" data-tags="BDNF facteur neurotrophique hippocampe stress plasticité cerveau">
+<span class="g-tag">Neurosciences · Stress</span>
+<h4>BDNF (Brain-Derived Neurotrophic Factor)</h4>
+<p>Protéine neurotrophique qui favorise la survie, la croissance et la plasticité des neurones, particulièrement dans l'hippocampe. Le stress chronique en réduit la production, altérant la mémoire et l'apprentissage. À l'inverse, l'activité physique, le sommeil réparateur et les environnements émotionnellement sécurisants stimulent la synthèse de BDNF — fournissant un substrat biologique aux pratiques de bien-être enseignant.</p>
 </div>
 <div class="glossaire-entry" data-tags="charge allostatique usure stress chronique McEwen">
 <span class="g-tag">Neurosciences · Stress</span>
 <h4>Charge allostatique</h4>
 <p>Usure cumulée de l'organisme provoquée par une activation répétée ou prolongée des systèmes de réponse au stress (McEwen). C'est le coût biologique du stress chronique, qui altère notamment le fonctionnement du cortex préfrontal et des fonctions exécutives.</p>
 </div>
-<div class="glossaire-entry" data-tags="récupération active repos détachement psychologique">
-<span class="g-tag">Psychologie de la santé</span>
-<h4>Récupération active</h4>
-<p>Processus par lequel l'organisme reconstitue ses ressources après l'effort. Une récupération efficace suppose un véritable détachement psychologique du travail (ne plus y penser), pas seulement du repos physique. Son absence est un signal d'alarme d'épuisement.</p>
+<div class="glossaire-entry" data-tags="cortisol hormone stress glucocorticoïde cortex préfrontal plasticité">
+<span class="g-tag">Neurosciences · Stress</span>
+<h4>Cortisol</h4>
+<p>Principale hormone glucocorticoïde libérée par l'axe HPA en réponse au stress. À dose ponctuelle, il mobilise l'organisme ; à dose élevée et prolongée, il altère la plasticité neuronale du cortex préfrontal (Ochsner &amp; Gross, 2005) et dégrade les capacités d'autorégulation et de mémoire de travail. C'est le mécanisme par lequel un stress chronique — chez l'enseignant comme chez l'élève — réduit l'accès aux fonctions exécutives nécessaires à l'enseignement et à l'apprentissage.</p>
+</div>
+<div class="glossaire-entry" data-tags="Go/NoGo Fahim programme stress gestion régulation émotionnelle formation">
+<span class="g-tag">Neurosciences · Formation</span>
+<h4>Go/NoGo® — Programme Fahim (2022)</h4>
+<p>Programme de formation en neurosciences du stress et de la régulation émotionnelle développé par Dr. Cherine Fahim (Endoxa Neuroscience). Integre les apports de l'insula, des marqueurs somatiques (Damasio), de la mémoire épisodique et de la relaxation neurobiologique. Comprend la <em>recette en 7 étapes</em> de gestion du stress, les modèles TéCOOL® (régulation émotionnelle) et MIO® (modèle interne opératoire). Fil conducteur du Module 4 de cette plateforme.</p>
+</div>
+<div class="glossaire-entry" data-tags="insula intéroception corps cognition émotion anxiété régulation">
+<span class="g-tag">Neurosciences · Stress</span>
+<h4>Insula</h4>
+<p>Zone cérébrale profonde jouant le rôle de voie de communication entre le corps et la cognition. Siège central de l'<em>intéroception</em> — la perception des signaux internes (rythme cardiaque, tension musculaire, sensations viscérales). Une activité anormale de l'insula est associée à l'anxiété et à la dépression. Reconnaître ses signaux internes via l'insula est le premier pas de la gestion du stress (Fahim, 2022) et rejoint les marqueurs somatiques de Damasio.</p>
+</div>
+<div class="glossaire-entry" data-tags="intéroception perception interne corps signaux émotions régulation">
+<span class="g-tag">Neurosciences · Stress</span>
+<h4>Intéroception</h4>
+<p>Capacité à percevoir et interpréter les signaux internes du corps : rythme cardiaque, respiration, tension musculaire, sensations viscérales. L'intéroception, relayée notamment par l'insula, est un mécanisme fondamental de la régulation émotionnelle. Développer cette conscience corporelle — étape 2 de la recette en 7 étapes de Fahim (2022) — permet de détecter les premiers signaux de stress avant qu'ils n'atteignent le stade d'épuisement.</p>
+</div>
+<div class="glossaire-entry" data-tags="marqueurs somatiques Damasio émotion décision corps">
+<span class="g-tag">Neurosciences · Décision</span>
+<h4>Marqueurs somatiques</h4>
+<p>Signaux corporels (sensations, réactions physiologiques) associés à nos expériences passées qui orientent rapidement nos décisions (Damasio). Ils montrent que l'émotion n'est pas l'ennemie de la raison, mais une aide indispensable au jugement.</p>
+</div>
+</div>
+</section>
+<section class="gloss-theme" id="theme-emotions">
+<h3>Émotions et relation</h3>
+<div class="glossaire-grid">
+<div class="glossaire-entry" data-tags="absorption émotionnelle fusion submersion fatigue compassion">
+<span class="g-tag">Psychologie · Relation d'aide</span>
+<h4>Absorption émotionnelle</h4>
+<p>Phénomène par lequel une personne aidante absorbe la souffrance d'autrui au point d'en être envahie. Opposée à la « distance juste », elle épuise les ressources et favorise la fatigue de compassion. La régulation émotionnelle permet de s'en prémunir.</p>
 </div>
 <div class="glossaire-entry" data-tags="contagion émotionnelle neurones miroirs synchronisation classe">
 <span class="g-tag">Neurosciences · Relation</span>
 <h4>Contagion émotionnelle</h4>
 <p>Transmission involontaire des états émotionnels d'une personne à une autre, par l'imitation en grande partie automatique du ton, du visage et de la posture (Hatfield, Cacioppo &amp; Rapson, 1993). Les neurones miroirs, souvent cités, ne suffisent pas à l'expliquer (Heyes &amp; Catmur, 2022). En classe, l'état émotionnel de l'enseignant·e (calme ou stress) se diffuse aux élèves. C'est la lettre S (Synchronisation) du modèle PRÉSENCE.</p>
 </div>
+<div class="glossaire-entry" data-tags="empathie compassion Singer Klimecki distance juste">
+<span class="g-tag">Psychologie · Relation d'aide</span>
+<h4>Empathie et compassion</h4>
+<p>Distinction (Singer &amp; Klimecki) : l'empathie fait <em>ressentir avec</em> l'autre (risque d'absorption), la compassion permet d'être touché·e <em>sans être submergé·e</em>. Cultiver la compassion plutôt que l'empathie pure protège de la fatigue de compassion.</p>
+</div>
+<div class="glossaire-entry" data-tags="hypervigilance secondaire traumatisme vicariant fatigue compassion">
+<span class="g-tag">Psychologie · Relation d'aide</span>
+<h4>Hypervigilance secondaire</h4>
+<p>État d'alerte permanent développé à force d'être exposé·e à la détresse d'autrui : on se met à chercher des signes de souffrance partout, ce qui épuise. C'est un signe précoce de fatigue de compassion chez les professionnels de l'accompagnement.</p>
+</div>
+<div class="glossaire-entry" data-tags="réévaluation cognitive reappraisal émotion régulation ERQ">
+<span class="g-tag">Psychologie des émotions</span>
+<h4>Réévaluation cognitive (reappraisal)</h4>
+<p>Stratégie de régulation émotionnelle consistant à modifier son interprétation d'une situation pour en changer l'impact émotionnel. Ex. : face à un élève perturbateur, passer de "il me manque de respect" à "il exprime une détresse qu'il ne sait pas gérer autrement". Mesurée par l'ERQ (Gross &amp; John, 2003). Stratégie la plus efficace à long terme selon la recherche.</p>
+</div>
+<div class="glossaire-entry" data-tags="synchronisation neuronale lien émotionnel relation sécurité">
+<span class="g-tag">Neurosciences sociales</span>
+<h4>Synchronisation neuronale</h4>
+<p>Alignement des activités cérébrales entre deux personnes en interaction. Quand l'enseignant et l'élève "se synchronisent" émotionnellement (contact visuel, écoute, empathie), leurs cerveaux co-régulent l'état d'activation — ce qui facilite l'apprentissage. Fondement neurobiologique de la relation pédagogique.</p>
+</div>
+</div>
+</section>
+<section class="gloss-theme" id="theme-ressources">
+<h3>Bien-être, ressources et résilience</h3>
+<div class="glossaire-grid">
+<div class="glossaire-entry" data-tags="burnout épuisement MBI maslach professionnel">
+<span class="g-tag">Psychologie du travail</span>
+<h4>Burnout (épuisement professionnel)</h4>
+<p>Syndrome de déséquilibre chronique entre les demandes et les ressources, caractérisé par trois dimensions (Maslach) : épuisement émotionnel, dépersonnalisation (cynisme, détachement), et réduction du sentiment d'accomplissement. Mesuré par le MBI-ES (Maslach Burnout Inventory – Educators Survey). Distinct de la fatigue ponctuelle ou du stress aigu.</p>
+</div>
 <div class="glossaire-entry" data-tags="conservation ressources Hobfoll COR spirale pertes">
 <span class="g-tag">Psychologie du travail</span>
 <h4>Conservation des ressources</h4>
 <p>Théorie de Hobfoll (COR) : les individus cherchent à acquérir et préserver leurs ressources (énergie, temps, soutien, compétences). Le burnout résulte d'une spirale de pertes — des ressources investies sans être renouvelées, jusqu'à l'épuisement.</p>
+</div>
+<div class="glossaire-entry" data-tags="facteurs protection résilience ressources prévention">
+<span class="g-tag">Psychologie de la santé</span>
+<h4>Facteurs de protection</h4>
+<p>Ressources internes (compétences, optimisme, sentiment d'efficacité) et externes (soutien social, reconnaissance) qui réduisent l'impact des facteurs de risque et favorisent la résilience. Les renforcer est aussi important que de réduire les facteurs de stress.</p>
+</div>
+<div class="glossaire-entry" data-tags="locus contrôle interne externe pouvoir agir Rotter">
+<span class="g-tag">Psychologie sociale</span>
+<h4>Locus de contrôle interne</h4>
+<p>Croyance qu'on exerce une influence réelle sur ce qui nous arrive (vs. locus externe : sentiment d'être soumis au hasard ou aux autres). En autoformation : développer un locus interne signifie identifier ce sur quoi on peut <em>réellement agir</em> — même dans un contexte difficile — pour retrouver un sentiment d'efficacité.</p>
+</div>
+<div class="glossaire-entry" data-tags="récupération active repos détachement psychologique">
+<span class="g-tag">Psychologie de la santé</span>
+<h4>Récupération active</h4>
+<p>Processus par lequel l'organisme reconstitue ses ressources après l'effort. Une récupération efficace suppose un véritable détachement psychologique du travail (ne plus y penser), pas seulement du repos physique. Son absence est un signal d'alarme d'épuisement.</p>
+</div>
+<div class="glossaire-entry" data-tags="réseau soutien social collègues entourage ressources relationnelles">
+<span class="g-tag">Ressources · Relation</span>
+<h4>Réseau de soutien</h4>
+<p>Ensemble des personnes (collègues, direction, proches, professionnels) sur lesquelles on peut compter pour obtenir de l'aide, du conseil ou du réconfort. C'est une ressource relationnelle majeure de la résilience : l'isolement aggrave l'épuisement, le lien protège.</p>
+</div>
+<div class="glossaire-entry" data-tags="résilience CD-RISC adaptation adversité rebondir">
+<span class="g-tag">Psychologie positive</span>
+<h4>Résilience professionnelle</h4>
+<p>Capacité à maintenir ou restaurer un fonctionnement professionnel satisfaisant face à l'adversité (Beltman et al., 2011). Mesurée notamment par la CD-RISC-10 (Campbell-Sills &amp; Stein, 2007), version abrégée à 10 items de l'échelle originale à 25 items de Connor &amp; Davidson (2003). La résilience n'est <em>pas</em> une caractéristique fixe — c'est un processus dynamique qui peut se développer par la réflexivité, le soutien social et le renforcement des ressources.</p>
+</div>
+<div class="glossaire-entry" data-tags="ressources personnelles professionnelles cartographie cinq catégories">
+<span class="g-tag">Psychologie du travail</span>
+<h4>Ressources personnelles et professionnelles</h4>
+<p>Distinction utilisée dans la cartographie des ressources : les ressources <em>personnelles</em> (forces, valeurs, santé) relèvent de l'individu, les <em>professionnelles</em> (formation, pratiques, outils) relèvent du métier. On y ajoute les ressources relationnelles, institutionnelles et externes.</p>
+</div>
+<div class="glossaire-entry" data-tags="SEP sentiment efficacité personnelle bandura compétence">
+<span class="g-tag">Psychologie · Bandura</span>
+<h4>SEP — Sentiment d'efficacité personnelle</h4>
+<p>Conviction d'un individu en sa capacité à accomplir une tâche donnée (Bandura, 1997). En enseignement : croyance de l'enseignant en sa capacité à influencer positivement l'apprentissage des élèves. Le SEP est l'un des plus puissants prédicteurs de la qualité de l'enseignement et de la résilience professionnelle.</p>
+</div>
+<div class="glossaire-entry" data-tags="autodétermination TAD Deci Ryan motivation intrinsèque autonomie">
+<span class="g-tag">Psychologie motivationnelle</span>
+<h4>Théorie de l'autodétermination (TAD)</h4>
+<p>Modèle de Deci &amp; Ryan identifiant trois besoins psychologiques fondamentaux : <em>autonomie</em> (agir par choix), <em>compétence</em> (se sentir efficace), <em>appartenance</em> (se sentir connecté). Satisfaire ces besoins favorise la motivation intrinsèque — tant chez les élèves que chez les enseignants. Ces principes sont intégrés dans cette démarche.</p>
+</div>
+</div>
+</section>
+<section class="gloss-theme" id="theme-pratique">
+<h3>Pratique enseignante</h3>
+<div class="glossaire-grid">
+<div class="glossaire-entry" data-tags="analyse pratiques réflexive groupe co-développement formation">
+<span class="g-tag">Formation · Pratique</span>
+<h4>Analyse de pratiques</h4>
+<p>Démarche collective où des professionnels examinent ensemble des situations vécues pour en tirer des apprentissages. En s'appuyant sur le regard des pairs, elle développe la réflexivité et rompt l'isolement. Proche du co-développement et du mentorat.</p>
+</div>
+<div class="glossaire-entry" data-tags="apprentissage visible Hattie effet enseignement efficace meta-analyse">
+<span class="g-tag">Recherche · Pédagogie</span>
+<h4>Apprentissage visible</h4>
+<p>Concept de Hattie (<em>Visible Learning</em>) issu de méta-analyses : l'apprentissage est optimal quand l'enseignant·e rend visibles les objectifs et les critères de réussite, et quand l'élève devient acteur·rice de ses propres progrès. Met en avant les pratiques à fort effet.</p>
+</div>
+<div class="glossaire-entry" data-tags="métacognition réflexion pratique conscience professionnelle">
+<span class="g-tag">Sciences cognitives</span>
+<h4>Métacognition professionnelle</h4>
+<p>Capacité de l'enseignant·e à réfléchir sur ses propres processus de pensée et d'action professionnelle : prendre conscience de ses stratégies, les évaluer et les ajuster. C'est le moteur du praticien réflexif.</p>
 </div>
 <div class="glossaire-entry" data-tags="praticien réflexif Schön réflexion pratique analyse">
 <span class="g-tag">Formation · Pratique</span>
@@ -1365,76 +1426,127 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 <h4>Six composantes de la gestion de classe</h4>
 <p>Modèle de Gaudreau identifiant six ingrédients d'une gestion de classe efficace : la personne de l'enseignant·e, la gestion des ressources, les attentes claires, les relations positives, l'engagement des élèves et la gestion des comportements.</p>
 </div>
-<div class="glossaire-entry" data-tags="empathie compassion Singer Klimecki distance juste">
-<span class="g-tag">Psychologie · Relation d'aide</span>
-<h4>Empathie et compassion</h4>
-<p>Distinction (Singer &amp; Klimecki) : l'empathie fait <em>ressentir avec</em> l'autre (risque d'absorption), la compassion permet d'être touché·e <em>sans être submergé·e</em>. Cultiver la compassion plutôt que l'empathie pure protège de la fatigue de compassion.</p>
+<div class="glossaire-entry" data-tags="zone proximale développement Vygotski étayage ZPD">
+<span class="g-tag">Psychologie de l'apprentissage</span>
+<h4>Zone proximale de développement</h4>
+<p>Concept de Vygotski : l'écart entre ce qu'une personne sait faire seule et ce qu'elle peut faire avec un accompagnement adapté. Appliqué à l'enseignant en formation, il désigne la marge de progression accessible avec le bon étayage (mentor, ressources).</p>
 </div>
-<div class="glossaire-entry" data-tags="absorption émotionnelle fusion submersion fatigue compassion">
-<span class="g-tag">Psychologie · Relation d'aide</span>
-<h4>Absorption émotionnelle</h4>
-<p>Phénomène par lequel une personne aidante absorbe la souffrance d'autrui au point d'en être envahie. Opposée à la « distance juste », elle épuise les ressources et favorise la fatigue de compassion. La régulation émotionnelle permet de s'en prémunir.</p>
 </div>
-<div class="glossaire-entry" data-tags="hypervigilance secondaire traumatisme vicariant fatigue compassion">
-<span class="g-tag">Psychologie · Relation d'aide</span>
-<h4>Hypervigilance secondaire</h4>
-<p>État d'alerte permanent développé à force d'être exposé·e à la détresse d'autrui : on se met à chercher des signes de souffrance partout, ce qui épuise. C'est un signe précoce de fatigue de compassion chez les professionnels de l'accompagnement.</p>
+</section>
+<section class="gloss-theme" id="theme-echelles">
+<h3>Échelles et questionnaires</h3>
+<p class="gloss-note">Ces instruments sont cités sur la plateforme ou dans sa bibliographie. Le dépistage et les auto-évaluations du site ne les remplacent pas : ce sont des repères personnels, pas des mesures validées ni un diagnostic.</p>
+<div class="glossaire-grid">
+<div class="glossaire-entry" data-tags="échelle questionnaire test mesure MBI MBI-ES burnout épuisement Maslach">
+<span class="g-tag">Épuisement professionnel</span>
+<h4>MBI-ES — Maslach Burnout Inventory, Educators Survey</h4>
+<p>Mesure l'épuisement professionnel des enseignants sur trois dimensions : épuisement émotionnel, dépersonnalisation et accomplissement personnel. Référence du Module 2.</p>
+<p><strong>Format :</strong> 22 questions sur la fréquence du ressenti, de 0 (jamais) à 6 (chaque jour). Questionnaire payant, à interpréter avec un·e professionnel·le.</p>
+<p class="gloss-ref">Maslach, Jackson &amp; Leiter (1996)</p>
 </div>
-<div class="glossaire-entry" data-tags="MBI MBI-ES Maslach inventaire burnout mesure">
-<span class="g-tag">Évaluation · Outil</span>
-<h4>MBI-ES (Maslach Burnout Inventory)</h4>
-<p>Questionnaire de référence pour mesurer le burnout, dans sa version adaptée aux enseignants (Educators Survey). Il évalue les trois dimensions du syndrome : épuisement émotionnel, dépersonnalisation et réduction de l'accomplissement personnel.</p>
+<div class="glossaire-entry" data-tags="échelle questionnaire test mesure TSES ESEPE SEP efficacité personnelle Bandura">
+<span class="g-tag">Sentiment d'efficacité</span>
+<h4>TSES / ESEPE — Sentiment d'efficacité des enseignants</h4>
+<p>Mesure la conviction de pouvoir agir dans trois domaines : engagement des élèves, stratégies d'enseignement et gestion de classe. L'ESEPE est la traduction française de la TSES (<em>Teachers' Sense of Efficacy Scale</em>).</p>
+<p><strong>Format :</strong> 24 questions, ou 12 en version courte.</p>
+<p class="gloss-ref">Tschannen-Moran &amp; Hoy (2001) ; De Stercke et al. (2014)</p>
 </div>
-<div class="glossaire-entry" data-tags="ressources personnelles professionnelles cartographie cinq catégories">
-<span class="g-tag">Psychologie du travail</span>
-<h4>Ressources personnelles et professionnelles</h4>
-<p>Distinction utilisée dans la cartographie des ressources : les ressources <em>personnelles</em> (forces, valeurs, santé) relèvent de l'individu, les <em>professionnelles</em> (formation, pratiques, outils) relèvent du métier. On y ajoute les ressources relationnelles, institutionnelles et externes.</p>
+<div class="glossaire-entry" data-tags="échelle questionnaire test mesure CD-RISC résilience Connor Davidson">
+<span class="g-tag">Résilience</span>
+<h4>CD-RISC — Échelle de résilience de Connor-Davidson</h4>
+<p>Mesure la capacité à faire face et à rebondir après une difficulté. Échelle générale, qui n'est pas propre à l'enseignement.</p>
+<p><strong>Format :</strong> 25 questions, ou 10 en version courte (CD-RISC-10).</p>
+<p class="gloss-ref">Connor &amp; Davidson (2003) ; Campbell-Sills &amp; Stein (2007)</p>
 </div>
-<div class="glossaire-entry" data-tags="réseau soutien social collègues entourage ressources relationnelles">
-<span class="g-tag">Ressources · Relation</span>
-<h4>Réseau de soutien</h4>
-<p>Ensemble des personnes (collègues, direction, proches, professionnels) sur lesquelles on peut compter pour obtenir de l'aide, du conseil ou du réconfort. C'est une ressource relationnelle majeure de la résilience : l'isolement aggrave l'épuisement, le lien protège.</p>
+<div class="glossaire-entry" data-tags="échelle questionnaire test mesure TPFRS résilience facteurs protection Daniilidou">
+<span class="g-tag">Résilience</span>
+<h4>TPFRS — Facteurs de protection de la résilience enseignante</h4>
+<p>Évalue six facteurs, personnels et liés à l'environnement, qui protègent la résilience des enseignants (<em>Teachers' Protective Factors of Resilience Scale</em>).</p>
+<p><strong>Format :</strong> Autoquestionnaire destiné aux enseignants.</p>
+<p class="gloss-ref">Daniilidou &amp; Platsidou (2024)</p>
 </div>
-<div class="glossaire-entry" data-tags="analyse pratiques réflexive groupe co-développement formation">
-<span class="g-tag">Formation · Pratique</span>
-<h4>Analyse de pratiques</h4>
-<p>Démarche collective où des professionnels examinent ensemble des situations vécues pour en tirer des apprentissages. En s'appuyant sur le regard des pairs, elle développe la réflexivité et rompt l'isolement. Proche du co-développement et du mentorat.</p>
+<div class="glossaire-entry" data-tags="échelle questionnaire test mesure ERQ émotion régulation réévaluation suppression Gross">
+<span class="g-tag">Émotions</span>
+<h4>ERQ — Questionnaire de régulation des émotions</h4>
+<p>Compare deux façons habituelles de réguler ses émotions : la réévaluation (changer son regard sur la situation) et la suppression (ne pas montrer ce que l'on ressent). Voir le Module 4.</p>
+<p><strong>Format :</strong> 10 questions, de 1 à 7 : 6 sur la réévaluation et 4 sur la suppression.</p>
+<p class="gloss-ref">Gross &amp; John (2003)</p>
 </div>
-<div class="glossaire-entry" data-tags="apprentissage visible Hattie effet enseignement efficace meta-analyse">
-<span class="g-tag">Recherche · Pédagogie</span>
-<h4>Apprentissage visible</h4>
-<p>Concept de Hattie (<em>Visible Learning</em>) issu de méta-analyses : l'apprentissage est optimal quand l'enseignant·e rend visibles les objectifs et les critères de réussite, et quand l'élève devient acteur·rice de ses propres progrès. Met en avant les pratiques à fort effet.</p>
+<div class="glossaire-entry" data-tags="échelle questionnaire test mesure DERS émotion régulation Gratz Roemer">
+<span class="g-tag">Émotions</span>
+<h4>DERS — Difficultés de régulation des émotions</h4>
+<p>Repère ce qui gêne la régulation des émotions, par exemple le manque d'acceptation, la difficulté à identifier ce que l'on ressent ou à contrôler ses impulsions.</p>
+<p><strong>Format :</strong> 36 questions réparties en six dimensions.</p>
+<p class="gloss-ref">Gratz &amp; Roemer (2004)</p>
 </div>
-<div class="glossaire-entry" data-tags="amygdale peur émotion stress menace cerveau limbique">
-<span class="g-tag">Neurosciences · Fondamental</span>
-<h4>Amygdale</h4>
-<p>Structure en amande au cœur du système limbique, spécialisée dans la détection des menaces et la régulation de la peur et des émotions négatives. Activée en contexte de stress, elle peut court-circuiter l'accès au cortex préfrontal via la <em>voie courte thalamo-amygdalienne</em> (LeDoux, 1996) — plus rapide que le traitement conscient. En classe, une amygdale sur-activée (chez l'élève ou l'enseignant) signale un mode de survie incompatible avec les apprentissages.</p>
+<div class="glossaire-entry" data-tags="échelle questionnaire test mesure CSE CSÉ compétences socio-émotionnelles Ben Alaya Gaudreau">
+<span class="g-tag">Émotions</span>
+<h4>CSE des enseignants — questionnaire francophone</h4>
+<p>Questionnaire en français sur les compétences socio-émotionnelles des enseignants. Les ressources personnelles du dépistage s'appuient sur ces travaux.</p>
+<p><strong>Format :</strong> Autoquestionnaire destiné aux enseignants.</p>
+<p class="gloss-ref">Ben Alaya, Frenette &amp; Gaudreau (2024)</p>
 </div>
-<div class="glossaire-entry" data-tags="hippocampe mémoire apprentissage BDNF plasticité stress">
-<span class="g-tag">Neurosciences · Mémoire</span>
-<h4>Hippocampe</h4>
-<p>Structure cérébrale essentielle à la consolidation de la mémoire épisodique et à l'apprentissage. Sa plasticité synaptique se renforce lors d'activités réductrices de stress (Davidson &amp; McEwen, 2012). Le stress chronique réduit la production de BDNF (facteur neurotrophique) dans l'hippocampe, dégradant la capacité à encoder et consolider les informations. C'est l'un des mécanismes par lesquels un environnement sécurisant favorise directement les apprentissages.</p>
+<div class="glossaire-entry" data-tags="échelle questionnaire test mesure STRS relation élève Pianta">
+<span class="g-tag">Relation</span>
+<h4>STRS — Relation enseignant-élève</h4>
+<p>Décrit la relation avec un élève précis, vue par l'enseignant·e : proximité, conflit et dépendance (<em>Student-Teacher Relationship Scale</em>).</p>
+<p><strong>Format :</strong> 28 questions, de 1 à 5. Il existe une version courte.</p>
+<p class="gloss-ref">Pianta (2001)</p>
 </div>
-<div class="glossaire-entry" data-tags="insula intéroception corps cognition émotion anxiété régulation">
-<span class="g-tag">Neurosciences · Stress</span>
-<h4>Insula</h4>
-<p>Zone cérébrale profonde jouant le rôle de voie de communication entre le corps et la cognition. Siège central de l'<em>intéroception</em> — la perception des signaux internes (rythme cardiaque, tension musculaire, sensations viscérales). Une activité anormale de l'insula est associée à l'anxiété et à la dépression. Reconnaître ses signaux internes via l'insula est le premier pas de la gestion du stress (Fahim, 2022) et rejoint les marqueurs somatiques de Damasio.</p>
+<div class="glossaire-entry" data-tags="échelle questionnaire test mesure bien-être travail Dagenais-Desmarais">
+<span class="g-tag">Bien-être</span>
+<h4>Bien-être psychologique au travail</h4>
+<p>Décrit cinq dimensions : adéquation interpersonnelle, épanouissement, volonté d'engagement, reconnaissance perçue et sentiment de compétence. Voir le Module 9.</p>
+<p><strong>Format :</strong> Autoquestionnaire destiné aux adultes au travail.</p>
+<p class="gloss-ref">Dagenais-Desmarais (2010)</p>
 </div>
-<div class="glossaire-entry" data-tags="BDNF facteur neurotrophique hippocampe stress plasticité cerveau">
-<span class="g-tag">Neurosciences · Stress</span>
-<h4>BDNF (Brain-Derived Neurotrophic Factor)</h4>
-<p>Protéine neurotrophique qui favorise la survie, la croissance et la plasticité des neurones, particulièrement dans l'hippocampe. Le stress chronique en réduit la production, altérant la mémoire et l'apprentissage. À l'inverse, l'activité physique, le sommeil réparateur et les environnements émotionnellement sécurisants stimulent la synthèse de BDNF — fournissant un substrat biologique aux pratiques de bien-être enseignant.</p>
 </div>
-<div class="glossaire-entry" data-tags="intéroception perception interne corps signaux émotions régulation">
-<span class="g-tag">Neurosciences · Stress</span>
-<h4>Intéroception</h4>
-<p>Capacité à percevoir et interpréter les signaux internes du corps : rythme cardiaque, respiration, tension musculaire, sensations viscérales. L'intéroception, relayée notamment par l'insula, est un mécanisme fondamental de la régulation émotionnelle. Développer cette conscience corporelle — étape 2 de la recette en 7 étapes de Fahim (2022) — permet de détecter les premiers signaux de stress avant qu'ils n'atteignent le stade d'épuisement.</p>
-</div>
-<div class="glossaire-entry" data-tags="Go/NoGo Fahim programme stress gestion régulation émotionnelle formation">
-<span class="g-tag">Neurosciences · Formation</span>
-<h4>Go/NoGo® — Programme Fahim (2022)</h4>
-<p>Programme de formation en neurosciences du stress et de la régulation émotionnelle développé par Dr. Cherine Fahim (Endoxa Neuroscience). Integre les apports de l'insula, des marqueurs somatiques (Damasio), de la mémoire épisodique et de la relaxation neurobiologique. Comprend la <em>recette en 7 étapes</em> de gestion du stress, les modèles TéCOOL® (régulation émotionnelle) et MIO® (modèle interne opératoire). Fil conducteur du Module 4 de cette plateforme.</p>
-</div>
+</section>
+<section class="gloss-theme" id="theme-sigles">
+<h3>Sigles et acronymes</h3>
+<h4 class="gloss-sous">Concepts et méthodes</h4>
+<dl class="sigles">
+<div class="glossaire-entry sigle"><dt>AAR</dt><dd>Accueillir, Ancrer, Rediriger. Protocole face à un élève en crise émotionnelle (Module 9).</dd></div>
+<div class="glossaire-entry sigle"><dt>ABC</dt><dd>Antécédent, comportement, conséquence. Grille pour observer un comportement et comprendre ce qui le déclenche et l'entretient.</dd></div>
+<div class="glossaire-entry sigle"><dt>AFC</dt><dd>Analyse fonctionnelle du comportement. Démarche qui cherche à quoi sert un comportement pour l'élève.</dd></div>
+<div class="glossaire-entry sigle"><dt>CAP</dt><dd>Communauté d'apprentissage professionnelle. Groupe de collègues qui analysent et améliorent ensemble leurs pratiques (Module 7).</dd></div>
+<div class="glossaire-entry sigle"><dt>CASEL</dt><dd><em>Collaborative for Academic, Social, and Emotional Learning</em>. Cadre de référence des compétences socio-émotionnelles.</dd></div>
+<div class="glossaire-entry sigle"><dt>C.E.F.E.R.</dt><dd>Calme, Exigeant, Ferme, Encourageant, Respect de la dignité. Cinq caractéristiques de l'adulte bienveillant (Beaumont).</dd></div>
+<div class="glossaire-entry sigle"><dt>CNV</dt><dd>Communication non violente. Exprimer ses besoins sans jugement ni accusation (Module 5). Voir aussi OSBD.</dd></div>
+<div class="glossaire-entry sigle"><dt>CSE / CSÉ</dt><dd>Compétences socio-émotionnelles, ou sociales et émotionnelles. Conscience de soi, régulation des émotions et relation aux autres.</dd></div>
+<div class="glossaire-entry sigle"><dt>CUA / UDL</dt><dd>Conception universelle de l'apprentissage (<em>Universal Design for Learning</em>). Prévoir dès le départ plusieurs façons d'apprendre, plutôt qu'adapter après coup (Module 8).</dd></div>
+<div class="glossaire-entry sigle"><dt>HPA</dt><dd>Axe hypothalamo-hypophyso-surrénalien. Circuit de la réponse au stress. Voir « Axe HPA » et « Cortisol ».</dd></div>
+<div class="glossaire-entry sigle"><dt>OSBD</dt><dd>Observation, Sentiment, Besoin, Demande. Les quatre étapes de la CNV (Rosenberg).</dd></div>
+<div class="glossaire-entry sigle"><dt>PBIS</dt><dd><em>Positive Behavioral Interventions and Supports</em>. Approche d'école qui enseigne et renforce les comportements positifs.</dd></div>
+<div class="glossaire-entry sigle"><dt>PERMA</dt><dd>Émotions positives, Engagement, Relations, Sens (<em>Meaning</em>), Accomplissement. Cinq déterminants du bien-être (Seligman).</dd></div>
+<div class="glossaire-entry sigle" id="g-presence"><dt>PRÉSENCE</dt><dd>Prédisposition génétique et épigénétique · Réseaux de neurones · Élagage synaptique (enfance) · Synchronisation cérébrale · Élagage synaptique (adolescence) · Neuroplasticité · Conscience · Et le libre arbitre. Modèle de Fahim (2022), cadre de référence du parcours.</dd></div>
+<div class="glossaire-entry sigle" id="g-sep"><dt>SEP</dt><dd>Sentiment d'efficacité personnelle (Bandura). Conviction de pouvoir réussir une tâche.</dd></div>
+<div class="glossaire-entry sigle"><dt>SMART</dt><dd>Spécifique, Mesurable, Atteignable, Réaliste, Temporel. Critères d'un objectif clair.</dd></div>
+<div class="glossaire-entry sigle"><dt>T1 / T2</dt><dd>Temps 1 et Temps 2. Premier dépistage, puis second quelques mois plus tard pour mesurer l'évolution.</dd></div>
+<div class="glossaire-entry sigle"><dt>TAD</dt><dd>Théorie de l'autodétermination (Deci &amp; Ryan). Trois besoins fondamentaux : autonomie, compétence, appartenance.</dd></div>
+<div class="glossaire-entry sigle"><dt>TCC</dt><dd>Thérapie cognitive et comportementale. Approche fondée sur le lien entre pensées, émotions et comportements.</dd></div>
+<div class="glossaire-entry sigle"><dt>TDAH</dt><dd>Trouble du déficit de l'attention avec ou sans hyperactivité. Trouble neurodéveloppemental.</dd></div>
+<div class="glossaire-entry sigle"><dt>TND</dt><dd>Trouble neurodéveloppemental. Catégorie regroupant les troubles qui affectent le développement du système nerveux et se manifestent tôt dans la vie : TDAH, trouble du spectre de l'autisme (TSA), troubles spécifiques des apprentissages (dyslexie, dysorthographie, dyscalculie, dyspraxie, dysphasie), trouble développemental de la coordination, etc. Ces troubles touchent fréquemment les fonctions exécutives et nécessitent un étayage pédagogique adapté plutôt que des sanctions.</dd></div>
+<div class="glossaire-entry sigle"><dt>ToM</dt><dd>Théorie de l'esprit (<em>Theory of Mind</em>). Capacité à comprendre ce que l'autre pense ou ressent.</dd></div>
+<div class="glossaire-entry sigle"><dt>TSA</dt><dd>Trouble du spectre de l'autisme. Trouble neurodéveloppemental : particularités de la communication sociale et intérêts restreints.</dd></div>
+</dl>
+<h4 class="gloss-sous">Institutions et formation</h4>
+<dl class="sigles">
+<div class="glossaire-entry sigle"><dt>CDTEA</dt><dd>Centre pour le développement et la thérapie de l'enfant et de l'adolescent (Valais).</dd></div>
+<div class="glossaire-entry sigle"><dt>CESH</dt><dd>Centre d'études sur le stress humain (Québec).</dd></div>
+<div class="glossaire-entry sigle"><dt>CNIPE</dt><dd>Carrefour national de l'insertion professionnelle en enseignement (Québec).</dd></div>
+<div class="glossaire-entry sigle"><dt>CQJDC</dt><dd>Comité québécois pour les jeunes en difficulté de comportement.</dd></div>
+<div class="glossaire-entry sigle"><dt>CTREQ / RIRE</dt><dd>Centre de transfert pour la réussite éducative du Québec, et son Réseau d'information pour la réussite éducative.</dd></div>
+<div class="glossaire-entry sigle"><dt>HEP-VS</dt><dd>Haute école pédagogique du Valais.</dd></div>
+<div class="glossaire-entry sigle"><dt>HES-SO</dt><dd>Haute école spécialisée de Suisse occidentale.</dd></div>
+<div class="glossaire-entry sigle"><dt>INRS</dt><dd>Institut national de recherche et de sécurité (France).</dd></div>
+<div class="glossaire-entry sigle"><dt>IST</dt><dd>Institut universitaire romand de santé au travail.</dd></div>
+<div class="glossaire-entry sigle"><dt>MOOC</dt><dd><em>Massive Open Online Course</em>. Cours en ligne ouvert à tous.</dd></div>
+<div class="glossaire-entry sigle"><dt>PER</dt><dd>Plan d'études romand.</dd></div>
+<div class="glossaire-entry sigle"><dt>RE21</dt><dd>Réseau d'écoles 21 : écoles engagées pour la santé et la durabilité.</dd></div>
+<div class="glossaire-entry sigle"><dt>SER</dt><dd>Syndicat des enseignants romands.</dd></div>
+</dl>
+</section>
 </div>
 
 </div>
@@ -1546,7 +1658,7 @@ Trois principes encadrent l'usage de la démarche, y compris en contexte d'étab
 <div class="biblio-entry">Maslach, C., &amp; Leiter, M. P. (1997). <em>The Truth About Burnout: How Organizations Cause Personal Stress and What to Do About It.</em> San Francisco : Jossey-Bass.</div>
 <div class="biblio-entry">Maslach, C., &amp; Leiter, M. P. (2016). Understanding the burnout experience: Recent research and its implications for psychiatry. <em>World Psychiatry, 15</em>(2), 103–111. <a href="https://doi.org/10.1002/wps.20311" rel="noopener noreferrer" target="_blank">https://doi.org/10.1002/wps.20311</a></div>
 <div class="biblio-entry">Wenger, E. (1998). <em>Communities of practice: Learning, meaning, and identity.</em> Cambridge : Cambridge University Press.</div>
-<div class="biblio-entry">Pianta, R. C. (2008). <em>Student-Teacher Relationship Scale (STRS).</em> Psychological Assessment Resources.</div>
+<div class="biblio-entry">Pianta, R. C. (2001). <em>Student-Teacher Relationship Scale (STRS).</em> Psychological Assessment Resources.</div>
 <div class="biblio-entry">Porges, S. W. (2011). <em>The polyvagal theory: Neurophysiological foundations of emotions, attachment, communication, and self-regulation.</em> New York, NY : W. W. Norton.</div>
 <div class="biblio-entry">Schön, D. A. (1983). <em>The Reflective Practitioner.</em> Basic Books.</div>
 <div class="biblio-entry">Seligman, M. E. P. (2011). <em>Flourish: A visionary new understanding of happiness and well-being.</em> New York : Free Press.</div>
@@ -1566,7 +1678,7 @@ Trois principes encadrent l'usage de la démarche, y compris en contexte d'étab
 <div class="biblio-entry">Casey, B. J., Jones, R. M., &amp; Hare, T. A. (2008). The adolescent brain. <em>Annals of the New York Academy of Sciences, 1124</em>, 111–126. <a href="https://doi.org/10.1196/annals.1440.010" rel="noopener noreferrer" target="_blank">doi:10.1196/annals.1440.010</a></div>
 <div class="biblio-entry">Campbell-Sills, L., &amp; Stein, M. B. (2007). Psychometric analysis and refinement of the Connor-Davidson Resilience Scale (CD-RISC): Validation of the 10-item measure of resilience. <em>Journal of Traumatic Stress, 20(6)</em>, 1019–1028.</div>
 <div class="biblio-entry">Connor, K. M., &amp; Davidson, J. R. T. (2003). Development of a new resilience scale. <em>Depression and Anxiety, 18(2)</em>, 76–82.</div>
-<div class="biblio-entry">Daniilidou, A., &amp; Platsidou, M. (2024). Teachers' Personal Factors Resilience Scale. <em>Educational Psychology, 44(1).</em></div>
+<div class="biblio-entry">Daniilidou, A., &amp; Platsidou, M. (2024). Teachers' Protective Factors of Resilience Scale: Factorial structure, validity and reliability issues. <em>European Journal of Contemporary Education and E-Learning, 2</em>(1), 177–192.</div>
 <div class="biblio-entry">Davidson, R. J. et McEwen, B. S. (2012). Social influences on neuroplasticity. <em>Nature Neuroscience, 15(5)</em>, 689-695. <a href="https://doi.org/10.1038/nn.3093" rel="noopener noreferrer" target="_blank">doi:10.1038/nn.3093</a></div>
 <div class="biblio-entry">Draganski, B., Gaser, C., Busch, V., Schuierer, G., Bogdahn, U., &amp; May, A. (2004). Neuroplasticity: Changes in grey matter induced by training. <em>Nature, 427</em>, 311–312.</div>
 <div class="biblio-entry">Hatfield, E., Cacioppo, J. T., &amp; Rapson, R. L. (1993). Emotional contagion. <em>Current Directions in Psychological Science, 2</em>(3), 96–99.</div>
@@ -1597,11 +1709,11 @@ Trois principes encadrent l'usage de la démarche, y compris en contexte d'étab
 <div class="biblio-entry">Gu, Q., &amp; Day, C. (2013). Challenges to teacher resilience. <em>British Educational Research Journal, 39(1)</em>, 22–44.</div>
 <div class="biblio-entry">Ochsner, K. N., &amp; Gross, J. J. (2005). The cognitive control of emotion. <em>Trends in Cognitive Sciences, 9(5)</em>, 242–249. <a href="https://doi.org/10.1016/j.tics.2005.03.010" rel="noopener noreferrer" target="_blank">doi:10.1016/j.tics.2005.03.010</a></div>
 <div class="biblio-entry">Pajares, M. F. (1992). Teachers’ beliefs and educational research: Cleaning up a messy construct. <em>Review of Educational Research, 62</em>(3), 307–332.</div>
-    Tims, M., Bakker, A. B., &amp; Derks, D. (2012). Development of the job crafting scale. <em>Journal of Vocational Behavior, 80(1)</em>, 173–186.</div>
+<div class="biblio-entry">Tims, M., Bakker, A. B., &amp; Derks, D. (2012). Development of the job crafting scale. <em>Journal of Vocational Behavior, 80(1)</em>, 173–186.</div>
 <div class="biblio-entry">Théorêt, M., et Leroux, M. (2014). La résilience éducationnelle. <em>Revue canadienne de l'éducation, 37(2)</em>, 1–18.</div>
 <div class="biblio-entry">Tschannen-Moran, M., Woolfolk Hoy, A. et Hoy, W. K. (1998). Teacher efficacy: Its meaning and measure. <em>Review of Educational Research, 68(2)</em>, 202–248.</div>
 <div class="biblio-entry">Tschannen-Moran, M., &amp; Hoy, A. W. (2001). Teacher efficacy: Capturing an elusive construct. <em>Teaching and Teacher Education, 17(7)</em>, 783–805.</div>
-<div class="biblio-entry">Woodcock, S., &amp; Tournaki, N. (2025). Scale of Educational Teaching Self-efficacy (SETS). <em>Teaching and Teacher Education, 145.</em></div>
+<div class="biblio-entry">Woodcock, S., Tournaki, N., &amp; Ehrich, J. (2025). Teacher self-efficacy: Validating a new measurement scale to capture the elusive construct. <em>British Educational Research Journal, 51</em>(5), 2229–2255.</div>
 </div>
 </div>
 <div class="biblio-group">
@@ -1617,6 +1729,7 @@ Trois principes encadrent l'usage de la démarche, y compris en contexte d'étab
 <div class="biblio-entry">Viac, C., &amp; Fraser, P. (2020). Teachers' well-being: A framework for data collection and analysis. <em>OECD Education Working Papers, No. 213.</em> OECD Publishing. <a href="https://doi.org/10.1787/c36fc9d3-en" rel="noopener noreferrer" target="_blank">doi:10.1787/c36fc9d3-en</a></div>
 <div class="biblio-entry">Doré-Côté, A. (2006). <em>Relation entre le style de communication interpersonnelle de l'enseignant, la relation de bienveillance, l'engagement de l'élève et le risque de décrochage chez les élèves de la troisième secondaire.</em> Thèse de doctorat inédite, Université du Québec à Trois-Rivières (UQTR). [Fondements empiriques du style de communication enseignant et de la relation maître-élève — composante S du modèle PRÉSENCE]</div>
 <div class="biblio-entry">Potvin, P., Fortin, L., Marcotte, D., Royer, É., &amp; Deslandes, R. (2007). <em>Guide de prévention du décrochage scolaire.</em> CTREQ, Québec. [Relation maître-élève, bienveillance et engagement scolaire — facteurs de protection contre le décrochage]</div>
+</div>
 </div>
 </div>
 
@@ -1639,7 +1752,7 @@ Trois principes encadrent l'usage de la démarche, y compris en contexte d'étab
       Florence Griessen et Guillaume Roduit · 2026<br>
       En collaboration avec Dr. Cherine Fahim, CAS en neurosciences de l'éducation, Université de Fribourg et Endoxa Neuroscience.
     </div>
-    <div style="margin-top:8px;font-size:.72rem;opacity:.7;">Dernière mise à jour : 7 septembre 2026</div>
+    <div style="margin-top:8px;font-size:.72rem;opacity:.7;">Dernière mise à jour : <span data-maj>22 décembre 2026</span></div>
   </div>
 </footer>
 
@@ -1661,11 +1774,19 @@ if (_tab) _tab.click();
 
 // Recherche glossaire
 function filterGlossaire(q){
-  q = q.trim().toLowerCase();
-  document.querySelectorAll('.glossaire-entry').forEach(function(item){
-    var txt = (item.textContent + ' ' + (item.dataset.tags || '')).toLowerCase();
-    item.style.display = txt.indexOf(q) !== -1 ? '' : 'none';
+  var net = function(t){ return t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(); };
+  q = net(q.trim());
+  var total = 0;
+  document.querySelectorAll('.gloss-theme').forEach(function(theme){
+    var n = 0;
+    theme.querySelectorAll('.glossaire-entry').forEach(function(item){
+      var ok = net(item.textContent + ' ' + (item.dataset.tags || '')).indexOf(q) !== -1;
+      item.hidden = !ok; if (ok) n++;
+    });
+    theme.querySelectorAll('.gloss-sous').forEach(function(t){ t.hidden = !t.nextElementSibling.querySelector('.glossaire-entry:not([hidden])'); });
+    theme.hidden = !n; total += n;
   });
+  document.getElementById('gloss-vide').hidden = total > 0;
 }
 </script>
 
@@ -1679,7 +1800,7 @@ function filterGlossaire(q){
   'use strict';
 
   // ── Configuration ──────────────────────────────────────────────
-  var HEP_CONFIG_URL = 'hep-config.json?v=20261222-5'; // relatif au fichier HTML
+  var HEP_CONFIG_URL = 'hep-config.json?v=20261222-7'; // relatif au fichier HTML
   var _hepConfig = null;
   var _hepPassword = null;
 
@@ -2036,7 +2157,7 @@ function toggleFaq(qEl){
 }
 </script>
 
-<script src="autoformation.js?v=20261222-5"></script>
+<script src="autoformation.js?v=20261222-7"></script>
 
 <script>
 // Mise à jour de la barre de progression
@@ -2063,7 +2184,7 @@ function openAutSearch(){
   document.getElementById('aut-search-modal').classList.add('open');
   setTimeout(() => document.getElementById('aut-search-input').focus(), 100);
   if (!autSearchIndex) {
-    fetch('aut-search-index.json?v=20261222-5')
+    fetch('aut-search-index.json?v=20261222-7')
       .then(r => r.json())
       .then(data => { autSearchIndex = data; })
       .catch(e => console.warn('Index recherche indisponible:', e));
