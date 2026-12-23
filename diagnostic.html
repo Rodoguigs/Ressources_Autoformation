@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="polices.css?v=20261222-9">
+<link rel="stylesheet" href="polices.css?v=20261223-1">
 <script>
 (function() {
   try {
@@ -698,7 +698,7 @@ a.diag-btn-secondary{color:var(--accent3)}
 [data-theme="dark"] .gloss-term.tip-below .gloss-tip::after{border-top-color:transparent;border-bottom-color:#2a2d36;}
 .gloss-tip.tip-below .gloss-tip-box::after{top:auto;bottom:100%;border-top-color:transparent;border-bottom-color:var(--text-strong);}
 </style>
-<link rel="stylesheet" href="autoformation.css?v=20261222-9">
+<link rel="stylesheet" href="autoformation.css?v=20261223-1">
 </head>
 <body class="p-depistage">
 <a href="#main" class="skip-link">Aller au contenu principal</a>
@@ -796,8 +796,8 @@ a.diag-btn-secondary{color:var(--accent3)}
       <span class="ms-sub">8 questions · ~5 min</span>
     </button>
     <button class="mode-selector-btn" data-mode="approfondi" onclick="switchMode('approfondi')">
-      <span>Version approfondie (recommandée)</span>
-      <span class="ms-sub">89 items · ~20 min</span>
+      <span>Version approfondie</span>
+      <span class="ms-sub">89 items · ~20 min · bilan complet</span>
     </button>
   </div>
 
@@ -909,7 +909,7 @@ a.diag-btn-secondary{color:var(--accent3)}
     <div>Plateforme d'autoformation à la résilience professionnelle enseignante · HEP-VS</div>
     <div style="margin-top:10px;font-size:.76rem;opacity:.85;">
       Florence Griessen et Guillaume Roduit · 2026<br>
-      En collaboration avec Dr. Cherine Fahim, CAS en neurosciences de l'éducation, Université de Fribourg et Endoxa Neuroscience.
+      En collaboration avec la Dre Cherine Fahim, CAS en neurosciences de l'éducation, Université de Fribourg et Endoxa Neuroscience.
     </div>
     <div style="margin-top:8px;font-size:.72rem;opacity:.7;">Dernière mise à jour : <span data-maj>22 décembre 2026</span></div>
   </div>
@@ -945,7 +945,7 @@ var COMPOSANTES = [
     labels: ['Peu accordé·e','Très accordé·e'], mods:[5,4] },
   { key:'E1', lettre:'É', label:'Élagage', color:'#3a7536', sous:'Développement des compétences clés',
     def:"Élagage synaptique de l'enfance (2-6 ans) : le cerveau élimine les connexions peu stimulées et renforce les plus actives — fenêtre de plasticité maximale.", anchor:'presence-E1',
-    rapide: "Vous sentez-vous compétent·e dans les six ingrédients de la gestion de classe (climat, attentes, comportements, engagement, apprentissage, soutien) ?",
+    rapide: "Vous sentez-vous compétent·e dans les six ingrédients de la gestion de classe (la personne enseignante, les ressources, les attentes, les relations, l'engagement, les comportements) ?",
     labels: ['En difficulté',"Très à l'aise"], mods:[3,8] },
   { key:'S', lettre:'S', label:'Synchronisation', color:'#946000', sous:'Régulation émotionnelle, sécurité affective',
     def:"Les cerveaux se synchronisent en interaction : le calme de l'enseignant·e se propage neurobiologiquement à la classe.", anchor:'presence-S',
@@ -2103,7 +2103,7 @@ function ouvrirSelonAncre(){
    ═══════════════════════════════════════════════════════════════ */
 (function(){
   'use strict';
-  var HEP_CONFIG_URL = 'hep-config.json?v=20261222-9';
+  var HEP_CONFIG_URL = 'hep-config.json?v=20261223-1';
   var _hepConfig = null, _hepPassword = null;
 
   function getUserMode(){ try { var data = localStorage.getItem('aut_user_mode'); if (!data) return { mode: 'personal', name: '' }; return JSON.parse(data); } catch(e) { return { mode: 'personal', name: '' }; } }
@@ -2236,7 +2236,7 @@ function ouvrirSelonAncre(){
 })();
 </script>
 
-<script src="autoformation.js?v=20261222-9"></script>
+<script src="autoformation.js?v=20261223-1"></script>
 
 <script>
 // Mise à jour de la barre de progression
@@ -2263,7 +2263,7 @@ function openAutSearch(){
   document.getElementById('aut-search-modal').classList.add('open');
   setTimeout(() => document.getElementById('aut-search-input').focus(), 100);
   if (!autSearchIndex) {
-    fetch('aut-search-index.json?v=20261222-9')
+    fetch('aut-search-index.json?v=20261223-1')
       .then(r => r.json())
       .then(data => { autSearchIndex = data; })
       .catch(e => console.warn('Index recherche indisponible:', e));

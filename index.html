@@ -15,7 +15,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="polices.css?v=20261222-9">
+<link rel="stylesheet" href="polices.css?v=20261223-1">
 <style>
 .skip-link{position:absolute;left:-999px;top:0;z-index:1000;background:var(--accent3,#533483);color:#fff;padding:10px 18px;border-radius:0 0 8px 0;font-weight:600;text-decoration:none;}
 .skip-link:focus{left:0;}
@@ -1320,7 +1320,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 </style>
 
 <style>@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style>
-<link rel="stylesheet" href="autoformation.css?v=20261222-9">
+<link rel="stylesheet" href="autoformation.css?v=20261223-1">
 </head>
 <body class="p-accueil">
 <a href="#main" class="skip-link">Aller au contenu principal</a>
@@ -1413,7 +1413,6 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <div>
       <h1 class="hero-title">La résilience professionnelle enseignante, pas à pas</h1>
       <p class="hero-sub">Faites le point sur vos ressources, repérez vos priorités et travaillez durablement votre bien-être professionnel, à votre rythme. La démarche s'appuie sur le modèle PRÉSENCE (Fahim, 2022).</p>
-      <p class="hero-duree">9 modules, environ 6h25 pour le parcours essentiel, sans la lecture des Cadres de référence (<a href="modules.html#temps-a-prevoir">détail par module</a>).</p>
       <div id="certificate-cta" style="display:none;margin-top:14px;">
     <div id="bilan-cta-hep" style="display:none;margin-bottom:10px;">
       <button class="mode-btn mode-btn-secondary" onclick="window.openBilanReflexif()" style="display:inline-flex;align-items:center;gap:8px;">
@@ -1441,6 +1440,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <a href="diagnostic.html" id="aut-welcome-cta" class="aut-welcome-cta">
       Commencer →
     </a>
+    <a href="diagnostic.html" id="aut-welcome-second" class="aut-welcome-second" hidden>Faire le dépistage tout de suite</a>
   </div>
 </div>
   </div>
@@ -1454,7 +1454,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 
 <!-- ─── Section : Comment commencer (trois portes d'entrée) ─── -->
 <div class="volets-intro">
-  <h2 id="parcours">Un parcours en quatre volets</h2>
+  <h2 id="parcours" tabindex="-1">Un parcours en quatre volets</h2>
   <p>Chaque volet prépare le suivant, et la plateforme vous indique toujours la suite. Rien n'est verrouillé : arrêtez-vous et reprenez quand vous voulez.</p>
 </div>
 
@@ -1500,7 +1500,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     </span>
   </a>
 </section>
-<p class="parcours-raccourcis">Vous préférez un rythme semaine par semaine&nbsp;? <a href="demarche.html">La démarche en 7 étapes</a> répartit les mêmes modules, dans le même ordre, sur un calendrier.<br>Vous avez déjà un thème en tête&nbsp;? <a href="modules.html#modules-grid">Ouvrez directement un module</a>.</p>
+<p class="parcours-raccourcis">9 modules, environ 6h25 pour le parcours essentiel, sans la lecture des Cadres de référence (<a href="modules.html#temps-a-prevoir">détail par module</a>).<br>Vous préférez un rythme semaine par semaine&nbsp;? <a href="demarche.html">La démarche en 7 étapes</a> répartit les mêmes modules, dans le même ordre, sur un calendrier.<br>Vous avez déjà un thème en tête&nbsp;? <a href="modules.html#modules-grid">Ouvrez directement un module</a>.</p>
 <!-- ─── Section : Pourquoi développer la résilience ─── -->
 <div style="padding:16px 24px 0;"><section class="pourquoi-section">
   <div class="pourquoi-wrapper">
@@ -1593,6 +1593,8 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 
 
 
+<div class="accueil-suite" data-parcours="prochaine"></div>
+
 <section class="section-secondary">
   <h2>Ressources et approfondissements</h2>
   <div class="menu-secondaire">
@@ -1608,7 +1610,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
         <svg class="icon icon-lg"><use href="#i-trend"/></svg>
       </div>
       <div class="menu-card-title">Suivi et bilan</div>
-      <div class="menu-card-desc">Historique de progression, suivi longitudinal de vos dépistages, cas pratiques et bilan post-parcours.</div>
+      <div class="menu-card-desc">Votre progression, l'historique de vos dépistages, votre plan d'action et le bilan de fin de parcours.</div>
     </a>
     <a href="bibliotheque.html" class="menu-card menu-biblio">
       <div class="menu-card-icon">
@@ -1661,7 +1663,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <div>Plateforme d'autoformation à la résilience professionnelle enseignante · HEP-VS</div>
     <div style="margin-top:10px;font-size:.76rem;opacity:.85;">
       Florence Griessen et Guillaume Roduit · 2026<br>
-      En collaboration avec Dr. Cherine Fahim, CAS en neurosciences de l'éducation, Université de Fribourg et Endoxa Neuroscience.
+      En collaboration avec la Dre Cherine Fahim, CAS en neurosciences de l'éducation, Université de Fribourg et Endoxa Neuroscience.
     </div>
     <div style="margin-top:8px;font-size:.72rem;opacity:.7;">Dernière mise à jour : <span data-maj>22 décembre 2026</span></div>
   </div>
@@ -1708,7 +1710,7 @@ window.addEventListener('DOMContentLoaded', function(){
   'use strict';
 
   // ── Configuration ──────────────────────────────────────────────
-  var HEP_CONFIG_URL = 'hep-config.json?v=20261222-9'; // relatif au fichier HTML
+  var HEP_CONFIG_URL = 'hep-config.json?v=20261223-1'; // relatif au fichier HTML
   var _hepConfig = null;
   var _hepPassword = null;
 
@@ -2361,7 +2363,7 @@ window.addEventListener('DOMContentLoaded', function(){
 })();
 
 </script>
-<script src="autoformation.js?v=20261222-9"></script>
+<script src="autoformation.js?v=20261223-1"></script>
 
 <script>
 // Bloc d'accueil personnalisé : adapte selon la progression
@@ -2405,6 +2407,15 @@ window.addEventListener('DOMContentLoaded', function(){
   desc.textContent = suite.desc;
   cta.href = suite.href;
   cta.textContent = suite.cta + ' →';
+  if (suite.href === 'diagnostic.html') {
+    // Première visite : d'abord comprendre le parcours, puis se lancer
+    eyebrow.textContent = 'Bienvenue';
+    title.textContent = 'Première visite ?';
+    desc.textContent = 'Voyez d\'abord comment le parcours s\'organise. Deux minutes de lecture suffisent.';
+    cta.href = '#parcours';
+    cta.textContent = 'Découvrir le parcours ↓';
+    document.getElementById('aut-welcome-second').hidden = false;
+  }
   if (AutParcours.depistageFait() || resume) {
     miniProgress.style.display = 'flex';
     updateRemainingTime();
@@ -2425,7 +2436,7 @@ function openAutSearch(){
   document.getElementById('aut-search-modal').classList.add('open');
   setTimeout(() => document.getElementById('aut-search-input').focus(), 100);
   if (!autSearchIndex) {
-    fetch('aut-search-index.json?v=20261222-9')
+    fetch('aut-search-index.json?v=20261223-1')
       .then(r => r.json())
       .then(data => { autSearchIndex = data; })
       .catch(e => console.warn('Index recherche indisponible:', e));
@@ -2523,43 +2534,6 @@ document.addEventListener('click',function(e){
   var d=document.getElementById('nav-plus-dropdown');
   if(w&&d&&!w.contains(e.target)) d.style.display='none';
 });
-</script>
-<script>
-/* ── Onboarding première visite ── */
-(function(){
-  var KEY='aut_onboard_done_v1';
-  var path=window.location.pathname;
-  if(path.indexOf('index.html')===-1 && path.slice(-1)!=='/' && path!=='') return;
-  if(localStorage.getItem(KEY)) return;
-  var ov=document.createElement('div');
-  ov.className='onboard-overlay';
-  ov.id='onboard-overlay';
-  ov.innerHTML='<div class="onboard-card">'
-    +'<div class="onboard-eyebrow">Bienvenue sur la plateforme</div>'
-    +'<h2 class="onboard-title">Par où commencer ?</h2>'
-    +'<p class="onboard-intro">Le parcours compte quatre volets. Suivez-les dans l\'ordre, la plateforme vous indique toujours la suite.</p>'
-    +'<div class="onboard-steps">'
-    +'<a class="onboard-step" href="diagnostic.html"><div class="onboard-step-num" style="background:var(--accent1)">1</div><div class="onboard-step-body"><div class="onboard-step-label">Dépistage PRÉSENCE</div><div class="onboard-step-desc">Identifiez vos forces et axes de développement (5 min).</div></div></a>'
-    +'<a class="onboard-step" href="fondements.html"><div class="onboard-step-num" style="background:var(--accent3)">2</div><div class="onboard-step-body"><div class="onboard-step-label">Cadres de référence</div><div class="onboard-step-desc">Les clés de lecture, à commencer par le modèle PRÉSENCE.</div></div></a>'
-    +'<a class="onboard-step" href="modules.html"><div class="onboard-step-num" style="background:var(--sage)">3</div><div class="onboard-step-body"><div class="onboard-step-label">Modules de formation</div><div class="onboard-step-desc">Neuf modules, vos priorités d\'abord.</div></div></a>'
-    +'<a class="onboard-step" href="mon-suivi.html"><div class="onboard-step-num" style="background:#9a6700">4</div><div class="onboard-step-body"><div class="onboard-step-label">Suivi et bilan</div><div class="onboard-step-desc">Mesurez le chemin parcouru et obtenez votre attestation.</div></div></a>'
-    +'</div>'
-    +'<button class="onboard-cta" onclick="window.startOnboard()">Commencer par le dépistage →</button>'
-    +'<button class="onboard-skip" onclick="window.closeOnboard()">Explorer librement</button>'
-    +'</div>';
-  document.body.appendChild(ov);
-  requestAnimationFrame(function(){ ov.classList.add('open'); });
-  window.closeOnboard=function(){
-    localStorage.setItem(KEY,'1');
-    ov.classList.remove('open');
-    setTimeout(function(){ ov.remove(); },300);
-  };
-  window.startOnboard=function(){
-    localStorage.setItem(KEY,'1');
-    window.location.href='diagnostic.html';
-  };
-  ov.addEventListener('click',function(e){ if(e.target===ov) window.closeOnboard(); });
-})();
 </script>
 </body>
 </html>

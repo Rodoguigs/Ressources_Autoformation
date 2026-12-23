@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="polices.css?v=20261222-9">
+<link rel="stylesheet" href="polices.css?v=20261223-1">
 <style>
 .skip-link{position:absolute;left:-999px;top:0;z-index:1000;background:var(--accent3,#533483);color:#fff;padding:10px 18px;border-radius:0 0 8px 0;font-weight:600;text-decoration:none;}
 .skip-link:focus{left:0;}
@@ -1023,7 +1023,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 </style>
 
 <style>@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style>
-<link rel="stylesheet" href="autoformation.css?v=20261222-9">
+<link rel="stylesheet" href="autoformation.css?v=20261223-1">
 </head>
 <body class="p-suivi">
 <a href="#main" class="skip-link">Aller au contenu principal</a>
@@ -1106,7 +1106,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <span class="current">Suivi et bilan</span>
   </div>
   <h1 class="page-title">Suivi et bilan</h1>
-  <p class="page-sub">Volet 4 du parcours. Vue d'ensemble de votre progression : modules complétés, temps passé, dépistage enregistré. Toutes les données sont stockées localement dans votre navigateur (aucune transmission externe).</p>
+  <p class="page-sub">Volet 4 du parcours. Vue d'ensemble de votre progression : modules complétés, temps passé, dépistage enregistré. Toutes les données sont stockées localement dans votre navigateur (rien n'est transmis, sauf vos réponses au questionnaire de satisfaction si vous l'acceptez).</p>
 </div>
 
 <main id="main">
@@ -1174,13 +1174,9 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     </div>
   </div>
 
-  <div class="info-block" style="margin-top:30px">
-    <strong>Évolutions à venir :</strong> historique longitudinal des dépistages (comparer ses radars sur 3 mois, 6 mois), export PDF de l'ensemble du suivi, cas pratiques sauvegardés.
-  </div>
-
   <div class="suivi-card" id="satisfaction" style="margin-top:30px;">
     <h3 style="margin:0 0 4px;font-size:1.05rem;">Questionnaire de satisfaction</h3>
-    <p style="font-size:.85rem;color:var(--text-subtle);margin:0 0 4px;">Vos réponses restent locales à votre navigateur. Vous pouvez les inclure dans votre export PDF de synthèse.</p>
+    <p style="font-size:.85rem;color:var(--text-subtle);margin:0 0 4px;">Vos réponses restent dans votre navigateur, sauf si vous acceptez de les partager. Vous pouvez les inclure dans votre export PDF de synthèse.</p>
 
     <div id="sat-form-zone">
       <div class="sat-question-block">
@@ -1245,20 +1241,26 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 
       <div class="sat-question-block">
         <p class="sat-question">Qu'avez-vous trouvé le plus utile dans ce parcours ?</p>
-        <textarea class="sat-textarea" id="sat-useful" placeholder="Votre réponse (facultatif)"></textarea>
+        <textarea class="sat-textarea" id="sat-useful" aria-label="Qu'avez-vous trouvé le plus utile dans ce parcours ?" placeholder="Votre réponse (facultatif)"></textarea>
       </div>
 
       <div class="sat-question-block">
         <p class="sat-question">Une suggestion d'amélioration ?</p>
-        <textarea class="sat-textarea" id="sat-suggestions" placeholder="Votre réponse (facultatif)"></textarea>
+        <textarea class="sat-textarea" id="sat-suggestions" aria-label="Une suggestion d'amélioration ?" placeholder="Votre réponse (facultatif)"></textarea>
       </div>
 
-      <button class="sat-submit-btn" id="sat-submit-btn" onclick="submitSatisfaction()" disabled>Envoyer mes réponses</button>
-      <p style="font-size:.74rem;color:var(--text-subtle);margin-top:8px;">Les 5 questions à échelle sont requises pour valider l'envoi.</p>
+      <label class="sat-accord"><input type="checkbox" id="sat-accord">
+        <span>J'accepte de partager mes réponses à ce questionnaire avec les auteurs, pour améliorer la plateforme.
+        <small>Facultatif. Vos notes, votre dépistage et vos résultats ne sont jamais partagés. <span id="sat-accord-info"></span></small></span></label>
+
+      <button class="sat-submit-btn" id="sat-submit-btn" onclick="submitSatisfaction()" disabled>Enregistrer mes réponses</button>
+      <p style="font-size:.74rem;color:var(--text-subtle);margin-top:8px;">Les 5 questions à échelle sont requises pour enregistrer.</p>
     </div>
 
     <div id="sat-done-zone" style="display:none;">
       <div class="sat-thankyou">✓ Merci, vos réponses ont été enregistrées le <span id="sat-done-date"></span>.</div>
+      <p class="sat-partage" id="sat-partage" role="status"></p>
+      <button class="sat-submit-btn" id="sat-envoyer" onclick="envoyerSatisfaction()" hidden>Envoyer mes réponses</button>
       <button class="sat-submit-btn" style="background:var(--surface-alt);color:var(--text-body);border:1px solid var(--border-soft);margin-top:10px;" onclick="editSatisfaction()">Modifier mes réponses</button>
     </div>
   </div>
@@ -1266,9 +1268,9 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 <!-- Section export PDF -->
 <div class="aut-export-section">
   <div class="aut-export-text">
-    <div class="aut-export-eyebrow">Synthese</div>
+    <div class="aut-export-eyebrow">Synthèse</div>
     <div class="aut-export-title">Exporter mon parcours</div>
-    <div class="aut-export-desc">Generer un recapitulatif PDF de votre progression : dépistage, modules completes, date de debut, temps passe. Utile pour archivage personnel ou validation de formation continue.</div>
+    <div class="aut-export-desc">Créez un récapitulatif PDF de votre progression : dépistage, modules complétés, date de début, temps passé. Utile pour vos archives ou pour faire valider une formation continue.</div>
   </div>
   <button class="aut-export-btn" onclick="autExportPDF()">
     Exporter en PDF
@@ -1293,7 +1295,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     <div>Plateforme d'autoformation à la résilience professionnelle enseignante · HEP-VS</div>
     <div style="margin-top:10px;font-size:.76rem;opacity:.85;">
       Florence Griessen et Guillaume Roduit · 2026<br>
-      En collaboration avec Dr. Cherine Fahim, CAS en neurosciences de l'éducation, Université de Fribourg et Endoxa Neuroscience.
+      En collaboration avec la Dre Cherine Fahim, CAS en neurosciences de l'éducation, Université de Fribourg et Endoxa Neuroscience.
     </div>
     <div style="margin-top:8px;font-size:.72rem;opacity:.7;">Dernière mise à jour : <span data-maj>22 décembre 2026</span></div>
   </div>
@@ -1319,6 +1321,58 @@ function formatDate(iso){
 
 // ─── Questionnaire de satisfaction ───────────────────────────────────────
 var SAT_KEY = 'aut_satisfaction_v1';
+
+/* ┌──────────────────────────────────────────────────────────────────────┐
+   │ RÉGLAGE À COMPLÉTER : où envoyer les réponses au questionnaire ?      │
+   │                                                                      │
+   │ Tant que mode est vide (''), rien n'est envoyé.                      │
+   │ Par e-mail     : mode:'mail'  et  adresse:'nom@exemple.ch'           │
+   │ Google Forms   : mode:'google', l'adresse du formulaire terminée     │
+   │                  par /formResponse, et les 7 numéros entry.xxxxx     │
+   │                  (on les lit dans le « lien prérempli »).            │
+   └──────────────────────────────────────────────────────────────────────┘ */
+var SAT_ENVOI = {
+  mode: '',
+  adresse: '',
+  formulaire: '',
+  champs: { q1:'', q2:'', q3:'', q4:'', q5:'', useful:'', suggestions:'' }
+};
+var SAT_TEXTES = {
+  q1:'Contenu adapté à mes besoins', q2:'Modalités claires et bien structurées', q3:'Applicable dans ma pratique',
+  q4:'Charge de travail adaptée', q5:'Je recommanderais cette formation', useful:'Le plus utile', suggestions:"Suggestion d'amélioration"
+};
+function satActif(){
+  var c = SAT_ENVOI.champs;
+  return (SAT_ENVOI.mode === 'mail' && !!SAT_ENVOI.adresse) ||
+         (SAT_ENVOI.mode === 'google' && /\/formResponse$/.test(SAT_ENVOI.formulaire) && Object.keys(c).every(function(k){ return !!c[k]; }));
+}
+function satLire(){ try{ return JSON.parse(localStorage.getItem(SAT_KEY)); }catch(e){ return null; } }
+function satEtat(data, erreur){
+  var p = document.getElementById('sat-partage'), b = document.getElementById('sat-envoyer');
+  b.hidden = !(data.accord && satActif() && !data.envoye);
+  p.textContent = !data.accord ? 'Vos réponses restent sur cet appareil.'
+    : data.envoye ? (SAT_ENVOI.mode === 'mail' ? "Votre messagerie s'est ouverte avec vos réponses : il reste à envoyer le message." : 'Vos réponses ont été envoyées aux auteurs. Merci !')
+    : erreur ? "L'envoi n'a pas abouti. Vérifiez votre connexion, puis réessayez."
+    : satActif() ? "Vos réponses n'ont pas encore été envoyées."
+    : "Votre accord est enregistré. L'envoi n'est pas encore ouvert : pour l'instant, vos réponses restent sur cet appareil.";
+}
+function envoyerSatisfaction(){
+  var data = satLire();
+  if(!data || !data.accord || !satActif()) return;
+  var v = { useful:data.useful || '', suggestions:data.suggestions || '' };
+  ['q1','q2','q3','q4','q5'].forEach(function(k){ v[k] = data.scores[k]; });
+  var fini = function(){ data.envoye = new Date().toISOString(); try{ localStorage.setItem(SAT_KEY, JSON.stringify(data)); }catch(e){} satEtat(data); };
+  if(SAT_ENVOI.mode === 'mail'){
+    var t = Object.keys(SAT_TEXTES).map(function(k){ return SAT_TEXTES[k] + ' : ' + (k[0] === 'q' ? v[k] + ' / 5' : (v[k] || '(sans réponse)')); }).join('\n');
+    window.location.href = 'mailto:' + SAT_ENVOI.adresse + '?subject=' + encodeURIComponent('Autoformation : questionnaire de satisfaction') + '&body=' + encodeURIComponent(t);
+    fini(); return;
+  }
+  var corps = new URLSearchParams();
+  Object.keys(SAT_ENVOI.champs).forEach(function(k){ corps.append(SAT_ENVOI.champs[k], v[k]); });
+  document.getElementById('sat-envoyer').disabled = true;
+  fetch(SAT_ENVOI.formulaire, { method:'POST', mode:'no-cors', body:corps }).then(fini, function(){ satEtat(data, true); })
+    .then(function(){ document.getElementById('sat-envoyer').disabled = false; });
+}
 
 function setSatResponse(btn){
   var key = btn.getAttribute('data-key');
@@ -1354,10 +1408,12 @@ function submitSatisfaction(){
     date: new Date().toISOString(),
     scores: scores,
     useful: (document.getElementById('sat-useful')||{}).value || '',
-    suggestions: (document.getElementById('sat-suggestions')||{}).value || ''
+    suggestions: (document.getElementById('sat-suggestions')||{}).value || '',
+    accord: document.getElementById('sat-accord').checked
   };
   try{ localStorage.setItem(SAT_KEY, JSON.stringify(data)); }catch(e){}
   renderSatDone(data);
+  envoyerSatisfaction();
 }
 
 function editSatisfaction(){
@@ -1370,9 +1426,12 @@ function renderSatDone(data){
   var doneZone = document.getElementById('sat-done-zone');
   doneZone.style.display = '';
   document.getElementById('sat-done-date').textContent = formatDate(data.date);
+  satEtat(data);
 }
 
 function initSatisfaction(){
+  document.getElementById('sat-accord-info').textContent = !satActif() ? "L'envoi n'est pas encore ouvert : votre accord sera gardé sur cet appareil."
+    : SAT_ENVOI.mode === 'mail' ? "Votre messagerie s'ouvrira : les auteurs verront votre adresse." : 'Votre nom ne sera pas transmis.';
   var raw;
   try{ raw = localStorage.getItem(SAT_KEY); }catch(e){ raw = null; }
   if(!raw) return;
@@ -1387,6 +1446,7 @@ function initSatisfaction(){
     });
     if(document.getElementById('sat-useful')) document.getElementById('sat-useful').value = data.useful || '';
     if(document.getElementById('sat-suggestions')) document.getElementById('sat-suggestions').value = data.suggestions || '';
+    document.getElementById('sat-accord').checked = !!data.accord;
     checkSatComplete();
     renderSatDone(data);
   }catch(e){}
@@ -1510,7 +1570,7 @@ window.addEventListener('DOMContentLoaded', function(){
   'use strict';
 
   // ── Configuration ──────────────────────────────────────────────
-  var HEP_CONFIG_URL = 'hep-config.json?v=20261222-9'; // relatif au fichier HTML
+  var HEP_CONFIG_URL = 'hep-config.json?v=20261223-1'; // relatif au fichier HTML
   var _hepConfig = null;
   var _hepPassword = null;
 
@@ -1853,7 +1913,7 @@ window.addEventListener('DOMContentLoaded', function(){
 })();
 
 </script>
-<script src="autoformation.js?v=20261222-9"></script>
+<script src="autoformation.js?v=20261223-1"></script>
 
 <script>
 // Mise à jour de la barre de progression
@@ -1880,7 +1940,7 @@ function openAutSearch(){
   document.getElementById('aut-search-modal').classList.add('open');
   setTimeout(() => document.getElementById('aut-search-input').focus(), 100);
   if (!autSearchIndex) {
-    fetch('aut-search-index.json?v=20261222-9')
+    fetch('aut-search-index.json?v=20261223-1')
       .then(r => r.json())
       .then(data => { autSearchIndex = data; })
       .catch(e => console.warn('Index recherche indisponible:', e));
