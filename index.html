@@ -15,7 +15,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="polices.css?v=20261223-1">
+<link rel="stylesheet" href="polices.css?v=20261223-2">
 <style>
 .skip-link{position:absolute;left:-999px;top:0;z-index:1000;background:var(--accent3,#533483);color:#fff;padding:10px 18px;border-radius:0 0 8px 0;font-weight:600;text-decoration:none;}
 .skip-link:focus{left:0;}
@@ -1320,7 +1320,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 </style>
 
 <style>@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style>
-<link rel="stylesheet" href="autoformation.css?v=20261223-1">
+<link rel="stylesheet" href="autoformation.css?v=20261223-2">
 </head>
 <body class="p-accueil">
 <a href="#main" class="skip-link">Aller au contenu principal</a>
@@ -1412,7 +1412,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
   <div class="hero-inner">
     <div>
       <h1 class="hero-title">La résilience professionnelle enseignante, pas à pas</h1>
-      <p class="hero-sub">Faites le point sur vos ressources, repérez vos priorités et travaillez durablement votre bien-être professionnel, à votre rythme. La démarche s'appuie sur le modèle PRÉSENCE (Fahim, 2022).</p>
+      <p class="hero-sub">Faites le point sur vos ressources, repérez vos priorités et travaillez durablement votre bien-être professionnel, à votre rythme.<span class="hero-sub-suite"> La démarche s'appuie sur le modèle PRÉSENCE (Fahim, 2022).</span></p>
       <div id="certificate-cta" style="display:none;margin-top:14px;">
     <div id="bilan-cta-hep" style="display:none;margin-bottom:10px;">
       <button class="mode-btn mode-btn-secondary" onclick="window.openBilanReflexif()" style="display:inline-flex;align-items:center;gap:8px;">
@@ -1452,10 +1452,23 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 </section>
 
 
+<a class="voir-suite" id="voir-suite" href="#parcours" hidden>Voir la suite <span aria-hidden="true">↓</span></a>
+<script>
+(function(){
+  // Repère affiché tant qu'on est en haut de page et que les étapes ne sont pas encore visibles
+  var b = document.getElementById('voir-suite');
+  function maj(){
+    var d = document.querySelector('.porte .porte-eyebrow');
+    b.hidden = !d || window.scrollY > 40 || d.getBoundingClientRect().bottom <= window.innerHeight;
+  }
+  window.addEventListener('scroll', maj, {passive:true}); window.addEventListener('resize', maj); window.addEventListener('load', maj);
+  document.addEventListener('DOMContentLoaded', maj);
+})();
+</script>
+
 <!-- ─── Section : Comment commencer (trois portes d'entrée) ─── -->
 <div class="volets-intro">
   <h2 id="parcours" tabindex="-1">Un parcours en quatre volets</h2>
-  <p>Chaque volet prépare le suivant, et la plateforme vous indique toujours la suite. Rien n'est verrouillé : arrêtez-vous et reprenez quand vous voulez.</p>
 </div>
 
 <section class="portes" aria-label="Les quatre volets du parcours">
@@ -1500,7 +1513,7 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
     </span>
   </a>
 </section>
-<p class="parcours-raccourcis">9 modules, environ 6h25 pour le parcours essentiel, sans la lecture des Cadres de référence (<a href="modules.html#temps-a-prevoir">détail par module</a>).<br>Vous préférez un rythme semaine par semaine&nbsp;? <a href="demarche.html">La démarche en 7 étapes</a> répartit les mêmes modules, dans le même ordre, sur un calendrier.<br>Vous avez déjà un thème en tête&nbsp;? <a href="modules.html#modules-grid">Ouvrez directement un module</a>.</p>
+<p class="parcours-raccourcis">Chaque volet prépare le suivant, et la plateforme vous indique toujours la suite. Rien n'est verrouillé : arrêtez-vous et reprenez quand vous voulez.<br>9 modules, environ 6h25 pour le parcours essentiel, sans la lecture des Cadres de référence (<a href="modules.html#temps-a-prevoir">détail par module</a>).<br>Vous préférez un rythme semaine par semaine&nbsp;? <a href="demarche.html">La démarche en 7 étapes</a> répartit les mêmes modules, dans le même ordre, sur un calendrier.<br>Vous avez déjà un thème en tête&nbsp;? <a href="modules.html#modules-grid">Ouvrez directement un module</a>.</p>
 <!-- ─── Section : Pourquoi développer la résilience ─── -->
 <div style="padding:16px 24px 0;"><section class="pourquoi-section">
   <div class="pourquoi-wrapper">
@@ -1710,7 +1723,7 @@ window.addEventListener('DOMContentLoaded', function(){
   'use strict';
 
   // ── Configuration ──────────────────────────────────────────────
-  var HEP_CONFIG_URL = 'hep-config.json?v=20261223-1'; // relatif au fichier HTML
+  var HEP_CONFIG_URL = 'hep-config.json?v=20261223-2'; // relatif au fichier HTML
   var _hepConfig = null;
   var _hepPassword = null;
 
@@ -2363,7 +2376,7 @@ window.addEventListener('DOMContentLoaded', function(){
 })();
 
 </script>
-<script src="autoformation.js?v=20261223-1"></script>
+<script src="autoformation.js?v=20261223-2"></script>
 
 <script>
 // Bloc d'accueil personnalisé : adapte selon la progression
@@ -2436,7 +2449,7 @@ function openAutSearch(){
   document.getElementById('aut-search-modal').classList.add('open');
   setTimeout(() => document.getElementById('aut-search-input').focus(), 100);
   if (!autSearchIndex) {
-    fetch('aut-search-index.json?v=20261223-1')
+    fetch('aut-search-index.json?v=20261223-2')
       .then(r => r.json())
       .then(data => { autSearchIndex = data; })
       .catch(e => console.warn('Index recherche indisponible:', e));

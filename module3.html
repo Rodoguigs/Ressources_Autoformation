@@ -13,7 +13,7 @@
   <meta property="og:locale" content="fr_CH">
   <meta name="twitter:card" content="summary">
 
-<link rel="stylesheet" href="polices.css?v=20261223-1">
+<link rel="stylesheet" href="polices.css?v=20261223-2">
 <script>
 (function() {
   try {
@@ -2350,7 +2350,7 @@ body{
 .guide-inline-link{color:var(--mod-color-deep,var(--accent3));font-weight:600;text-decoration:underline;text-underline-offset:2px}
 .guide-inline-link:hover{color:var(--mod-color,var(--accent3))}
 </style>
-<link rel="stylesheet" href="autoformation.css?v=20261223-1">
+<link rel="stylesheet" href="autoformation.css?v=20261223-2">
 </head>
 <body class="p-m3">
 
@@ -4009,7 +4009,7 @@ window.addEventListener('DOMContentLoaded', function(){
   'use strict';
 
   // ── Configuration ──────────────────────────────────────────────
-  var HEP_CONFIG_URL = 'hep-config.json?v=20261223-1'; // relatif au fichier HTML
+  var HEP_CONFIG_URL = 'hep-config.json?v=20261223-2'; // relatif au fichier HTML
   var _hepConfig = null;
   var _hepPassword = null;
 
@@ -4352,7 +4352,7 @@ window.addEventListener('DOMContentLoaded', function(){
 })();
 
 </script>
-<script src="autoformation.js?v=20261223-1"></script>
+<script src="autoformation.js?v=20261223-2"></script>
 
 <script>
 // Mise à jour de la barre de progression
@@ -4407,7 +4407,7 @@ function openAutSearch(){
   document.getElementById('aut-search-modal').classList.add('open');
   setTimeout(() => document.getElementById('aut-search-input').focus(), 100);
   if (!autSearchIndex) {
-    fetch('aut-search-index.json?v=20261223-1')
+    fetch('aut-search-index.json?v=20261223-2')
       .then(r => r.json())
       .then(data => { autSearchIndex = data; })
       .catch(e => console.warn('Index recherche indisponible:', e));
