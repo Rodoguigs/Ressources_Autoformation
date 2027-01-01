@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23533483%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5a623%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2248%22%20fill%3D%22url%28%23g%29%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2268%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2258%22%20font-weight%3D%22700%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3EP%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="polices.css?v=20270101-9">
+<link rel="stylesheet" href="polices.css?v=20270101-10">
 <script>
 (function() {
   try {
@@ -2351,7 +2351,7 @@ body{
 .guide-inline-link{color:var(--mod-color-deep,var(--accent3));font-weight:600;text-decoration:underline;text-underline-offset:2px}
 .guide-inline-link:hover{color:var(--mod-color,var(--accent3))}
 </style>
-<link rel="stylesheet" href="autoformation.css?v=20270101-9">
+<link rel="stylesheet" href="autoformation.css?v=20270101-10">
 </head>
 <body class="p-m8">
 
@@ -2746,8 +2746,8 @@ body{
         <p>Quelques signes d'alerte spécifiques à ce module :</p>
         <ul>
           <li><strong>Spirale négative installée</strong> — comportement perturbateur → réaction tendue → escalade → sanction → ressentiment → aggravation.</li>
-          <li><strong>Lecture en « mode automatique »</strong> — interpréter le comportement comme de la mauvaise volonté (« tu le fais exprès ») plutôt qu'un déficit exécutif.</li>
-          <li><strong>Sanctions qui n'enseignent rien</strong> — punir un déficit neurologique (impulsivité, oubli) au lieu de l'étayer.</li>
+          <li><strong>Lecture en « mode automatique »</strong> — interpréter le comportement comme de la mauvaise volonté («&nbsp;tu le fais exprès&nbsp;») sans envisager une difficulté à se réguler.</li>
+          <li><strong>Sanctions qui n'enseignent rien</strong> — sanctionner un oubli ou une agitation sans enseigner la compétence qui manque (<a href="https://umr-synergia.ulaval.ca/app/uploads/2025/01/Vincent-Bernier.pdf" target="_blank" rel="noopener noreferrer">Bernier, 2024</a>).</li>
           <li><strong>Surcharge cognitive non vue</strong> — consignes longues, transitions brutales, environnement surchargé qui débordent les fonctions exécutives.</li>
         </ul>
       </div>
@@ -2792,12 +2792,13 @@ body{
       <p style="font-size:.8rem;color:var(--text-subtle)">Source : HEP-VS / PH-VS — CAS Neurosciences de l'éducation.</p>
 
       <div style="font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-subtle);font-weight:700;margin:24px 0 8px">La Conception universelle de l'apprentissage (CUA)</div>
-      <p>Trois réseaux cérébraux, trois leviers pour diversifier l'enseignement :</p>
+      <p>La CUA est un cadre de planification utile. Ses trois réseaux servent de repères, non de localisation cérébrale, et les preuves de son efficacité sont discutées (Boysen, 2021)&nbsp;:</p>
       <ul>
         <li><strong>Réseau de reconnaissance (le QUOI)</strong> — comment l'information est présentée : texte, image, vidéo, audio, manipulations, glossaires.</li>
         <li><strong>Réseau stratégique (le COMMENT)</strong> — comment l'élève exprime ses apprentissages : écrit, oral, dessin, carte mentale, enregistrement.</li>
         <li><strong>Réseau affectif (le POURQUOI)</strong> — comment l'élève est motivé : choix de thèmes, défis adaptés, collaboration, connexion au réel.</li>
       </ul>
+      <p>Diversifier n'empêche pas de simplifier&nbsp;: guider et décomposer une tâche aide les élèves qui débutent.</p>
 
       <div class="callout callout--alert" id="angle-mort-expert">
         <div class="callout-head">
@@ -3201,7 +3202,7 @@ body{
           <div class="qcm-options" role="radiogroup">
             <label class="qcm-option"><input type="radio" name="q3" value="opt-q3-a" onchange="checkQcm(this)"> Parce que les sanctions sont toujours trop sévères</label>
             <label class="qcm-option"><input type="radio" name="q3" value="opt-q3-b" onchange="checkQcm(this)"> Parce que les élèves n'écoutent jamais les consignes</label>
-            <label class="qcm-option"><input type="radio" name="q3" value="opt-q3-c" onchange="checkQcm(this)"> Parce qu'elle punit un déficit neurologique au lieu de l'étayer par du soutien à la régulation</label>
+            <label class="qcm-option"><input type="radio" name="q3" value="opt-q3-c" onchange="checkQcm(this)"> Parce qu'elle n'enseigne pas la compétence qui manque : un étayage est aussi nécessaire</label>
             <label class="qcm-option"><input type="radio" name="q3" value="opt-q3-d" onchange="checkQcm(this)"> Parce que les parents s'y opposent systématiquement</label>
           </div>
           <div class="qcm-feedback" id="fb-q3"></div>
@@ -3847,12 +3848,12 @@ function getQcmExplanation(qName, isCorrect){
     return "La bonne réponse est <strong>des interventions graduées et non punitives</strong> : on commence par le niveau le moins intrusif, puis on augmente si nécessaire.";
   }
   if(qName === 'q2'){
-    if(isCorrect) return "Oui. Diamond identifie l'<strong>inhibition, la m\u00e9moire de travail et la flexibilit\u00e9</strong> comme fonctions ex\u00e9cutives centrales \u2014 souvent d\u00e9ficitaires chez l'\u00e9l\u00e8ve avec TDAH, d'o\u00f9 l'importance d'\u00e9tayer plut\u00f4t que punir.";
+    if(isCorrect) return "Oui. Diamond identifie l'<strong>inhibition, la m\u00e9moire de travail et la flexibilit\u00e9</strong> comme fonctions ex\u00e9cutives centrales \u2014 souvent fragiles chez l'\u00e9l\u00e8ve avec TDAH, d'o\u00f9 l'importance d'\u00e9tayer plut\u00f4t que punir.";
     return "Les fonctions ex\u00e9cutives cl\u00e9s (Diamond) sont l'<strong>inhibition, la m\u00e9moire de travail et la flexibilit\u00e9</strong> : ce sont elles qui sont d\u00e9bord\u00e9es chez l'\u00e9l\u00e8ve avec TDAH.";
   }
   if(qName === 'q3'){
-    if(isCorrect) return "Sanctionner sans \u00e9tayer revient \u00e0 punir un d\u00e9ficit ex\u00e9cutif (impulsivit\u00e9, oubli) comme s'il s'agissait d'un choix volontaire \u2014 cela n'enseigne pas de nouvelle strat\u00e9gie de r\u00e9gulation.";
-    return "La bonne r\u00e9ponse est <strong>elle punit un d\u00e9ficit neurologique au lieu de l'\u00e9tayer</strong> \u2014 un cadre clair reste n\u00e9cessaire, mais doit s'accompagner de soutien \u00e0 la r\u00e9gulation.";
+    if(isCorrect) return "La sanction seule n'enseigne pas la compétence qui manque. Le cadre reste nécessaire, accompagné d'un étayage.";
+    return "La bonne réponse est <strong>elle n'enseigne pas la compétence qui manque</strong> : le cadre reste nécessaire, accompagné d'un étayage.";
   }
   if(qName === 'q4'){
     if(isCorrect) return "Une structure claire et pr\u00e9visible aide l'\u00e9l\u00e8ve \u00e0 comprendre ce qui est attendu, ce qui nourrit l'engagement plut\u00f4t que l'escalade.";
@@ -4165,7 +4166,7 @@ window.addEventListener('DOMContentLoaded', function(){
   'use strict';
 
   // ── Configuration ──────────────────────────────────────────────
-  var HEP_CONFIG_URL = 'hep-config.json?v=20270101-9'; // relatif au fichier HTML
+  var HEP_CONFIG_URL = 'hep-config.json?v=20270101-10'; // relatif au fichier HTML
   var _hepConfig = null;
   var _hepPassword = null;
 
@@ -4508,7 +4509,7 @@ window.addEventListener('DOMContentLoaded', function(){
 })();
 
 </script>
-<script src="autoformation.js?v=20270101-9"></script>
+<script src="autoformation.js?v=20270101-10"></script>
 
 <script>
 // Mise à jour de la barre de progression
@@ -4563,7 +4564,7 @@ function openAutSearch(){
   document.getElementById('aut-search-modal').classList.add('open');
   setTimeout(() => document.getElementById('aut-search-input').focus(), 100);
   if (!autSearchIndex) {
-    fetch('aut-search-index.json?v=20270101-9')
+    fetch('aut-search-index.json?v=20270101-10')
       .then(r => r.json())
       .then(data => { autSearchIndex = data; })
       .catch(e => console.warn('Index recherche indisponible:', e));
