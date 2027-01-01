@@ -1457,22 +1457,10 @@ window.addEventListener('DOMContentLoaded', updateThemeIcon);
 <a href="#folder-formations" onclick="document.getElementById('folder-formations').classList.add('open');setTimeout(()=&gt;document.getElementById('folder-formations').scrollIntoView({behavior:'smooth',block:'start'}),50);return false;" onmouseout="this.style.background='rgba(255,255,255,.08)'" onmouseover="this.style.background='rgba(245,166,35,.2)'" style="display:inline-flex;align-items:center;gap:6px;padding:7px 13px;background:var(--surface-alt);color:var(--text-muted);border:1px solid var(--border-soft);border-radius:9px;font-size:.78rem;font-weight:600;text-decoration:none;transition:all .15s;">Propositions de formation</a>
 </div>
 </div>
-<section class="outils-eleves" aria-labelledby="outils-eleves-titre">
-<h2 id="outils-eleves-titre">Outils destinés aux élèves</h2>
-<p><strong>Repérage des difficultés et évaluation des ressources et des besoins fonctionnels.</strong> Ces outils aident à décrire comment un élève fonctionne. Ils ne permettent pas de poser un diagnostic. <a href="glossaire.html#mot-evaluation-fonctionnement">Voir la définition</a></p>
-<ul>
-<li><a href="#res-tdah-excel">Évaluation des besoins TDAH</a></li>
-<li><a href="#res-af-grille">Grille de suivi d'intervention</a></li>
-<li><a href="#res-autodetermination">Autodétermination des élèves</a></li>
-<li><a href="#bourassa-observer">Profil Apprenant : observer ses élèves</a></li>
-<li><a href="#res-bilan-ct">Bilan de compétences transversales</a></li>
-<li><a href="#res-bilan-meta">Bilan métacognitif en mathématiques</a></li>
-</ul>
-</section>
 <div id="res-pratique" style="display:none;"></div>
 
 <!-- ═══════════ Vue filtrée : Ressources ciblées par dimension ═══════════ -->
-<div class="dim-filter-panel" id="dim-filter-panel">
+<div class="dim-filter-panel" id="dim-filter-panel" style="padding-left:22px;padding-right:22px;border-width:1px">
   <div class="dim-filter-eyebrow">Selon votre dépistage</div>
   <div class="dim-filter-title">Ressources ciblées par dimension</div>
   <div class="dim-filter-desc">
