@@ -620,6 +620,12 @@ a.p-letter-box:hover{transform:translateY(-2px)}
 .app-header.b4c .nav-long,.app-header.b5 .nav-long{display:none}
 .page-head .page-accroche{font-size:1.2rem;font-weight:600;color:var(--text-strong);margin:0 0 8px;line-height:1.4}
 
+/* ─── Des connaissances qui évoluent ─── */
+#connaissances-evoluent{scroll-margin-top:90px;margin:0 0 28px}
+#connaissances-evoluent h3{margin:0 0 8px;font-size:1.2rem;color:var(--text-strong)}
+#connaissances-evoluent p,#connaissances-evoluent ul{margin:0 0 10px}
+#connaissances-evoluent .refs-evoluent{font-size:.9rem;margin:0;overflow-wrap:anywhere}
+
 /* ─── Droits d'auteur ─── */
 .mention-droits{max-width:62em;margin:12px auto 0;font-size:.85rem;line-height:1.55}
 footer.pied-droits{padding:22px 24px 30px;text-align:center;color:var(--text-muted);background:none;border:0}
