@@ -620,6 +620,13 @@ a.p-letter-box:hover{transform:translateY(-2px)}
 .app-header.b4c .nav-long,.app-header.b5 .nav-long{display:none}
 .page-head .page-accroche{font-size:1.2rem;font-weight:600;color:var(--text-strong);margin:0 0 8px;line-height:1.4}
 
+/* ─── Droits d'auteur ─── */
+.mention-droits{max-width:62em;margin:12px auto 0;font-size:.85rem;line-height:1.55}
+footer.pied-droits{padding:22px 24px 30px;text-align:center;color:var(--text-muted);background:none;border:0}
+@media (min-width:901px){body > .mob-toc-top{display:none}}
+@media (max-width:900px){footer.pied-droits{padding-bottom:140px}}
+.note-tiers{margin:0 0 28px;max-width:75em;line-height:1.6;color:var(--text-body)}
+
 /* ─── PRÉSENCE et Gaudreau : observer, comprendre, agir ─── */
 .oca-bloc{background:var(--surface);border:1px solid var(--border-soft);border-radius:14px;padding:26px 30px;margin:30px 0}
 .oca-bloc h3{font-size:1.3rem;margin:0 0 10px;color:var(--text-strong)}
