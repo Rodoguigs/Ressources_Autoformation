@@ -13,7 +13,7 @@
   <meta property="og:locale" content="fr_CH">
   <meta name="twitter:card" content="summary">
 
-<link rel="stylesheet" href="polices.css?v=20261223-2">
+<link rel="stylesheet" href="polices.css?v=20270101-4">
 <script>
 (function() {
   try {
@@ -2350,7 +2350,7 @@ body{
 .guide-inline-link{color:var(--mod-color-deep,var(--accent3));font-weight:600;text-decoration:underline;text-underline-offset:2px}
 .guide-inline-link:hover{color:var(--mod-color,var(--accent3))}
 </style>
-<link rel="stylesheet" href="autoformation.css?v=20261223-2">
+<link rel="stylesheet" href="autoformation.css?v=20270101-4">
 </head>
 <body class="p-m3">
 
@@ -2414,7 +2414,7 @@ body{
   <nav class="nav-links" aria-label="Navigation principale">
         <a href="index.html" class="nav-link">Accueil</a>
     <span class="nav-sep">→</span>
-    <a href="diagnostic.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="1">1</span>Dépistage</span></a>
+    <a href="diagnostic.html" class="nav-link" title="Repérer mes difficultés, évaluer mes ressources et mes besoins"><span class="nav-step"><span class="nav-step-num" data-n="1">1</span><span>Dépistage<span class="nav-long"> / Autoévaluation</span></span></span></a>
     <span class="nav-sep">→</span>
     <a href="fondements.html" class="nav-link"><span class="nav-step"><span class="nav-step-num" data-n="2">2</span>Cadres de référence</span></a>
     <span class="nav-sep">→</span>
@@ -2425,7 +2425,7 @@ body{
       <button class="nav-plus-btn" onclick="toggleNavPlus()" aria-haspopup="true" aria-expanded="false" aria-controls="nav-plus-dropdown" type="button"><span class="lib-plus">Plus</span><span class="lib-menu">Menu</span> <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="6 9 12 15 18 9"/></svg>
       </button>
       <div class="nav-plus-dropdown" id="nav-plus-dropdown">
-        <a href="diagnostic.html" class="menu-etroit">1. Dépistage</a>
+        <a href="diagnostic.html" class="menu-etroit">1. Dépistage / Autoévaluation</a>
         <a href="fondements.html" class="menu-etroit">2. Cadres de référence</a>
         <a href="modules.html" class="menu-etroit active" aria-current="page">3. Modules</a>
         <a href="mon-suivi.html" class="menu-etroit">4. Suivi et bilan</a>
@@ -4009,7 +4009,7 @@ window.addEventListener('DOMContentLoaded', function(){
   'use strict';
 
   // ── Configuration ──────────────────────────────────────────────
-  var HEP_CONFIG_URL = 'hep-config.json?v=20261223-2'; // relatif au fichier HTML
+  var HEP_CONFIG_URL = 'hep-config.json?v=20270101-4'; // relatif au fichier HTML
   var _hepConfig = null;
   var _hepPassword = null;
 
@@ -4352,7 +4352,7 @@ window.addEventListener('DOMContentLoaded', function(){
 })();
 
 </script>
-<script src="autoformation.js?v=20261223-2"></script>
+<script src="autoformation.js?v=20270101-4"></script>
 
 <script>
 // Mise à jour de la barre de progression
@@ -4407,7 +4407,7 @@ function openAutSearch(){
   document.getElementById('aut-search-modal').classList.add('open');
   setTimeout(() => document.getElementById('aut-search-input').focus(), 100);
   if (!autSearchIndex) {
-    fetch('aut-search-index.json?v=20261223-2')
+    fetch('aut-search-index.json?v=20270101-4')
       .then(r => r.json())
       .then(data => { autSearchIndex = data; })
       .catch(e => console.warn('Index recherche indisponible:', e));

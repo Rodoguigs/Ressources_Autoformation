@@ -616,6 +616,37 @@ a.p-letter-box:hover{transform:translateY(-2px)}
 .voir-suite:hover{background:#40276a;color:#fff}
 @media print{.voir-suite{display:none}}
 
+/* ─── Dépistage / Autoévaluation : onglet et sous-titre ─── */
+.app-header.b4c .nav-long,.app-header.b5 .nav-long{display:none}
+.page-head .page-accroche{font-size:1.2rem;font-weight:600;color:var(--text-strong);margin:0 0 8px;line-height:1.4}
+
+/* ─── PRÉSENCE et Gaudreau : observer, comprendre, agir ─── */
+.oca-bloc{background:var(--surface);border:1px solid var(--border-soft);border-radius:14px;padding:26px 30px;margin:30px 0}
+.oca-bloc h3{font-size:1.3rem;margin:0 0 10px;color:var(--text-strong)}
+.oca-bloc > p{margin:0 0 12px;max-width:75em}
+main ol.oca{list-style:none;margin:18px 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:oca}
+main ol.oca > li{counter-increment:oca;margin:0;padding:16px 18px;border-radius:12px;background:var(--surface-alt);border-top:4px solid var(--oca)}
+.oca-presence{--oca:var(--accent3)}.oca-agir{--oca:var(--sage)}
+.oca h4,.oca h5{margin:0 0 2px;font-size:1.1rem;font-weight:700;color:var(--text-strong)}
+.oca h4::before,.oca h5::before{content:counter(oca) ". "}
+.oca p{margin:0;line-height:1.55}
+.oca .oca-modele{font-weight:600;margin-bottom:8px;color:var(--oca)}
+.question-reflexion{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--border-soft);line-height:1.55}
+main .gaudreau-item .question-reflexion strong{display:block;margin:0 0 2px;color:var(--text-strong)}
+.questions-composantes{margin:12px 0}
+.questions-composantes > div{display:grid;grid-template-columns:15em 1fr;gap:4px 18px;padding:10px 0;border-bottom:1px solid var(--border-soft)}
+.questions-composantes dt{font-weight:700;color:var(--text-strong)}
+.questions-composantes dd{margin:0}
+@media (max-width:760px){main ol.oca{grid-template-columns:1fr}.questions-composantes > div{grid-template-columns:1fr}.oca-bloc{padding:20px 18px}}
+
+/* ─── Bibliothèque : outils destinés aux élèves ─── */
+.outils-eleves{background:var(--surface);border:1px solid var(--border-soft);border-radius:14px;padding:20px 22px;margin-bottom:28px}
+.outils-eleves h2{font-size:1.2rem;margin:0 0 6px;color:var(--text-strong)}
+.outils-eleves p{margin:0 0 12px;max-width:70em}
+.outils-eleves ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px}
+.res-card,#bourassa-observer{scroll-margin-top:80px}
+.outils-eleves li a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
 /* ─── Glossaire par thème ─── */
 [hidden]{display:none!important}
 .gloss-themes{max-width:980px;margin:18px auto 8px;display:flex;flex-wrap:wrap;gap:8px}

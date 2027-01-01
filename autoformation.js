@@ -143,7 +143,7 @@
      ═══════════════════════════════════════════════════════════════ */
   const ORDRE = [1, 2, 4, 3, 6, 5, 7, 8, 9]; // ordre de la démarche en 7 étapes
   const VOLETS = [
-    { n: 1, href: 'diagnostic.html#resultat', titre: 'Dépistage' },
+    { n: 1, href: 'diagnostic.html#resultat', titre: 'Dépistage / Autoévaluation' },
     { n: 2, href: 'fondements.html', titre: 'Cadres de référence' },
     { n: 3, href: 'modules.html', titre: 'Modules' },
     { n: 4, href: 'mon-suivi.html', titre: 'Suivi et bilan' }
@@ -377,7 +377,7 @@
   function ajusterBandeau() {
     const h = document.querySelector('.app-header'), n = h && h.querySelector('.nav-links');
     if (!n) return;
-    const paliers = ['b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7'];
+    const paliers = ['b1', 'b2', 'b3', 'b4', 'b4c', 'b5', 'b6', 'b7'];
     h.classList.remove(...paliers);
     const deborde = () => n.scrollWidth > n.clientWidth + 1 || h.scrollWidth > h.clientWidth + 1;
     for (const p of paliers) { if (!deborde()) break; h.classList.add(p); }
